@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="ColorApp.MainPage"
+             Shell.NavBarIsVisible="False">
+
+    <ScrollView>
+        <Border Margin="20,52,20,28"
+                BackgroundColor="White"
+                Stroke="Transparent"
+                StrokeShape="RoundRectangle 20"
+                Padding="24"
+                VerticalOptions="Start"
+                HorizontalOptions="Fill">
+
+            <VerticalStackLayout Spacing="16">
+
+                <Label Text="Color App"
+                       FontSize="26"
+                       FontAttributes="Bold"
+                       HorizontalOptions="Center" />
+
+                <!-- Slider R -->
+                <Grid ColumnDefinitions="20,*,60" ColumnSpacing="10">
+                    <Label Grid.Column="0" Text="R" FontAttributes="Bold"
+                           TextColor="#E53935" VerticalOptions="Center"/>
+                    <Slider Grid.Column="1" x:Name="SliderR"
+                            Minimum="0" Maximum="255" Value="0"
+                            ValueChanged="OnSliderChanged" VerticalOptions="Center"/>
+                    <Entry Grid.Column="2" x:Name="EntryR" Text="0"
+                           Keyboard="Numeric" MaxLength="3"
+                           HorizontalTextAlignment="Center"
+                           TextChanged="OnEntryRChanged"/>
+                </Grid>
+
+                <!-- Slider G -->
+                <Grid ColumnDefinitions="20,*,60" ColumnSpacing="10">
+                    <Label Grid.Column="0" Text="G" FontAttributes="Bold"
+                           TextColor="#43A047" VerticalOptions="Center"/>
+                    <Slider Grid.Column="1" x:Name="SliderG"
+                            Minimum="0" Maximum="255" Value="0"
+                            ValueChanged="OnSliderChanged" VerticalOptions="Center"/>
+                    <Entry Grid.Column="2" x:Name="EntryG" Text="0"
+                           Keyboard="Numeric" MaxLength="3"
+                           HorizontalTextAlignment="Center"
+                           TextChanged="OnEntryGChanged"/>
+                </Grid>
+
+                <!-- Slider B -->
+                <Grid ColumnDefinitions="20,*,60" ColumnSpacing="10">
+                    <Label Grid.Column="0" Text="B" FontAttributes="Bold"
+                           TextColor="#1E88E5" VerticalOptions="Center"/>
+                    <Slider Grid.Column="1" x:Name="SliderB"
+                            Minimum="0" Maximum="255" Value="0"
+                            ValueChanged="OnSliderChanged" VerticalOptions="Center"/>
+                    <Entry Grid.Column="2" x:Name="EntryB" Text="0"
+                           Keyboard="Numeric" MaxLength="3"
+                           HorizontalTextAlignment="Center"
+                           TextChanged="OnEntryBChanged"/>
+                </Grid>
+
+                <Button Text="Generar aleatorio"
+                        Clicked="OnRandomClicked" />
+
+                <BoxView HeightRequest="1" Color="LightGray" Margin="0,2" />
+
+                <Label x:Name="LabelHex"
+                       Text="HEX: #000000"
+                       FontSize="22"
+                       FontAttributes="Bold"
+                       HorizontalOptions="Center" />
+
+                <Button Text="Copiar HEX"
+                        Clicked="OnCopyHexClicked" />
+
+                <Label x:Name="LabelCopied"
+                       Text="¡Copiado al portapapeles!"
+                       TextColor="Green"
+                       FontSize="13"
+                       HorizontalOptions="Center"
+                       IsVisible="False" />
+
+            </VerticalStackLayout>
+        </Border>
+    </ScrollView>
+
+</ContentPage>
