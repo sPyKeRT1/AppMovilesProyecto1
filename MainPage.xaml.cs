@@ -12,7 +12,6 @@ public partial class MainPage : ContentPage
         ApplyColor(0, 0, 0);
     }
 
-    // Sincroniza slider → entry y actualiza color en tiempo real
     private void OnSliderChanged(object sender, ValueChangedEventArgs e)
     {
         if (_updating) return;
@@ -29,12 +28,10 @@ public partial class MainPage : ContentPage
         _updating = false;
     }
 
-    // Cada entry tiene su handler para identificarlo sin boxing
     private void OnEntryRChanged(object sender, TextChangedEventArgs e) => SyncEntryToSlider(EntryR, SliderR);
     private void OnEntryGChanged(object sender, TextChangedEventArgs e) => SyncEntryToSlider(EntryG, SliderG);
     private void OnEntryBChanged(object sender, TextChangedEventArgs e) => SyncEntryToSlider(EntryB, SliderB);
 
-    // Sincroniza entry → slider y actualiza color; ignora valores fuera de rango
     private void SyncEntryToSlider(Entry entry, Slider slider)
     {
         if (_updating) return;

@@ -17,7 +17,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("ColorApp")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0+5d69e9134d5f7ec349cc009688ee9e60a9f91b11")]
 [assembly: System.Reflection.AssemblyProductAttribute("ColorApp")]
 [assembly: System.Reflection.AssemblyTitleAttribute("ColorApp")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
