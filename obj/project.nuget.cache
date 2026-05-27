@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "SOSqfZMnuoo=",
+  "dgSpecHash": "j5Lc5djXWbI=",
   "success": true,
-  "projectFilePath": "C:\\Users\\franc\\OneDrive\\Escritorio\\Universidad\\AppsMoviles\\ColorApp\\ColorApp.csproj",
+  "projectFilePath": "C:\\Users\\franc\\OneDrive\\Escritorio\\Universidad\\AppsMoviles\\PropinApp\\ColorApp.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\franc\\.nuget\\packages\\googlegson\\2.13.1.1\\googlegson.2.13.1.1.nupkg.sha512",
     "C:\\Users\\franc\\.nuget\\packages\\microsoft.extensions.configuration\\10.0.0\\microsoft.extensions.configuration.10.0.0.nupkg.sha512",

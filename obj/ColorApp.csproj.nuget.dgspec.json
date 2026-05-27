@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\franc\\OneDrive\\Escritorio\\Universidad\\AppsMoviles\\ColorApp\\ColorApp.csproj": {}
+    "C:\\Users\\franc\\OneDrive\\Escritorio\\Universidad\\AppsMoviles\\PropinApp\\ColorApp.csproj": {}
   },
   "projects": {
-    "C:\\Users\\franc\\OneDrive\\Escritorio\\Universidad\\AppsMoviles\\ColorApp\\ColorApp.csproj": {
+    "C:\\Users\\franc\\OneDrive\\Escritorio\\Universidad\\AppsMoviles\\PropinApp\\ColorApp.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\franc\\OneDrive\\Escritorio\\Universidad\\AppsMoviles\\ColorApp\\ColorApp.csproj",
+        "projectUniqueName": "C:\\Users\\franc\\OneDrive\\Escritorio\\Universidad\\AppsMoviles\\PropinApp\\ColorApp.csproj",
         "projectName": "ColorApp",
-        "projectPath": "C:\\Users\\franc\\OneDrive\\Escritorio\\Universidad\\AppsMoviles\\ColorApp\\ColorApp.csproj",
+        "projectPath": "C:\\Users\\franc\\OneDrive\\Escritorio\\Universidad\\AppsMoviles\\PropinApp\\ColorApp.csproj",
         "packagesPath": "C:\\Users\\franc\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\franc\\OneDrive\\Escritorio\\Universidad\\AppsMoviles\\ColorApp\\obj\\",
+        "outputPath": "C:\\Users\\franc\\OneDrive\\Escritorio\\Universidad\\AppsMoviles\\PropinApp\\obj\\",
         "projectStyle": "PackageReference",
         "crossTargeting": true,
         "configFilePaths": [

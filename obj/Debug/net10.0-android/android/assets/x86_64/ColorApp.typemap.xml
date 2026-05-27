@@ -1,4 +1,4 @@
-<api type="debug" assembly-name="ColorApp" mvid="4779e2945ae44b53804428fdfacdd14a">
+<api type="debug" assembly-name="ColorApp" mvid="7239fde6461448818843dfec0730cde3">
   <java-to-managed>
     <entry java-name="crc64adef2489d83fdd2b/MainActivity" managed-name="ColorApp.MainActivity, ColorApp" managed-type-token-id="33554441" />
     <entry java-name="crc64adef2489d83fdd2b/MainApplication" managed-name="ColorApp.MainApplication, ColorApp" managed-type-token-id="33554442" />
