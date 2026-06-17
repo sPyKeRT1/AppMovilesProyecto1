@@ -1,0 +1,195 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>BillsApp</name>
+    </assembly>
+    <members>
+        <member name="T:BillsApp.ViewModels.MainViewModel">
+            <inheritdoc/>
+            <inheritdoc/>
+            <inheritdoc/>
+            <inheritdoc/>
+            <inheritdoc/>
+            <inheritdoc/>
+            <inheritdoc/>
+            <inheritdoc/>
+        </member>
+        <member name="P:BillsApp.ViewModels.MainViewModel.Balance">
+            <inheritdoc cref="F:BillsApp.ViewModels.MainViewModel.balance"/>
+        </member>
+        <member name="P:BillsApp.ViewModels.MainViewModel.TotalIncome">
+            <inheritdoc cref="F:BillsApp.ViewModels.MainViewModel.totalIncome"/>
+        </member>
+        <member name="P:BillsApp.ViewModels.MainViewModel.TotalExpense">
+            <inheritdoc cref="F:BillsApp.ViewModels.MainViewModel.totalExpense"/>
+        </member>
+        <member name="P:BillsApp.ViewModels.MainViewModel.HasTransactions">
+            <inheritdoc cref="F:BillsApp.ViewModels.MainViewModel.hasTransactions"/>
+        </member>
+        <member name="P:BillsApp.ViewModels.MainViewModel.IsFormVisible">
+            <inheritdoc cref="F:BillsApp.ViewModels.MainViewModel.isFormVisible"/>
+        </member>
+        <member name="P:BillsApp.ViewModels.MainViewModel.IsDeleteVisible">
+            <inheritdoc cref="F:BillsApp.ViewModels.MainViewModel.isDeleteVisible"/>
+        </member>
+        <member name="P:BillsApp.ViewModels.MainViewModel.SelectedTransaction">
+            <inheritdoc cref="F:BillsApp.ViewModels.MainViewModel.selectedTransaction"/>
+        </member>
+        <member name="P:BillsApp.ViewModels.MainViewModel.Glosa">
+            <inheritdoc cref="F:BillsApp.ViewModels.MainViewModel.glosa"/>
+        </member>
+        <member name="P:BillsApp.ViewModels.MainViewModel.AmountText">
+            <inheritdoc cref="F:BillsApp.ViewModels.MainViewModel.amountText"/>
+        </member>
+        <member name="P:BillsApp.ViewModels.MainViewModel.Date">
+            <inheritdoc cref="F:BillsApp.ViewModels.MainViewModel.date"/>
+        </member>
+        <member name="P:BillsApp.ViewModels.MainViewModel.IsIncome">
+            <inheritdoc cref="F:BillsApp.ViewModels.MainViewModel.isIncome"/>
+        </member>
+        <member name="F:BillsApp.ViewModels.MainViewModel.loadCommand">
+            <summary>The backing field for <see cref="P:BillsApp.ViewModels.MainViewModel.LoadCommand"/>.</summary>
+        </member>
+        <member name="P:BillsApp.ViewModels.MainViewModel.LoadCommand">
+            <summary>Gets an <see cref="T:CommunityToolkit.Mvvm.Input.IAsyncRelayCommand"/> instance wrapping <see cref="M:BillsApp.ViewModels.MainViewModel.LoadAsync"/>.</summary>
+        </member>
+        <member name="F:BillsApp.ViewModels.MainViewModel.showFormCommand">
+            <summary>The backing field for <see cref="P:BillsApp.ViewModels.MainViewModel.ShowFormCommand"/>.</summary>
+        </member>
+        <member name="P:BillsApp.ViewModels.MainViewModel.ShowFormCommand">
+            <summary>Gets an <see cref="T:CommunityToolkit.Mvvm.Input.IRelayCommand"/> instance wrapping <see cref="M:BillsApp.ViewModels.MainViewModel.ShowForm"/>.</summary>
+        </member>
+        <member name="F:BillsApp.ViewModels.MainViewModel.cancelCommand">
+            <summary>The backing field for <see cref="P:BillsApp.ViewModels.MainViewModel.CancelCommand"/>.</summary>
+        </member>
+        <member name="P:BillsApp.ViewModels.MainViewModel.CancelCommand">
+            <summary>Gets an <see cref="T:CommunityToolkit.Mvvm.Input.IRelayCommand"/> instance wrapping <see cref="M:BillsApp.ViewModels.MainViewModel.Cancel"/>.</summary>
+        </member>
+        <member name="F:BillsApp.ViewModels.MainViewModel.selectTransactionCommand">
+            <summary>The backing field for <see cref="P:BillsApp.ViewModels.MainViewModel.SelectTransactionCommand"/>.</summary>
+        </member>
+        <member name="P:BillsApp.ViewModels.MainViewModel.SelectTransactionCommand">
+            <summary>Gets an <see cref="T:CommunityToolkit.Mvvm.Input.IRelayCommand`1"/> instance wrapping <see cref="M:BillsApp.ViewModels.MainViewModel.SelectTransaction(BillsApp.Models.Transaction)"/>.</summary>
+        </member>
+        <member name="F:BillsApp.ViewModels.MainViewModel.cancelDeleteCommand">
+            <summary>The backing field for <see cref="P:BillsApp.ViewModels.MainViewModel.CancelDeleteCommand"/>.</summary>
+        </member>
+        <member name="P:BillsApp.ViewModels.MainViewModel.CancelDeleteCommand">
+            <summary>Gets an <see cref="T:CommunityToolkit.Mvvm.Input.IRelayCommand"/> instance wrapping <see cref="M:BillsApp.ViewModels.MainViewModel.CancelDelete"/>.</summary>
+        </member>
+        <member name="F:BillsApp.ViewModels.MainViewModel.deleteCommand">
+            <summary>The backing field for <see cref="P:BillsApp.ViewModels.MainViewModel.DeleteCommand"/>.</summary>
+        </member>
+        <member name="P:BillsApp.ViewModels.MainViewModel.DeleteCommand">
+            <summary>Gets an <see cref="T:CommunityToolkit.Mvvm.Input.IAsyncRelayCommand"/> instance wrapping <see cref="M:BillsApp.ViewModels.MainViewModel.DeleteAsync"/>.</summary>
+        </member>
+        <member name="F:BillsApp.ViewModels.MainViewModel.saveCommand">
+            <summary>The backing field for <see cref="P:BillsApp.ViewModels.MainViewModel.SaveCommand"/>.</summary>
+        </member>
+        <member name="P:BillsApp.ViewModels.MainViewModel.SaveCommand">
+            <summary>Gets an <see cref="T:CommunityToolkit.Mvvm.Input.IAsyncRelayCommand"/> instance wrapping <see cref="M:BillsApp.ViewModels.MainViewModel.SaveAsync"/>.</summary>
+        </member>
+        <member name="T:BillsApp.Resource">
+            <summary>
+            Android Resource Designer class.
+            Exposes the Android Resource designer assembly into the project Namespace.
+            </summary>
+        </member>
+        <member name="T:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs">
+            <summary>
+            A helper type providing cached, reusable <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instances
+            for all properties generated with <see cref="T:CommunityToolkit.Mvvm.ComponentModel.ObservablePropertyAttribute"/>.
+            </summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs.Balance">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instance for all "Balance" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs.BalanceDisplay">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instance for all "BalanceDisplay" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs.TotalIncome">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instance for all "TotalIncome" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs.TotalIncomeDisplay">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instance for all "TotalIncomeDisplay" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs.TotalExpense">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instance for all "TotalExpense" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs.TotalExpenseDisplay">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instance for all "TotalExpenseDisplay" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs.HasTransactions">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instance for all "HasTransactions" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs.IsFormVisible">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instance for all "IsFormVisible" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs.IsDeleteVisible">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instance for all "IsDeleteVisible" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs.SelectedTransaction">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instance for all "SelectedTransaction" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs.Glosa">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instance for all "Glosa" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs.AmountText">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instance for all "AmountText" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs.Date">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instance for all "Date" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs.IsIncome">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instance for all "IsIncome" generated properties.</summary>
+        </member>
+        <member name="T:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs">
+            <summary>
+            A helper type providing cached, reusable <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instances
+            for all properties generated with <see cref="T:CommunityToolkit.Mvvm.ComponentModel.ObservablePropertyAttribute"/>.
+            </summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs.Balance">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instance for all "Balance" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs.BalanceDisplay">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instance for all "BalanceDisplay" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs.TotalIncome">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instance for all "TotalIncome" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs.TotalIncomeDisplay">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instance for all "TotalIncomeDisplay" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs.TotalExpense">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instance for all "TotalExpense" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs.TotalExpenseDisplay">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instance for all "TotalExpenseDisplay" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs.HasTransactions">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instance for all "HasTransactions" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs.IsFormVisible">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instance for all "IsFormVisible" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs.IsDeleteVisible">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instance for all "IsDeleteVisible" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs.SelectedTransaction">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instance for all "SelectedTransaction" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs.Glosa">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instance for all "Glosa" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs.AmountText">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instance for all "AmountText" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs.Date">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instance for all "Date" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs.IsIncome">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instance for all "IsIncome" generated properties.</summary>
+        </member>
+    </members>
+</doc>

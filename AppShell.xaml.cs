@@ -1,4 +1,4 @@
-﻿namespace ColorApp;
+﻿namespace BillsApp;
 
 public partial class AppShell : Shell
 {

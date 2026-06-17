@@ -1,6 +1,6 @@
 ﻿using Foundation;
 
-namespace ColorApp;
+namespace BillsApp;
 
 [Register("AppDelegate")]
 public class AppDelegate : MauiUIApplicationDelegate

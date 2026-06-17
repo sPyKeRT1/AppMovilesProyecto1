@@ -35987,27 +35987,27 @@ target triple = "x86_64-unknown-linux-android21"
 	}, ; 8989
 	%struct.TypeMapEntry {
 		ptr @.TypeMapEntry.16286_from, ; char* from
-		ptr @.TypeMapEntry.16285_to; char* to
+		ptr @.TypeMapEntry.16287_to; char* to
 	}, ; 8990
 	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16287_from, ; char* from
-		ptr @.TypeMapEntry.16288_to; char* to
+		ptr @.TypeMapEntry.16288_from, ; char* from
+		ptr @.TypeMapEntry.16289_to; char* to
 	}, ; 8991
 	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16289_from, ; char* from
-		ptr @.TypeMapEntry.16290_to; char* to
+		ptr @.TypeMapEntry.16290_from, ; char* from
+		ptr @.TypeMapEntry.16289_to; char* to
 	}, ; 8992
 	%struct.TypeMapEntry {
 		ptr @.TypeMapEntry.16291_from, ; char* from
-		ptr @.TypeMapEntry.16290_to; char* to
+		ptr @.TypeMapEntry.16292_to; char* to
 	}, ; 8993
 	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16292_from, ; char* from
-		ptr @.TypeMapEntry.16293_to; char* to
+		ptr @.TypeMapEntry.16293_from, ; char* from
+		ptr @.TypeMapEntry.16294_to; char* to
 	}, ; 8994
 	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16294_from, ; char* from
-		ptr @.TypeMapEntry.16295_to; char* to
+		ptr @.TypeMapEntry.16295_from, ; char* from
+		ptr @.TypeMapEntry.16294_to; char* to
 	}, ; 8995
 	%struct.TypeMapEntry {
 		ptr @.TypeMapEntry.16296_from, ; char* from
@@ -36019,39 +36019,39 @@ target triple = "x86_64-unknown-linux-android21"
 	}, ; 8997
 	%struct.TypeMapEntry {
 		ptr @.TypeMapEntry.16300_from, ; char* from
-		ptr @.TypeMapEntry.16299_to; char* to
+		ptr @.TypeMapEntry.16301_to; char* to
 	}, ; 8998
 	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16301_from, ; char* from
-		ptr @.TypeMapEntry.16302_to; char* to
+		ptr @.TypeMapEntry.16302_from, ; char* from
+		ptr @.TypeMapEntry.16303_to; char* to
 	}, ; 8999
 	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16303_from, ; char* from
-		ptr @.TypeMapEntry.16302_to; char* to
-	}, ; 9000
-	%struct.TypeMapEntry {
 		ptr @.TypeMapEntry.16304_from, ; char* from
-		ptr @.TypeMapEntry.16297_to; char* to
-	}, ; 9001
+		ptr @.TypeMapEntry.16303_to; char* to
+	}, ; 9000
 	%struct.TypeMapEntry {
 		ptr @.TypeMapEntry.16305_from, ; char* from
 		ptr @.TypeMapEntry.16306_to; char* to
-	}, ; 9002
+	}, ; 9001
 	%struct.TypeMapEntry {
 		ptr @.TypeMapEntry.16307_from, ; char* from
-		ptr @.TypeMapEntry.16308_to; char* to
+		ptr @.TypeMapEntry.16306_to; char* to
+	}, ; 9002
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16308_from, ; char* from
+		ptr @.TypeMapEntry.16301_to; char* to
 	}, ; 9003
 	%struct.TypeMapEntry {
 		ptr @.TypeMapEntry.16309_from, ; char* from
-		ptr @.TypeMapEntry.16308_to; char* to
+		ptr @.TypeMapEntry.16310_to; char* to
 	}, ; 9004
 	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16310_from, ; char* from
-		ptr @.TypeMapEntry.16311_to; char* to
+		ptr @.TypeMapEntry.16311_from, ; char* from
+		ptr @.TypeMapEntry.16312_to; char* to
 	}, ; 9005
 	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16312_from, ; char* from
-		ptr @.TypeMapEntry.16313_to; char* to
+		ptr @.TypeMapEntry.16313_from, ; char* from
+		ptr @.TypeMapEntry.16312_to; char* to
 	}, ; 9006
 	%struct.TypeMapEntry {
 		ptr @.TypeMapEntry.16314_from, ; char* from
@@ -36071,23 +36071,23 @@ target triple = "x86_64-unknown-linux-android21"
 	}, ; 9010
 	%struct.TypeMapEntry {
 		ptr @.TypeMapEntry.16322_from, ; char* from
-		ptr @.TypeMapEntry.16321_to; char* to
+		ptr @.TypeMapEntry.16323_to; char* to
 	}, ; 9011
 	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16323_from, ; char* from
-		ptr @.TypeMapEntry.16324_to; char* to
+		ptr @.TypeMapEntry.16324_from, ; char* from
+		ptr @.TypeMapEntry.16325_to; char* to
 	}, ; 9012
 	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16325_from, ; char* from
-		ptr @.TypeMapEntry.16324_to; char* to
+		ptr @.TypeMapEntry.16326_from, ; char* from
+		ptr @.TypeMapEntry.16325_to; char* to
 	}, ; 9013
 	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16326_from, ; char* from
-		ptr @.TypeMapEntry.16327_to; char* to
+		ptr @.TypeMapEntry.16327_from, ; char* from
+		ptr @.TypeMapEntry.16328_to; char* to
 	}, ; 9014
 	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16328_from, ; char* from
-		ptr @.TypeMapEntry.16329_to; char* to
+		ptr @.TypeMapEntry.16329_from, ; char* from
+		ptr @.TypeMapEntry.16328_to; char* to
 	}, ; 9015
 	%struct.TypeMapEntry {
 		ptr @.TypeMapEntry.16330_from, ; char* from
@@ -36095,15 +36095,15 @@ target triple = "x86_64-unknown-linux-android21"
 	}, ; 9016
 	%struct.TypeMapEntry {
 		ptr @.TypeMapEntry.16332_from, ; char* from
-		ptr @.TypeMapEntry.16331_to; char* to
+		ptr @.TypeMapEntry.16333_to; char* to
 	}, ; 9017
 	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16333_from, ; char* from
-		ptr @.TypeMapEntry.16334_to; char* to
+		ptr @.TypeMapEntry.16334_from, ; char* from
+		ptr @.TypeMapEntry.16335_to; char* to
 	}, ; 9018
 	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16335_from, ; char* from
-		ptr @.TypeMapEntry.16336_to; char* to
+		ptr @.TypeMapEntry.16336_from, ; char* from
+		ptr @.TypeMapEntry.16335_to; char* to
 	}, ; 9019
 	%struct.TypeMapEntry {
 		ptr @.TypeMapEntry.16337_from, ; char* from
@@ -36131,35 +36131,35 @@ target triple = "x86_64-unknown-linux-android21"
 	}, ; 9025
 	%struct.TypeMapEntry {
 		ptr @.TypeMapEntry.16349_from, ; char* from
-		ptr @.TypeMapEntry.16348_to; char* to
+		ptr @.TypeMapEntry.16350_to; char* to
 	}, ; 9026
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16350_from, ; char* from
-		ptr @.TypeMapEntry.16346_to; char* to
-	}, ; 9027
 	%struct.TypeMapEntry {
 		ptr @.TypeMapEntry.16351_from, ; char* from
 		ptr @.TypeMapEntry.16352_to; char* to
-	}, ; 9028
+	}, ; 9027
 	%struct.TypeMapEntry {
 		ptr @.TypeMapEntry.16353_from, ; char* from
-		ptr @.TypeMapEntry.16354_to; char* to
+		ptr @.TypeMapEntry.16352_to; char* to
+	}, ; 9028
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16354_from, ; char* from
+		ptr @.TypeMapEntry.16350_to; char* to
 	}, ; 9029
 	%struct.TypeMapEntry {
 		ptr @.TypeMapEntry.16355_from, ; char* from
-		ptr @.TypeMapEntry.16354_to; char* to
+		ptr @.TypeMapEntry.16356_to; char* to
 	}, ; 9030
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16356_from, ; char* from
-		ptr @.TypeMapEntry.16352_to; char* to
-	}, ; 9031
 	%struct.TypeMapEntry {
 		ptr @.TypeMapEntry.16357_from, ; char* from
 		ptr @.TypeMapEntry.16358_to; char* to
-	}, ; 9032
+	}, ; 9031
 	%struct.TypeMapEntry {
 		ptr @.TypeMapEntry.16359_from, ; char* from
-		ptr @.TypeMapEntry.16360_to; char* to
+		ptr @.TypeMapEntry.16358_to; char* to
+	}, ; 9032
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16360_from, ; char* from
+		ptr @.TypeMapEntry.16356_to; char* to
 	}, ; 9033
 	%struct.TypeMapEntry {
 		ptr @.TypeMapEntry.16361_from, ; char* from
@@ -36167,23 +36167,23 @@ target triple = "x86_64-unknown-linux-android21"
 	}, ; 9034
 	%struct.TypeMapEntry {
 		ptr @.TypeMapEntry.16363_from, ; char* from
-		ptr @.TypeMapEntry.16362_to; char* to
+		ptr @.TypeMapEntry.16364_to; char* to
 	}, ; 9035
 	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16364_from, ; char* from
-		ptr @.TypeMapEntry.16365_to; char* to
+		ptr @.TypeMapEntry.16365_from, ; char* from
+		ptr @.TypeMapEntry.16366_to; char* to
 	}, ; 9036
 	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16366_from, ; char* from
-		ptr @.TypeMapEntry.16365_to; char* to
+		ptr @.TypeMapEntry.16367_from, ; char* from
+		ptr @.TypeMapEntry.16366_to; char* to
 	}, ; 9037
 	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16367_from, ; char* from
-		ptr @.TypeMapEntry.16368_to; char* to
+		ptr @.TypeMapEntry.16368_from, ; char* from
+		ptr @.TypeMapEntry.16369_to; char* to
 	}, ; 9038
 	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16369_from, ; char* from
-		ptr @.TypeMapEntry.16370_to; char* to
+		ptr @.TypeMapEntry.16370_from, ; char* from
+		ptr @.TypeMapEntry.16369_to; char* to
 	}, ; 9039
 	%struct.TypeMapEntry {
 		ptr @.TypeMapEntry.16371_from, ; char* from
@@ -36219,23 +36219,23 @@ target triple = "x86_64-unknown-linux-android21"
 	}, ; 9047
 	%struct.TypeMapEntry {
 		ptr @.TypeMapEntry.16387_from, ; char* from
-		ptr @.TypeMapEntry.16386_to; char* to
+		ptr @.TypeMapEntry.16388_to; char* to
 	}, ; 9048
 	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16388_from, ; char* from
-		ptr @.TypeMapEntry.16389_to; char* to
+		ptr @.TypeMapEntry.16389_from, ; char* from
+		ptr @.TypeMapEntry.16390_to; char* to
 	}, ; 9049
 	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16390_from, ; char* from
-		ptr @.TypeMapEntry.16389_to; char* to
+		ptr @.TypeMapEntry.16391_from, ; char* from
+		ptr @.TypeMapEntry.16390_to; char* to
 	}, ; 9050
 	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16391_from, ; char* from
-		ptr @.TypeMapEntry.16392_to; char* to
+		ptr @.TypeMapEntry.16392_from, ; char* from
+		ptr @.TypeMapEntry.16393_to; char* to
 	}, ; 9051
 	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16393_from, ; char* from
-		ptr @.TypeMapEntry.16394_to; char* to
+		ptr @.TypeMapEntry.16394_from, ; char* from
+		ptr @.TypeMapEntry.16393_to; char* to
 	}, ; 9052
 	%struct.TypeMapEntry {
 		ptr @.TypeMapEntry.16395_from, ; char* from
@@ -36243,39 +36243,39 @@ target triple = "x86_64-unknown-linux-android21"
 	}, ; 9053
 	%struct.TypeMapEntry {
 		ptr @.TypeMapEntry.16397_from, ; char* from
-		ptr @.TypeMapEntry.16396_to; char* to
+		ptr @.TypeMapEntry.16398_to; char* to
 	}, ; 9054
 	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16398_from, ; char* from
-		ptr @.TypeMapEntry.16399_to; char* to
+		ptr @.TypeMapEntry.16399_from, ; char* from
+		ptr @.TypeMapEntry.16400_to; char* to
 	}, ; 9055
 	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16400_from, ; char* from
-		ptr @.TypeMapEntry.16399_to; char* to
+		ptr @.TypeMapEntry.16401_from, ; char* from
+		ptr @.TypeMapEntry.16400_to; char* to
 	}, ; 9056
 	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16401_from, ; char* from
-		ptr @.TypeMapEntry.16402_to; char* to
+		ptr @.TypeMapEntry.16402_from, ; char* from
+		ptr @.TypeMapEntry.16403_to; char* to
 	}, ; 9057
 	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16403_from, ; char* from
-		ptr @.TypeMapEntry.16402_to; char* to
+		ptr @.TypeMapEntry.16404_from, ; char* from
+		ptr @.TypeMapEntry.16403_to; char* to
 	}, ; 9058
 	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16404_from, ; char* from
-		ptr @.TypeMapEntry.16405_to; char* to
+		ptr @.TypeMapEntry.16405_from, ; char* from
+		ptr @.TypeMapEntry.16406_to; char* to
 	}, ; 9059
 	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16406_from, ; char* from
-		ptr @.TypeMapEntry.16405_to; char* to
+		ptr @.TypeMapEntry.16407_from, ; char* from
+		ptr @.TypeMapEntry.16406_to; char* to
 	}, ; 9060
 	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16407_from, ; char* from
-		ptr @.TypeMapEntry.16408_to; char* to
+		ptr @.TypeMapEntry.16408_from, ; char* from
+		ptr @.TypeMapEntry.16409_to; char* to
 	}, ; 9061
 	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16409_from, ; char* from
-		ptr @.TypeMapEntry.16410_to; char* to
+		ptr @.TypeMapEntry.16410_from, ; char* from
+		ptr @.TypeMapEntry.16409_to; char* to
 	}, ; 9062
 	%struct.TypeMapEntry {
 		ptr @.TypeMapEntry.16411_from, ; char* from
@@ -36299,23 +36299,23 @@ target triple = "x86_64-unknown-linux-android21"
 	}, ; 9067
 	%struct.TypeMapEntry {
 		ptr @.TypeMapEntry.16421_from, ; char* from
-		ptr @.TypeMapEntry.16420_to; char* to
+		ptr @.TypeMapEntry.16422_to; char* to
 	}, ; 9068
 	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16422_from, ; char* from
-		ptr @.TypeMapEntry.16423_to; char* to
+		ptr @.TypeMapEntry.16423_from, ; char* from
+		ptr @.TypeMapEntry.16424_to; char* to
 	}, ; 9069
 	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16424_from, ; char* from
-		ptr @.TypeMapEntry.16423_to; char* to
+		ptr @.TypeMapEntry.16425_from, ; char* from
+		ptr @.TypeMapEntry.16424_to; char* to
 	}, ; 9070
 	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16425_from, ; char* from
-		ptr @.TypeMapEntry.16426_to; char* to
+		ptr @.TypeMapEntry.16426_from, ; char* from
+		ptr @.TypeMapEntry.16427_to; char* to
 	}, ; 9071
 	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16427_from, ; char* from
-		ptr @.TypeMapEntry.16428_to; char* to
+		ptr @.TypeMapEntry.16428_from, ; char* from
+		ptr @.TypeMapEntry.16427_to; char* to
 	}, ; 9072
 	%struct.TypeMapEntry {
 		ptr @.TypeMapEntry.16429_from, ; char* from
@@ -36335,47 +36335,47 @@ target triple = "x86_64-unknown-linux-android21"
 	}, ; 9076
 	%struct.TypeMapEntry {
 		ptr @.TypeMapEntry.16437_from, ; char* from
-		ptr @.TypeMapEntry.16436_to; char* to
+		ptr @.TypeMapEntry.16438_to; char* to
 	}, ; 9077
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16438_from, ; char* from
-		ptr @.TypeMapEntry.16434_to; char* to
-	}, ; 9078
 	%struct.TypeMapEntry {
 		ptr @.TypeMapEntry.16439_from, ; char* from
 		ptr @.TypeMapEntry.16440_to; char* to
-	}, ; 9079
+	}, ; 9078
 	%struct.TypeMapEntry {
 		ptr @.TypeMapEntry.16441_from, ; char* from
 		ptr @.TypeMapEntry.16440_to; char* to
-	}, ; 9080
+	}, ; 9079
 	%struct.TypeMapEntry {
 		ptr @.TypeMapEntry.16442_from, ; char* from
-		ptr @.TypeMapEntry.16443_to; char* to
+		ptr @.TypeMapEntry.16438_to; char* to
+	}, ; 9080
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16443_from, ; char* from
+		ptr @.TypeMapEntry.16444_to; char* to
 	}, ; 9081
 	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16444_from, ; char* from
-		ptr @.TypeMapEntry.16443_to; char* to
+		ptr @.TypeMapEntry.16445_from, ; char* from
+		ptr @.TypeMapEntry.16444_to; char* to
 	}, ; 9082
 	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16445_from, ; char* from
-		ptr @.TypeMapEntry.16446_to; char* to
+		ptr @.TypeMapEntry.16446_from, ; char* from
+		ptr @.TypeMapEntry.16447_to; char* to
 	}, ; 9083
 	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16447_from, ; char* from
-		ptr @.TypeMapEntry.16448_to; char* to
+		ptr @.TypeMapEntry.16448_from, ; char* from
+		ptr @.TypeMapEntry.16447_to; char* to
 	}, ; 9084
 	%struct.TypeMapEntry {
 		ptr @.TypeMapEntry.16449_from, ; char* from
-		ptr @.TypeMapEntry.16446_to; char* to
+		ptr @.TypeMapEntry.16450_to; char* to
 	}, ; 9085
 	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16450_from, ; char* from
-		ptr @.TypeMapEntry.16451_to; char* to
+		ptr @.TypeMapEntry.16451_from, ; char* from
+		ptr @.TypeMapEntry.16452_to; char* to
 	}, ; 9086
 	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16452_from, ; char* from
-		ptr @.TypeMapEntry.16453_to; char* to
+		ptr @.TypeMapEntry.16453_from, ; char* from
+		ptr @.TypeMapEntry.16450_to; char* to
 	}, ; 9087
 	%struct.TypeMapEntry {
 		ptr @.TypeMapEntry.16454_from, ; char* from
@@ -36403,15 +36403,15 @@ target triple = "x86_64-unknown-linux-android21"
 	}, ; 9093
 	%struct.TypeMapEntry {
 		ptr @.TypeMapEntry.16466_from, ; char* from
-		ptr @.TypeMapEntry.16465_to; char* to
+		ptr @.TypeMapEntry.16467_to; char* to
 	}, ; 9094
 	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16467_from, ; char* from
-		ptr @.TypeMapEntry.16468_to; char* to
+		ptr @.TypeMapEntry.16468_from, ; char* from
+		ptr @.TypeMapEntry.16469_to; char* to
 	}, ; 9095
 	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16469_from, ; char* from
-		ptr @.TypeMapEntry.16470_to; char* to
+		ptr @.TypeMapEntry.16470_from, ; char* from
+		ptr @.TypeMapEntry.16469_to; char* to
 	}, ; 9096
 	%struct.TypeMapEntry {
 		ptr @.TypeMapEntry.16471_from, ; char* from
@@ -36423,23 +36423,23 @@ target triple = "x86_64-unknown-linux-android21"
 	}, ; 9098
 	%struct.TypeMapEntry {
 		ptr @.TypeMapEntry.16475_from, ; char* from
-		ptr @.TypeMapEntry.16474_to; char* to
+		ptr @.TypeMapEntry.16476_to; char* to
 	}, ; 9099
 	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16476_from, ; char* from
-		ptr @.TypeMapEntry.16477_to; char* to
+		ptr @.TypeMapEntry.16477_from, ; char* from
+		ptr @.TypeMapEntry.16478_to; char* to
 	}, ; 9100
 	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16478_from, ; char* from
-		ptr @.TypeMapEntry.16477_to; char* to
+		ptr @.TypeMapEntry.16479_from, ; char* from
+		ptr @.TypeMapEntry.16478_to; char* to
 	}, ; 9101
 	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16479_from, ; char* from
-		ptr @.TypeMapEntry.16480_to; char* to
+		ptr @.TypeMapEntry.16480_from, ; char* from
+		ptr @.TypeMapEntry.16481_to; char* to
 	}, ; 9102
 	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16481_from, ; char* from
-		ptr @.TypeMapEntry.16482_to; char* to
+		ptr @.TypeMapEntry.16482_from, ; char* from
+		ptr @.TypeMapEntry.16481_to; char* to
 	}, ; 9103
 	%struct.TypeMapEntry {
 		ptr @.TypeMapEntry.16483_from, ; char* from
@@ -36447,23 +36447,23 @@ target triple = "x86_64-unknown-linux-android21"
 	}, ; 9104
 	%struct.TypeMapEntry {
 		ptr @.TypeMapEntry.16485_from, ; char* from
-		ptr @.TypeMapEntry.16484_to; char* to
+		ptr @.TypeMapEntry.16486_to; char* to
 	}, ; 9105
 	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16486_from, ; char* from
-		ptr @.TypeMapEntry.16487_to; char* to
+		ptr @.TypeMapEntry.16487_from, ; char* from
+		ptr @.TypeMapEntry.16488_to; char* to
 	}, ; 9106
 	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16488_from, ; char* from
-		ptr @.TypeMapEntry.16487_to; char* to
+		ptr @.TypeMapEntry.16489_from, ; char* from
+		ptr @.TypeMapEntry.16488_to; char* to
 	}, ; 9107
 	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16489_from, ; char* from
-		ptr @.TypeMapEntry.16490_to; char* to
+		ptr @.TypeMapEntry.16490_from, ; char* from
+		ptr @.TypeMapEntry.16491_to; char* to
 	}, ; 9108
 	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16491_from, ; char* from
-		ptr @.TypeMapEntry.16492_to; char* to
+		ptr @.TypeMapEntry.16492_from, ; char* from
+		ptr @.TypeMapEntry.16491_to; char* to
 	}, ; 9109
 	%struct.TypeMapEntry {
 		ptr @.TypeMapEntry.16493_from, ; char* from
@@ -36483,63 +36483,63 @@ target triple = "x86_64-unknown-linux-android21"
 	}, ; 9113
 	%struct.TypeMapEntry {
 		ptr @.TypeMapEntry.16501_from, ; char* from
-		ptr @.TypeMapEntry.16500_to; char* to
+		ptr @.TypeMapEntry.16502_to; char* to
 	}, ; 9114
 	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16502_from, ; char* from
-		ptr @.TypeMapEntry.16503_to; char* to
+		ptr @.TypeMapEntry.16503_from, ; char* from
+		ptr @.TypeMapEntry.16504_to; char* to
 	}, ; 9115
 	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16504_from, ; char* from
-		ptr @.TypeMapEntry.16503_to; char* to
+		ptr @.TypeMapEntry.16505_from, ; char* from
+		ptr @.TypeMapEntry.16504_to; char* to
 	}, ; 9116
 	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16505_from, ; char* from
-		ptr @.TypeMapEntry.16506_to; char* to
+		ptr @.TypeMapEntry.16506_from, ; char* from
+		ptr @.TypeMapEntry.16507_to; char* to
 	}, ; 9117
 	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16507_from, ; char* from
-		ptr @.TypeMapEntry.16506_to; char* to
+		ptr @.TypeMapEntry.16508_from, ; char* from
+		ptr @.TypeMapEntry.16507_to; char* to
 	}, ; 9118
 	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16508_from, ; char* from
-		ptr @.TypeMapEntry.16509_to; char* to
+		ptr @.TypeMapEntry.16509_from, ; char* from
+		ptr @.TypeMapEntry.16510_to; char* to
 	}, ; 9119
 	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16510_from, ; char* from
-		ptr @.TypeMapEntry.16509_to; char* to
+		ptr @.TypeMapEntry.16511_from, ; char* from
+		ptr @.TypeMapEntry.16510_to; char* to
 	}, ; 9120
 	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16511_from, ; char* from
-		ptr @.TypeMapEntry.16512_to; char* to
+		ptr @.TypeMapEntry.16512_from, ; char* from
+		ptr @.TypeMapEntry.16513_to; char* to
 	}, ; 9121
 	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16513_from, ; char* from
-		ptr @.TypeMapEntry.16512_to; char* to
+		ptr @.TypeMapEntry.16514_from, ; char* from
+		ptr @.TypeMapEntry.16513_to; char* to
 	}, ; 9122
 	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16514_from, ; char* from
-		ptr @.TypeMapEntry.16515_to; char* to
+		ptr @.TypeMapEntry.16515_from, ; char* from
+		ptr @.TypeMapEntry.16516_to; char* to
 	}, ; 9123
 	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16516_from, ; char* from
-		ptr @.TypeMapEntry.16515_to; char* to
+		ptr @.TypeMapEntry.16517_from, ; char* from
+		ptr @.TypeMapEntry.16516_to; char* to
 	}, ; 9124
 	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16517_from, ; char* from
-		ptr @.TypeMapEntry.16518_to; char* to
+		ptr @.TypeMapEntry.16518_from, ; char* from
+		ptr @.TypeMapEntry.16519_to; char* to
 	}, ; 9125
 	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16519_from, ; char* from
-		ptr @.TypeMapEntry.16518_to; char* to
+		ptr @.TypeMapEntry.16520_from, ; char* from
+		ptr @.TypeMapEntry.16519_to; char* to
 	}, ; 9126
 	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16520_from, ; char* from
-		ptr @.TypeMapEntry.16521_to; char* to
+		ptr @.TypeMapEntry.16521_from, ; char* from
+		ptr @.TypeMapEntry.16522_to; char* to
 	}, ; 9127
 	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16522_from, ; char* from
-		ptr @.TypeMapEntry.16523_to; char* to
+		ptr @.TypeMapEntry.16523_from, ; char* from
+		ptr @.TypeMapEntry.16522_to; char* to
 	}, ; 9128
 	%struct.TypeMapEntry {
 		ptr @.TypeMapEntry.16524_from, ; char* from
@@ -36547,27 +36547,27 @@ target triple = "x86_64-unknown-linux-android21"
 	}, ; 9129
 	%struct.TypeMapEntry {
 		ptr @.TypeMapEntry.16526_from, ; char* from
-		ptr @.TypeMapEntry.16525_to; char* to
+		ptr @.TypeMapEntry.16527_to; char* to
 	}, ; 9130
 	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16527_from, ; char* from
-		ptr @.TypeMapEntry.16528_to; char* to
+		ptr @.TypeMapEntry.16528_from, ; char* from
+		ptr @.TypeMapEntry.16529_to; char* to
 	}, ; 9131
 	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16529_from, ; char* from
-		ptr @.TypeMapEntry.16530_to; char* to
+		ptr @.TypeMapEntry.16530_from, ; char* from
+		ptr @.TypeMapEntry.16529_to; char* to
 	}, ; 9132
 	%struct.TypeMapEntry {
 		ptr @.TypeMapEntry.16531_from, ; char* from
-		ptr @.TypeMapEntry.16530_to; char* to
+		ptr @.TypeMapEntry.16532_to; char* to
 	}, ; 9133
 	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16532_from, ; char* from
-		ptr @.TypeMapEntry.16533_to; char* to
+		ptr @.TypeMapEntry.16533_from, ; char* from
+		ptr @.TypeMapEntry.16534_to; char* to
 	}, ; 9134
 	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16534_from, ; char* from
-		ptr @.TypeMapEntry.16535_to; char* to
+		ptr @.TypeMapEntry.16535_from, ; char* from
+		ptr @.TypeMapEntry.16534_to; char* to
 	}, ; 9135
 	%struct.TypeMapEntry {
 		ptr @.TypeMapEntry.16536_from, ; char* from
@@ -36579,15 +36579,15 @@ target triple = "x86_64-unknown-linux-android21"
 	}, ; 9137
 	%struct.TypeMapEntry {
 		ptr @.TypeMapEntry.16540_from, ; char* from
-		ptr @.TypeMapEntry.16539_to; char* to
+		ptr @.TypeMapEntry.16541_to; char* to
 	}, ; 9138
 	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16541_from, ; char* from
-		ptr @.TypeMapEntry.16542_to; char* to
+		ptr @.TypeMapEntry.16542_from, ; char* from
+		ptr @.TypeMapEntry.16543_to; char* to
 	}, ; 9139
 	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16543_from, ; char* from
-		ptr @.TypeMapEntry.16544_to; char* to
+		ptr @.TypeMapEntry.16544_from, ; char* from
+		ptr @.TypeMapEntry.16543_to; char* to
 	}, ; 9140
 	%struct.TypeMapEntry {
 		ptr @.TypeMapEntry.16545_from, ; char* from
@@ -36607,15 +36607,15 @@ target triple = "x86_64-unknown-linux-android21"
 	}, ; 9144
 	%struct.TypeMapEntry {
 		ptr @.TypeMapEntry.16553_from, ; char* from
-		ptr @.TypeMapEntry.16552_to; char* to
+		ptr @.TypeMapEntry.16554_to; char* to
 	}, ; 9145
 	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16554_from, ; char* from
-		ptr @.TypeMapEntry.16555_to; char* to
+		ptr @.TypeMapEntry.16555_from, ; char* from
+		ptr @.TypeMapEntry.16556_to; char* to
 	}, ; 9146
 	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16556_from, ; char* from
-		ptr @.TypeMapEntry.16557_to; char* to
+		ptr @.TypeMapEntry.16557_from, ; char* from
+		ptr @.TypeMapEntry.16556_to; char* to
 	}, ; 9147
 	%struct.TypeMapEntry {
 		ptr @.TypeMapEntry.16558_from, ; char* from
@@ -36635,15 +36635,15 @@ target triple = "x86_64-unknown-linux-android21"
 	}, ; 9151
 	%struct.TypeMapEntry {
 		ptr @.TypeMapEntry.16566_from, ; char* from
-		ptr @.TypeMapEntry.16565_to; char* to
+		ptr @.TypeMapEntry.16567_to; char* to
 	}, ; 9152
 	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16567_from, ; char* from
-		ptr @.TypeMapEntry.16568_to; char* to
+		ptr @.TypeMapEntry.16568_from, ; char* from
+		ptr @.TypeMapEntry.16569_to; char* to
 	}, ; 9153
 	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16569_from, ; char* from
-		ptr @.TypeMapEntry.16570_to; char* to
+		ptr @.TypeMapEntry.16570_from, ; char* from
+		ptr @.TypeMapEntry.16569_to; char* to
 	}, ; 9154
 	%struct.TypeMapEntry {
 		ptr @.TypeMapEntry.16571_from, ; char* from
@@ -36655,55 +36655,55 @@ target triple = "x86_64-unknown-linux-android21"
 	}, ; 9156
 	%struct.TypeMapEntry {
 		ptr @.TypeMapEntry.16575_from, ; char* from
-		ptr @.TypeMapEntry.16574_to; char* to
+		ptr @.TypeMapEntry.16576_to; char* to
 	}, ; 9157
 	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16576_from, ; char* from
-		ptr @.TypeMapEntry.16577_to; char* to
+		ptr @.TypeMapEntry.16577_from, ; char* from
+		ptr @.TypeMapEntry.16578_to; char* to
 	}, ; 9158
 	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16578_from, ; char* from
-		ptr @.TypeMapEntry.16577_to; char* to
+		ptr @.TypeMapEntry.16579_from, ; char* from
+		ptr @.TypeMapEntry.16578_to; char* to
 	}, ; 9159
 	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16579_from, ; char* from
-		ptr @.TypeMapEntry.16580_to; char* to
+		ptr @.TypeMapEntry.16580_from, ; char* from
+		ptr @.TypeMapEntry.16581_to; char* to
 	}, ; 9160
 	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16581_from, ; char* from
-		ptr @.TypeMapEntry.16580_to; char* to
+		ptr @.TypeMapEntry.16582_from, ; char* from
+		ptr @.TypeMapEntry.16581_to; char* to
 	}, ; 9161
 	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16582_from, ; char* from
-		ptr @.TypeMapEntry.16583_to; char* to
+		ptr @.TypeMapEntry.16583_from, ; char* from
+		ptr @.TypeMapEntry.16584_to; char* to
 	}, ; 9162
 	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16584_from, ; char* from
-		ptr @.TypeMapEntry.16583_to; char* to
+		ptr @.TypeMapEntry.16585_from, ; char* from
+		ptr @.TypeMapEntry.16584_to; char* to
 	}, ; 9163
 	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16585_from, ; char* from
-		ptr @.TypeMapEntry.16586_to; char* to
+		ptr @.TypeMapEntry.16586_from, ; char* from
+		ptr @.TypeMapEntry.16587_to; char* to
 	}, ; 9164
 	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16587_from, ; char* from
-		ptr @.TypeMapEntry.16588_to; char* to
+		ptr @.TypeMapEntry.16588_from, ; char* from
+		ptr @.TypeMapEntry.16587_to; char* to
 	}, ; 9165
 	%struct.TypeMapEntry {
 		ptr @.TypeMapEntry.16589_from, ; char* from
-		ptr @.TypeMapEntry.16588_to; char* to
+		ptr @.TypeMapEntry.16590_to; char* to
 	}, ; 9166
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16590_from, ; char* from
-		ptr @.TypeMapEntry.16586_to; char* to
-	}, ; 9167
 	%struct.TypeMapEntry {
 		ptr @.TypeMapEntry.16591_from, ; char* from
 		ptr @.TypeMapEntry.16592_to; char* to
-	}, ; 9168
+	}, ; 9167
 	%struct.TypeMapEntry {
 		ptr @.TypeMapEntry.16593_from, ; char* from
-		ptr @.TypeMapEntry.16594_to; char* to
+		ptr @.TypeMapEntry.16592_to; char* to
+	}, ; 9168
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16594_from, ; char* from
+		ptr @.TypeMapEntry.16590_to; char* to
 	}, ; 9169
 	%struct.TypeMapEntry {
 		ptr @.TypeMapEntry.16595_from, ; char* from
@@ -36759,15 +36759,15 @@ target triple = "x86_64-unknown-linux-android21"
 	}, ; 9182
 	%struct.TypeMapEntry {
 		ptr @.TypeMapEntry.16621_from, ; char* from
-		ptr @.TypeMapEntry.16620_to; char* to
+		ptr @.TypeMapEntry.16622_to; char* to
 	}, ; 9183
 	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16622_from, ; char* from
-		ptr @.TypeMapEntry.16623_to; char* to
+		ptr @.TypeMapEntry.16623_from, ; char* from
+		ptr @.TypeMapEntry.16624_to; char* to
 	}, ; 9184
 	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16624_from, ; char* from
-		ptr @.TypeMapEntry.16625_to; char* to
+		ptr @.TypeMapEntry.16625_from, ; char* from
+		ptr @.TypeMapEntry.16624_to; char* to
 	}, ; 9185
 	%struct.TypeMapEntry {
 		ptr @.TypeMapEntry.16626_from, ; char* from
@@ -36847,15 +36847,15 @@ target triple = "x86_64-unknown-linux-android21"
 	}, ; 9204
 	%struct.TypeMapEntry {
 		ptr @.TypeMapEntry.16664_from, ; char* from
-		ptr @.TypeMapEntry.16663_to; char* to
+		ptr @.TypeMapEntry.16665_to; char* to
 	}, ; 9205
 	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16665_from, ; char* from
-		ptr @.TypeMapEntry.16666_to; char* to
+		ptr @.TypeMapEntry.16666_from, ; char* from
+		ptr @.TypeMapEntry.16667_to; char* to
 	}, ; 9206
 	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16667_from, ; char* from
-		ptr @.TypeMapEntry.16668_to; char* to
+		ptr @.TypeMapEntry.16668_from, ; char* from
+		ptr @.TypeMapEntry.16667_to; char* to
 	}, ; 9207
 	%struct.TypeMapEntry {
 		ptr @.TypeMapEntry.16669_from, ; char* from
@@ -36875,15 +36875,15 @@ target triple = "x86_64-unknown-linux-android21"
 	}, ; 9211
 	%struct.TypeMapEntry {
 		ptr @.TypeMapEntry.16677_from, ; char* from
-		ptr @.TypeMapEntry.16676_to; char* to
+		ptr @.TypeMapEntry.16678_to; char* to
 	}, ; 9212
 	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16678_from, ; char* from
-		ptr @.TypeMapEntry.16679_to; char* to
+		ptr @.TypeMapEntry.16679_from, ; char* from
+		ptr @.TypeMapEntry.16680_to; char* to
 	}, ; 9213
 	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16680_from, ; char* from
-		ptr @.TypeMapEntry.16681_to; char* to
+		ptr @.TypeMapEntry.16681_from, ; char* from
+		ptr @.TypeMapEntry.16680_to; char* to
 	}, ; 9214
 	%struct.TypeMapEntry {
 		ptr @.TypeMapEntry.16682_from, ; char* from
@@ -36923,15 +36923,15 @@ target triple = "x86_64-unknown-linux-android21"
 	}, ; 9223
 	%struct.TypeMapEntry {
 		ptr @.TypeMapEntry.16700_from, ; char* from
-		ptr @.TypeMapEntry.16699_to; char* to
+		ptr @.TypeMapEntry.16701_to; char* to
 	}, ; 9224
 	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16701_from, ; char* from
-		ptr @.TypeMapEntry.16702_to; char* to
+		ptr @.TypeMapEntry.16702_from, ; char* from
+		ptr @.TypeMapEntry.16703_to; char* to
 	}, ; 9225
 	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16703_from, ; char* from
-		ptr @.TypeMapEntry.16704_to; char* to
+		ptr @.TypeMapEntry.16704_from, ; char* from
+		ptr @.TypeMapEntry.16703_to; char* to
 	}, ; 9226
 	%struct.TypeMapEntry {
 		ptr @.TypeMapEntry.16705_from, ; char* from
@@ -36963,23 +36963,23 @@ target triple = "x86_64-unknown-linux-android21"
 	}, ; 9233
 	%struct.TypeMapEntry {
 		ptr @.TypeMapEntry.16719_from, ; char* from
-		ptr @.TypeMapEntry.16718_to; char* to
+		ptr @.TypeMapEntry.16720_to; char* to
 	}, ; 9234
 	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16720_from, ; char* from
-		ptr @.TypeMapEntry.16721_to; char* to
+		ptr @.TypeMapEntry.16721_from, ; char* from
+		ptr @.TypeMapEntry.16722_to; char* to
 	}, ; 9235
 	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16722_from, ; char* from
-		ptr @.TypeMapEntry.16721_to; char* to
+		ptr @.TypeMapEntry.16723_from, ; char* from
+		ptr @.TypeMapEntry.16722_to; char* to
 	}, ; 9236
 	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16723_from, ; char* from
-		ptr @.TypeMapEntry.16724_to; char* to
+		ptr @.TypeMapEntry.16724_from, ; char* from
+		ptr @.TypeMapEntry.16725_to; char* to
 	}, ; 9237
 	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16725_from, ; char* from
-		ptr @.TypeMapEntry.16726_to; char* to
+		ptr @.TypeMapEntry.16726_from, ; char* from
+		ptr @.TypeMapEntry.16725_to; char* to
 	}, ; 9238
 	%struct.TypeMapEntry {
 		ptr @.TypeMapEntry.16727_from, ; char* from
@@ -37079,15 +37079,15 @@ target triple = "x86_64-unknown-linux-android21"
 	}, ; 9262
 	%struct.TypeMapEntry {
 		ptr @.TypeMapEntry.16775_from, ; char* from
-		ptr @.TypeMapEntry.16774_to; char* to
+		ptr @.TypeMapEntry.16776_to; char* to
 	}, ; 9263
 	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16776_from, ; char* from
-		ptr @.TypeMapEntry.16777_to; char* to
+		ptr @.TypeMapEntry.16777_from, ; char* from
+		ptr @.TypeMapEntry.16778_to; char* to
 	}, ; 9264
 	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16778_from, ; char* from
-		ptr @.TypeMapEntry.16779_to; char* to
+		ptr @.TypeMapEntry.16779_from, ; char* from
+		ptr @.TypeMapEntry.16778_to; char* to
 	}, ; 9265
 	%struct.TypeMapEntry {
 		ptr @.TypeMapEntry.16780_from, ; char* from
@@ -37163,15 +37163,15 @@ target triple = "x86_64-unknown-linux-android21"
 	}, ; 9283
 	%struct.TypeMapEntry {
 		ptr @.TypeMapEntry.16816_from, ; char* from
-		ptr @.TypeMapEntry.16815_to; char* to
+		ptr @.TypeMapEntry.16817_to; char* to
 	}, ; 9284
 	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16817_from, ; char* from
-		ptr @.TypeMapEntry.16818_to; char* to
+		ptr @.TypeMapEntry.16818_from, ; char* from
+		ptr @.TypeMapEntry.16819_to; char* to
 	}, ; 9285
 	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16819_from, ; char* from
-		ptr @.TypeMapEntry.16820_to; char* to
+		ptr @.TypeMapEntry.16820_from, ; char* from
+		ptr @.TypeMapEntry.16819_to; char* to
 	}, ; 9286
 	%struct.TypeMapEntry {
 		ptr @.TypeMapEntry.16821_from, ; char* from
@@ -37195,67 +37195,67 @@ target triple = "x86_64-unknown-linux-android21"
 	}, ; 9291
 	%struct.TypeMapEntry {
 		ptr @.TypeMapEntry.16831_from, ; char* from
-		ptr @.TypeMapEntry.16828_to; char* to
+		ptr @.TypeMapEntry.16832_to; char* to
 	}, ; 9292
 	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16832_from, ; char* from
-		ptr @.TypeMapEntry.16833_to; char* to
+		ptr @.TypeMapEntry.16833_from, ; char* from
+		ptr @.TypeMapEntry.16834_to; char* to
 	}, ; 9293
 	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16834_from, ; char* from
-		ptr @.TypeMapEntry.16833_to; char* to
-	}, ; 9294
-	%struct.TypeMapEntry {
 		ptr @.TypeMapEntry.16835_from, ; char* from
-		ptr @.TypeMapEntry.16826_to; char* to
-	}, ; 9295
+		ptr @.TypeMapEntry.16832_to; char* to
+	}, ; 9294
 	%struct.TypeMapEntry {
 		ptr @.TypeMapEntry.16836_from, ; char* from
 		ptr @.TypeMapEntry.16837_to; char* to
-	}, ; 9296
+	}, ; 9295
 	%struct.TypeMapEntry {
 		ptr @.TypeMapEntry.16838_from, ; char* from
 		ptr @.TypeMapEntry.16837_to; char* to
-	}, ; 9297
+	}, ; 9296
 	%struct.TypeMapEntry {
 		ptr @.TypeMapEntry.16839_from, ; char* from
-		ptr @.TypeMapEntry.16840_to; char* to
+		ptr @.TypeMapEntry.16830_to; char* to
+	}, ; 9297
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16840_from, ; char* from
+		ptr @.TypeMapEntry.16841_to; char* to
 	}, ; 9298
 	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16841_from, ; char* from
-		ptr @.TypeMapEntry.16842_to; char* to
+		ptr @.TypeMapEntry.16842_from, ; char* from
+		ptr @.TypeMapEntry.16841_to; char* to
 	}, ; 9299
 	%struct.TypeMapEntry {
 		ptr @.TypeMapEntry.16843_from, ; char* from
-		ptr @.TypeMapEntry.16840_to; char* to
+		ptr @.TypeMapEntry.16844_to; char* to
 	}, ; 9300
 	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16844_from, ; char* from
-		ptr @.TypeMapEntry.16845_to; char* to
+		ptr @.TypeMapEntry.16845_from, ; char* from
+		ptr @.TypeMapEntry.16846_to; char* to
 	}, ; 9301
 	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16846_from, ; char* from
-		ptr @.TypeMapEntry.16845_to; char* to
+		ptr @.TypeMapEntry.16847_from, ; char* from
+		ptr @.TypeMapEntry.16844_to; char* to
 	}, ; 9302
 	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16847_from, ; char* from
-		ptr @.TypeMapEntry.16848_to; char* to
+		ptr @.TypeMapEntry.16848_from, ; char* from
+		ptr @.TypeMapEntry.16849_to; char* to
 	}, ; 9303
 	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16849_from, ; char* from
-		ptr @.TypeMapEntry.16850_to; char* to
+		ptr @.TypeMapEntry.16850_from, ; char* from
+		ptr @.TypeMapEntry.16849_to; char* to
 	}, ; 9304
 	%struct.TypeMapEntry {
 		ptr @.TypeMapEntry.16851_from, ; char* from
-		ptr @.TypeMapEntry.16850_to; char* to
+		ptr @.TypeMapEntry.16852_to; char* to
 	}, ; 9305
 	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16852_from, ; char* from
-		ptr @.TypeMapEntry.16853_to; char* to
+		ptr @.TypeMapEntry.16853_from, ; char* from
+		ptr @.TypeMapEntry.16854_to; char* to
 	}, ; 9306
 	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16854_from, ; char* from
-		ptr @.TypeMapEntry.16855_to; char* to
+		ptr @.TypeMapEntry.16855_from, ; char* from
+		ptr @.TypeMapEntry.16854_to; char* to
 	}, ; 9307
 	%struct.TypeMapEntry {
 		ptr @.TypeMapEntry.16856_from, ; char* from
@@ -37275,47 +37275,47 @@ target triple = "x86_64-unknown-linux-android21"
 	}, ; 9311
 	%struct.TypeMapEntry {
 		ptr @.TypeMapEntry.16864_from, ; char* from
-		ptr @.TypeMapEntry.16863_to; char* to
+		ptr @.TypeMapEntry.16865_to; char* to
 	}, ; 9312
 	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16865_from, ; char* from
-		ptr @.TypeMapEntry.16866_to; char* to
+		ptr @.TypeMapEntry.16866_from, ; char* from
+		ptr @.TypeMapEntry.16867_to; char* to
 	}, ; 9313
 	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16867_from, ; char* from
-		ptr @.TypeMapEntry.16866_to; char* to
+		ptr @.TypeMapEntry.16868_from, ; char* from
+		ptr @.TypeMapEntry.16867_to; char* to
 	}, ; 9314
 	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16868_from, ; char* from
-		ptr @.TypeMapEntry.16869_to; char* to
+		ptr @.TypeMapEntry.16869_from, ; char* from
+		ptr @.TypeMapEntry.16870_to; char* to
 	}, ; 9315
 	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16870_from, ; char* from
-		ptr @.TypeMapEntry.16869_to; char* to
+		ptr @.TypeMapEntry.16871_from, ; char* from
+		ptr @.TypeMapEntry.16870_to; char* to
 	}, ; 9316
 	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16871_from, ; char* from
-		ptr @.TypeMapEntry.16872_to; char* to
+		ptr @.TypeMapEntry.16872_from, ; char* from
+		ptr @.TypeMapEntry.16873_to; char* to
 	}, ; 9317
 	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16873_from, ; char* from
-		ptr @.TypeMapEntry.16872_to; char* to
+		ptr @.TypeMapEntry.16874_from, ; char* from
+		ptr @.TypeMapEntry.16873_to; char* to
 	}, ; 9318
 	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16874_from, ; char* from
-		ptr @.TypeMapEntry.16875_to; char* to
+		ptr @.TypeMapEntry.16875_from, ; char* from
+		ptr @.TypeMapEntry.16876_to; char* to
 	}, ; 9319
 	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16876_from, ; char* from
-		ptr @.TypeMapEntry.16875_to; char* to
+		ptr @.TypeMapEntry.16877_from, ; char* from
+		ptr @.TypeMapEntry.16876_to; char* to
 	}, ; 9320
 	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16877_from, ; char* from
-		ptr @.TypeMapEntry.16878_to; char* to
+		ptr @.TypeMapEntry.16878_from, ; char* from
+		ptr @.TypeMapEntry.16879_to; char* to
 	}, ; 9321
 	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16879_from, ; char* from
-		ptr @.TypeMapEntry.16880_to; char* to
+		ptr @.TypeMapEntry.16880_from, ; char* from
+		ptr @.TypeMapEntry.16879_to; char* to
 	}, ; 9322
 	%struct.TypeMapEntry {
 		ptr @.TypeMapEntry.16881_from, ; char* from
@@ -37371,63 +37371,63 @@ target triple = "x86_64-unknown-linux-android21"
 	}, ; 9335
 	%struct.TypeMapEntry {
 		ptr @.TypeMapEntry.16907_from, ; char* from
-		ptr @.TypeMapEntry.16906_to; char* to
+		ptr @.TypeMapEntry.16908_to; char* to
 	}, ; 9336
 	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16908_from, ; char* from
-		ptr @.TypeMapEntry.16909_to; char* to
+		ptr @.TypeMapEntry.16909_from, ; char* from
+		ptr @.TypeMapEntry.16910_to; char* to
 	}, ; 9337
 	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16910_from, ; char* from
-		ptr @.TypeMapEntry.16911_to; char* to
+		ptr @.TypeMapEntry.16911_from, ; char* from
+		ptr @.TypeMapEntry.16910_to; char* to
 	}, ; 9338
 	%struct.TypeMapEntry {
 		ptr @.TypeMapEntry.16912_from, ; char* from
-		ptr @.TypeMapEntry.16911_to; char* to
+		ptr @.TypeMapEntry.16913_to; char* to
 	}, ; 9339
 	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16913_from, ; char* from
-		ptr @.TypeMapEntry.16914_to; char* to
+		ptr @.TypeMapEntry.16914_from, ; char* from
+		ptr @.TypeMapEntry.16915_to; char* to
 	}, ; 9340
 	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16915_from, ; char* from
-		ptr @.TypeMapEntry.16916_to; char* to
+		ptr @.TypeMapEntry.16916_from, ; char* from
+		ptr @.TypeMapEntry.16915_to; char* to
 	}, ; 9341
 	%struct.TypeMapEntry {
 		ptr @.TypeMapEntry.16917_from, ; char* from
-		ptr @.TypeMapEntry.16916_to; char* to
+		ptr @.TypeMapEntry.16918_to; char* to
 	}, ; 9342
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16918_from, ; char* from
-		ptr @.TypeMapEntry.16914_to; char* to
-	}, ; 9343
 	%struct.TypeMapEntry {
 		ptr @.TypeMapEntry.16919_from, ; char* from
 		ptr @.TypeMapEntry.16920_to; char* to
-	}, ; 9344
+	}, ; 9343
 	%struct.TypeMapEntry {
 		ptr @.TypeMapEntry.16921_from, ; char* from
-		ptr @.TypeMapEntry.16922_to; char* to
+		ptr @.TypeMapEntry.16920_to; char* to
+	}, ; 9344
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16922_from, ; char* from
+		ptr @.TypeMapEntry.16918_to; char* to
 	}, ; 9345
 	%struct.TypeMapEntry {
 		ptr @.TypeMapEntry.16923_from, ; char* from
-		ptr @.TypeMapEntry.16920_to; char* to
+		ptr @.TypeMapEntry.16924_to; char* to
 	}, ; 9346
 	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16924_from, ; char* from
-		ptr @.TypeMapEntry.16925_to; char* to
+		ptr @.TypeMapEntry.16925_from, ; char* from
+		ptr @.TypeMapEntry.16926_to; char* to
 	}, ; 9347
 	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16926_from, ; char* from
-		ptr @.TypeMapEntry.16925_to; char* to
+		ptr @.TypeMapEntry.16927_from, ; char* from
+		ptr @.TypeMapEntry.16924_to; char* to
 	}, ; 9348
 	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16927_from, ; char* from
-		ptr @.TypeMapEntry.16928_to; char* to
+		ptr @.TypeMapEntry.16928_from, ; char* from
+		ptr @.TypeMapEntry.16929_to; char* to
 	}, ; 9349
 	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16929_from, ; char* from
-		ptr @.TypeMapEntry.16930_to; char* to
+		ptr @.TypeMapEntry.16930_from, ; char* from
+		ptr @.TypeMapEntry.16929_to; char* to
 	}, ; 9350
 	%struct.TypeMapEntry {
 		ptr @.TypeMapEntry.16931_from, ; char* from
@@ -37447,15 +37447,15 @@ target triple = "x86_64-unknown-linux-android21"
 	}, ; 9354
 	%struct.TypeMapEntry {
 		ptr @.TypeMapEntry.16939_from, ; char* from
-		ptr @.TypeMapEntry.16938_to; char* to
+		ptr @.TypeMapEntry.16940_to; char* to
 	}, ; 9355
 	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16940_from, ; char* from
-		ptr @.TypeMapEntry.16941_to; char* to
+		ptr @.TypeMapEntry.16941_from, ; char* from
+		ptr @.TypeMapEntry.16942_to; char* to
 	}, ; 9356
 	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16942_from, ; char* from
-		ptr @.TypeMapEntry.16943_to; char* to
+		ptr @.TypeMapEntry.16943_from, ; char* from
+		ptr @.TypeMapEntry.16942_to; char* to
 	}, ; 9357
 	%struct.TypeMapEntry {
 		ptr @.TypeMapEntry.16944_from, ; char* from
@@ -37463,23 +37463,23 @@ target triple = "x86_64-unknown-linux-android21"
 	}, ; 9358
 	%struct.TypeMapEntry {
 		ptr @.TypeMapEntry.16946_from, ; char* from
-		ptr @.TypeMapEntry.16945_to; char* to
+		ptr @.TypeMapEntry.16947_to; char* to
 	}, ; 9359
 	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16947_from, ; char* from
-		ptr @.TypeMapEntry.16948_to; char* to
+		ptr @.TypeMapEntry.16948_from, ; char* from
+		ptr @.TypeMapEntry.16949_to; char* to
 	}, ; 9360
 	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16949_from, ; char* from
-		ptr @.TypeMapEntry.16948_to; char* to
+		ptr @.TypeMapEntry.16950_from, ; char* from
+		ptr @.TypeMapEntry.16949_to; char* to
 	}, ; 9361
 	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16950_from, ; char* from
-		ptr @.TypeMapEntry.16951_to; char* to
+		ptr @.TypeMapEntry.16951_from, ; char* from
+		ptr @.TypeMapEntry.16952_to; char* to
 	}, ; 9362
 	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16952_from, ; char* from
-		ptr @.TypeMapEntry.16953_to; char* to
+		ptr @.TypeMapEntry.16953_from, ; char* from
+		ptr @.TypeMapEntry.16952_to; char* to
 	}, ; 9363
 	%struct.TypeMapEntry {
 		ptr @.TypeMapEntry.16954_from, ; char* from
@@ -37491,35 +37491,35 @@ target triple = "x86_64-unknown-linux-android21"
 	}, ; 9365
 	%struct.TypeMapEntry {
 		ptr @.TypeMapEntry.16958_from, ; char* from
-		ptr @.TypeMapEntry.16957_to; char* to
+		ptr @.TypeMapEntry.16959_to; char* to
 	}, ; 9366
 	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16959_from, ; char* from
-		ptr @.TypeMapEntry.16960_to; char* to
+		ptr @.TypeMapEntry.16960_from, ; char* from
+		ptr @.TypeMapEntry.16961_to; char* to
 	}, ; 9367
 	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16961_from, ; char* from
-		ptr @.TypeMapEntry.16960_to; char* to
+		ptr @.TypeMapEntry.16962_from, ; char* from
+		ptr @.TypeMapEntry.16961_to; char* to
 	}, ; 9368
 	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16962_from, ; char* from
-		ptr @.TypeMapEntry.16963_to; char* to
+		ptr @.TypeMapEntry.16963_from, ; char* from
+		ptr @.TypeMapEntry.16964_to; char* to
 	}, ; 9369
 	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16964_from, ; char* from
-		ptr @.TypeMapEntry.16965_to; char* to
+		ptr @.TypeMapEntry.16965_from, ; char* from
+		ptr @.TypeMapEntry.16964_to; char* to
 	}, ; 9370
 	%struct.TypeMapEntry {
 		ptr @.TypeMapEntry.16966_from, ; char* from
-		ptr @.TypeMapEntry.16963_to; char* to
+		ptr @.TypeMapEntry.16967_to; char* to
 	}, ; 9371
 	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16967_from, ; char* from
-		ptr @.TypeMapEntry.16968_to; char* to
+		ptr @.TypeMapEntry.16968_from, ; char* from
+		ptr @.TypeMapEntry.16969_to; char* to
 	}, ; 9372
 	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16969_from, ; char* from
-		ptr @.TypeMapEntry.16970_to; char* to
+		ptr @.TypeMapEntry.16970_from, ; char* from
+		ptr @.TypeMapEntry.16967_to; char* to
 	}, ; 9373
 	%struct.TypeMapEntry {
 		ptr @.TypeMapEntry.16971_from, ; char* from
@@ -37527,51 +37527,51 @@ target triple = "x86_64-unknown-linux-android21"
 	}, ; 9374
 	%struct.TypeMapEntry {
 		ptr @.TypeMapEntry.16973_from, ; char* from
-		ptr @.TypeMapEntry.16972_to; char* to
+		ptr @.TypeMapEntry.16974_to; char* to
 	}, ; 9375
 	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16974_from, ; char* from
-		ptr @.TypeMapEntry.16975_to; char* to
+		ptr @.TypeMapEntry.16975_from, ; char* from
+		ptr @.TypeMapEntry.16976_to; char* to
 	}, ; 9376
 	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16976_from, ; char* from
-		ptr @.TypeMapEntry.16975_to; char* to
+		ptr @.TypeMapEntry.16977_from, ; char* from
+		ptr @.TypeMapEntry.16976_to; char* to
 	}, ; 9377
 	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16977_from, ; char* from
-		ptr @.TypeMapEntry.16978_to; char* to
+		ptr @.TypeMapEntry.16978_from, ; char* from
+		ptr @.TypeMapEntry.16979_to; char* to
 	}, ; 9378
 	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16979_from, ; char* from
-		ptr @.TypeMapEntry.16978_to; char* to
+		ptr @.TypeMapEntry.16980_from, ; char* from
+		ptr @.TypeMapEntry.16979_to; char* to
 	}, ; 9379
 	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16980_from, ; char* from
-		ptr @.TypeMapEntry.16981_to; char* to
+		ptr @.TypeMapEntry.16981_from, ; char* from
+		ptr @.TypeMapEntry.16982_to; char* to
 	}, ; 9380
 	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16982_from, ; char* from
-		ptr @.TypeMapEntry.16981_to; char* to
+		ptr @.TypeMapEntry.16983_from, ; char* from
+		ptr @.TypeMapEntry.16982_to; char* to
 	}, ; 9381
 	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16983_from, ; char* from
-		ptr @.TypeMapEntry.16984_to; char* to
+		ptr @.TypeMapEntry.16984_from, ; char* from
+		ptr @.TypeMapEntry.16985_to; char* to
 	}, ; 9382
 	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16985_from, ; char* from
-		ptr @.TypeMapEntry.16986_to; char* to
+		ptr @.TypeMapEntry.16986_from, ; char* from
+		ptr @.TypeMapEntry.16985_to; char* to
 	}, ; 9383
 	%struct.TypeMapEntry {
 		ptr @.TypeMapEntry.16987_from, ; char* from
-		ptr @.TypeMapEntry.16986_to; char* to
+		ptr @.TypeMapEntry.16988_to; char* to
 	}, ; 9384
 	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16988_from, ; char* from
-		ptr @.TypeMapEntry.16989_to; char* to
+		ptr @.TypeMapEntry.16989_from, ; char* from
+		ptr @.TypeMapEntry.16990_to; char* to
 	}, ; 9385
 	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16990_from, ; char* from
-		ptr @.TypeMapEntry.16991_to; char* to
+		ptr @.TypeMapEntry.16991_from, ; char* from
+		ptr @.TypeMapEntry.16990_to; char* to
 	}, ; 9386
 	%struct.TypeMapEntry {
 		ptr @.TypeMapEntry.16992_from, ; char* from
@@ -37591,27 +37591,27 @@ target triple = "x86_64-unknown-linux-android21"
 	}, ; 9390
 	%struct.TypeMapEntry {
 		ptr @.TypeMapEntry.17000_from, ; char* from
-		ptr @.TypeMapEntry.16999_to; char* to
+		ptr @.TypeMapEntry.17001_to; char* to
 	}, ; 9391
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.17001_from, ; char* from
-		ptr @.TypeMapEntry.16997_to; char* to
-	}, ; 9392
 	%struct.TypeMapEntry {
 		ptr @.TypeMapEntry.17002_from, ; char* from
 		ptr @.TypeMapEntry.17003_to; char* to
-	}, ; 9393
+	}, ; 9392
 	%struct.TypeMapEntry {
 		ptr @.TypeMapEntry.17004_from, ; char* from
 		ptr @.TypeMapEntry.17003_to; char* to
-	}, ; 9394
+	}, ; 9393
 	%struct.TypeMapEntry {
 		ptr @.TypeMapEntry.17005_from, ; char* from
-		ptr @.TypeMapEntry.17006_to; char* to
+		ptr @.TypeMapEntry.17001_to; char* to
+	}, ; 9394
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.17006_from, ; char* from
+		ptr @.TypeMapEntry.17007_to; char* to
 	}, ; 9395
 	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.17007_from, ; char* from
-		ptr @.TypeMapEntry.17008_to; char* to
+		ptr @.TypeMapEntry.17008_from, ; char* from
+		ptr @.TypeMapEntry.17007_to; char* to
 	}, ; 9396
 	%struct.TypeMapEntry {
 		ptr @.TypeMapEntry.17009_from, ; char* from
@@ -37627,15 +37627,15 @@ target triple = "x86_64-unknown-linux-android21"
 	}, ; 9399
 	%struct.TypeMapEntry {
 		ptr @.TypeMapEntry.17015_from, ; char* from
-		ptr @.TypeMapEntry.17014_to; char* to
+		ptr @.TypeMapEntry.17016_to; char* to
 	}, ; 9400
 	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.17016_from, ; char* from
-		ptr @.TypeMapEntry.17017_to; char* to
+		ptr @.TypeMapEntry.17017_from, ; char* from
+		ptr @.TypeMapEntry.17018_to; char* to
 	}, ; 9401
 	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.17018_from, ; char* from
-		ptr @.TypeMapEntry.17019_to; char* to
+		ptr @.TypeMapEntry.17019_from, ; char* from
+		ptr @.TypeMapEntry.17018_to; char* to
 	}, ; 9402
 	%struct.TypeMapEntry {
 		ptr @.TypeMapEntry.17020_from, ; char* from
@@ -37671,15 +37671,15 @@ target triple = "x86_64-unknown-linux-android21"
 	}, ; 9410
 	%struct.TypeMapEntry {
 		ptr @.TypeMapEntry.17036_from, ; char* from
-		ptr @.TypeMapEntry.17035_to; char* to
+		ptr @.TypeMapEntry.17037_to; char* to
 	}, ; 9411
 	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.17037_from, ; char* from
-		ptr @.TypeMapEntry.17038_to; char* to
+		ptr @.TypeMapEntry.17038_from, ; char* from
+		ptr @.TypeMapEntry.17039_to; char* to
 	}, ; 9412
 	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.17039_from, ; char* from
-		ptr @.TypeMapEntry.17040_to; char* to
+		ptr @.TypeMapEntry.17040_from, ; char* from
+		ptr @.TypeMapEntry.17039_to; char* to
 	}, ; 9413
 	%struct.TypeMapEntry {
 		ptr @.TypeMapEntry.17041_from, ; char* from
@@ -37707,27 +37707,27 @@ target triple = "x86_64-unknown-linux-android21"
 	}, ; 9419
 	%struct.TypeMapEntry {
 		ptr @.TypeMapEntry.17053_from, ; char* from
-		ptr @.TypeMapEntry.17052_to; char* to
+		ptr @.TypeMapEntry.17054_to; char* to
 	}, ; 9420
 	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.17054_from, ; char* from
-		ptr @.TypeMapEntry.17055_to; char* to
+		ptr @.TypeMapEntry.17055_from, ; char* from
+		ptr @.TypeMapEntry.17056_to; char* to
 	}, ; 9421
 	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.17056_from, ; char* from
-		ptr @.TypeMapEntry.17057_to; char* to
+		ptr @.TypeMapEntry.17057_from, ; char* from
+		ptr @.TypeMapEntry.17056_to; char* to
 	}, ; 9422
 	%struct.TypeMapEntry {
 		ptr @.TypeMapEntry.17058_from, ; char* from
-		ptr @.TypeMapEntry.17057_to; char* to
+		ptr @.TypeMapEntry.17059_to; char* to
 	}, ; 9423
 	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.17059_from, ; char* from
-		ptr @.TypeMapEntry.17060_to; char* to
+		ptr @.TypeMapEntry.17060_from, ; char* from
+		ptr @.TypeMapEntry.17061_to; char* to
 	}, ; 9424
 	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.17061_from, ; char* from
-		ptr @.TypeMapEntry.17062_to; char* to
+		ptr @.TypeMapEntry.17062_from, ; char* from
+		ptr @.TypeMapEntry.17061_to; char* to
 	}, ; 9425
 	%struct.TypeMapEntry {
 		ptr @.TypeMapEntry.17063_from, ; char* from
@@ -37743,31 +37743,31 @@ target triple = "x86_64-unknown-linux-android21"
 	}, ; 9428
 	%struct.TypeMapEntry {
 		ptr @.TypeMapEntry.17069_from, ; char* from
-		ptr @.TypeMapEntry.17068_to; char* to
+		ptr @.TypeMapEntry.17070_to; char* to
 	}, ; 9429
 	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.17070_from, ; char* from
-		ptr @.TypeMapEntry.17071_to; char* to
+		ptr @.TypeMapEntry.17071_from, ; char* from
+		ptr @.TypeMapEntry.17072_to; char* to
 	}, ; 9430
 	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.17072_from, ; char* from
-		ptr @.TypeMapEntry.17071_to; char* to
+		ptr @.TypeMapEntry.17073_from, ; char* from
+		ptr @.TypeMapEntry.17072_to; char* to
 	}, ; 9431
 	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.17073_from, ; char* from
-		ptr @.TypeMapEntry.17074_to; char* to
+		ptr @.TypeMapEntry.17074_from, ; char* from
+		ptr @.TypeMapEntry.17075_to; char* to
 	}, ; 9432
 	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.17075_from, ; char* from
-		ptr @.TypeMapEntry.17074_to; char* to
+		ptr @.TypeMapEntry.17076_from, ; char* from
+		ptr @.TypeMapEntry.17075_to; char* to
 	}, ; 9433
 	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.17076_from, ; char* from
-		ptr @.TypeMapEntry.17077_to; char* to
+		ptr @.TypeMapEntry.17077_from, ; char* from
+		ptr @.TypeMapEntry.17078_to; char* to
 	}, ; 9434
 	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.17078_from, ; char* from
-		ptr @.TypeMapEntry.17079_to; char* to
+		ptr @.TypeMapEntry.17079_from, ; char* from
+		ptr @.TypeMapEntry.17078_to; char* to
 	}, ; 9435
 	%struct.TypeMapEntry {
 		ptr @.TypeMapEntry.17080_from, ; char* from
@@ -37775,15 +37775,15 @@ target triple = "x86_64-unknown-linux-android21"
 	}, ; 9436
 	%struct.TypeMapEntry {
 		ptr @.TypeMapEntry.17082_from, ; char* from
-		ptr @.TypeMapEntry.17081_to; char* to
+		ptr @.TypeMapEntry.17083_to; char* to
 	}, ; 9437
 	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.17083_from, ; char* from
-		ptr @.TypeMapEntry.17084_to; char* to
+		ptr @.TypeMapEntry.17084_from, ; char* from
+		ptr @.TypeMapEntry.17085_to; char* to
 	}, ; 9438
 	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.17085_from, ; char* from
-		ptr @.TypeMapEntry.17086_to; char* to
+		ptr @.TypeMapEntry.17086_from, ; char* from
+		ptr @.TypeMapEntry.17085_to; char* to
 	}, ; 9439
 	%struct.TypeMapEntry {
 		ptr @.TypeMapEntry.17087_from, ; char* from
@@ -96937,1744 +96937,1744 @@ target triple = "x86_64-unknown-linux-android21"
 		ptr @.TypeMapEntry.16255_from; char* to
 	}, ; 8460
 	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16285_to, ; char* from
-		ptr @.TypeMapEntry.16284_from; char* to
+		ptr @.TypeMapEntry.16289_to, ; char* from
+		ptr @.TypeMapEntry.16288_from; char* to
 	}, ; 8461
 	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16285_to, ; char* from
-		ptr @.TypeMapEntry.16284_from; char* to
+		ptr @.TypeMapEntry.16289_to, ; char* from
+		ptr @.TypeMapEntry.16288_from; char* to
 	}, ; 8462
 	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16288_to, ; char* from
-		ptr @.TypeMapEntry.16287_from; char* to
+		ptr @.TypeMapEntry.16292_to, ; char* from
+		ptr @.TypeMapEntry.16291_from; char* to
 	}, ; 8463
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16311_to, ; char* from
-		ptr @.TypeMapEntry.16310_from; char* to
-	}, ; 8464
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16308_to, ; char* from
-		ptr null; char* to
-	}, ; 8465
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16308_to, ; char* from
-		ptr null; char* to
-	}, ; 8466
 	%struct.TypeMapEntry {
 		ptr @.TypeMapEntry.16315_to, ; char* from
 		ptr @.TypeMapEntry.16314_from; char* to
-	}, ; 8467
+	}, ; 8464
 	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16313_to, ; char* from
-		ptr @.TypeMapEntry.16312_from; char* to
-	}, ; 8468
+		ptr @.TypeMapEntry.16312_to, ; char* from
+		ptr null; char* to
+	}, ; 8465
 	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16317_to, ; char* from
-		ptr @.TypeMapEntry.16316_from; char* to
-	}, ; 8469
+		ptr @.TypeMapEntry.16312_to, ; char* from
+		ptr null; char* to
+	}, ; 8466
 	%struct.TypeMapEntry {
 		ptr @.TypeMapEntry.16319_to, ; char* from
 		ptr @.TypeMapEntry.16318_from; char* to
-	}, ; 8470
+	}, ; 8467
 	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16327_to, ; char* from
-		ptr @.TypeMapEntry.16326_from; char* to
-	}, ; 8471
+		ptr @.TypeMapEntry.16317_to, ; char* from
+		ptr @.TypeMapEntry.16316_from; char* to
+	}, ; 8468
 	%struct.TypeMapEntry {
 		ptr @.TypeMapEntry.16321_to, ; char* from
+		ptr @.TypeMapEntry.16320_from; char* to
+	}, ; 8469
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16323_to, ; char* from
+		ptr @.TypeMapEntry.16322_from; char* to
+	}, ; 8470
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16331_to, ; char* from
+		ptr @.TypeMapEntry.16330_from; char* to
+	}, ; 8471
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16325_to, ; char* from
 		ptr null; char* to
 	}, ; 8472
 	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16321_to, ; char* from
+		ptr @.TypeMapEntry.16325_to, ; char* from
 		ptr null; char* to
 	}, ; 8473
 	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16324_to, ; char* from
+		ptr @.TypeMapEntry.16328_to, ; char* from
 		ptr null; char* to
 	}, ; 8474
 	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16324_to, ; char* from
+		ptr @.TypeMapEntry.16328_to, ; char* from
 		ptr null; char* to
 	}, ; 8475
 	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16861_to, ; char* from
-		ptr @.TypeMapEntry.16860_from; char* to
+		ptr @.TypeMapEntry.16865_to, ; char* from
+		ptr @.TypeMapEntry.16864_from; char* to
 	}, ; 8476
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16880_to, ; char* from
-		ptr @.TypeMapEntry.16879_from; char* to
-	}, ; 8477
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16904_to, ; char* from
-		ptr @.TypeMapEntry.16903_from; char* to
-	}, ; 8478
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16894_to, ; char* from
-		ptr @.TypeMapEntry.16893_from; char* to
-	}, ; 8479
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16896_to, ; char* from
-		ptr @.TypeMapEntry.16895_from; char* to
-	}, ; 8480
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16898_to, ; char* from
-		ptr @.TypeMapEntry.16897_from; char* to
-	}, ; 8481
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16900_to, ; char* from
-		ptr @.TypeMapEntry.16899_from; char* to
-	}, ; 8482
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16902_to, ; char* from
-		ptr @.TypeMapEntry.16901_from; char* to
-	}, ; 8483
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.17021_to, ; char* from
-		ptr @.TypeMapEntry.17020_from; char* to
-	}, ; 8484
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.17023_to, ; char* from
-		ptr @.TypeMapEntry.17022_from; char* to
-	}, ; 8485
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.17035_to, ; char* from
-		ptr @.TypeMapEntry.17034_from; char* to
-	}, ; 8486
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.17035_to, ; char* from
-		ptr @.TypeMapEntry.17034_from; char* to
-	}, ; 8487
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16283_to, ; char* from
-		ptr @.TypeMapEntry.16282_from; char* to
-	}, ; 8488
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16279_to, ; char* from
-		ptr @.TypeMapEntry.16278_from; char* to
-	}, ; 8489
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16281_to, ; char* from
-		ptr @.TypeMapEntry.16280_from; char* to
-	}, ; 8490
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16297_to, ; char* from
-		ptr null; char* to
-	}, ; 8491
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16297_to, ; char* from
-		ptr null; char* to
-	}, ; 8492
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16299_to, ; char* from
-		ptr null; char* to
-	}, ; 8493
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16299_to, ; char* from
-		ptr null; char* to
-	}, ; 8494
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16302_to, ; char* from
-		ptr null; char* to
-	}, ; 8495
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16302_to, ; char* from
-		ptr null; char* to
-	}, ; 8496
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16293_to, ; char* from
-		ptr @.TypeMapEntry.16292_from; char* to
-	}, ; 8497
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16295_to, ; char* from
-		ptr @.TypeMapEntry.16294_from; char* to
-	}, ; 8498
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16306_to, ; char* from
-		ptr @.TypeMapEntry.16305_from; char* to
-	}, ; 8499
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16380_to, ; char* from
-		ptr @.TypeMapEntry.16379_from; char* to
-	}, ; 8500
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16382_to, ; char* from
-		ptr @.TypeMapEntry.16381_from; char* to
-	}, ; 8501
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16384_to, ; char* from
-		ptr @.TypeMapEntry.16383_from; char* to
-	}, ; 8502
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16500_to, ; char* from
-		ptr null; char* to
-	}, ; 8503
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16500_to, ; char* from
-		ptr null; char* to
-	}, ; 8504
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16498_to, ; char* from
-		ptr @.TypeMapEntry.16497_from; char* to
-	}, ; 8505
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16503_to, ; char* from
-		ptr null; char* to
-	}, ; 8506
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16503_to, ; char* from
-		ptr null; char* to
-	}, ; 8507
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16521_to, ; char* from
-		ptr @.TypeMapEntry.16520_from; char* to
-	}, ; 8508
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16523_to, ; char* from
-		ptr @.TypeMapEntry.16522_from; char* to
-	}, ; 8509
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16506_to, ; char* from
-		ptr null; char* to
-	}, ; 8510
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16506_to, ; char* from
-		ptr null; char* to
-	}, ; 8511
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16674_to, ; char* from
-		ptr @.TypeMapEntry.16673_from; char* to
-	}, ; 8512
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16679_to, ; char* from
-		ptr @.TypeMapEntry.16678_from; char* to
-	}, ; 8513
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16676_to, ; char* from
-		ptr null; char* to
-	}, ; 8514
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16676_to, ; char* from
-		ptr null; char* to
-	}, ; 8515
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16681_to, ; char* from
-		ptr @.TypeMapEntry.16680_from; char* to
-	}, ; 8516
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16683_to, ; char* from
-		ptr @.TypeMapEntry.16682_from; char* to
-	}, ; 8517
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16509_to, ; char* from
-		ptr null; char* to
-	}, ; 8518
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16509_to, ; char* from
-		ptr null; char* to
-	}, ; 8519
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16512_to, ; char* from
-		ptr null; char* to
-	}, ; 8520
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16512_to, ; char* from
-		ptr null; char* to
-	}, ; 8521
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16515_to, ; char* from
-		ptr null; char* to
-	}, ; 8522
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16515_to, ; char* from
-		ptr null; char* to
-	}, ; 8523
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16329_to, ; char* from
-		ptr @.TypeMapEntry.16328_from; char* to
-	}, ; 8524
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16331_to, ; char* from
-		ptr @.TypeMapEntry.16330_from; char* to
-	}, ; 8525
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16331_to, ; char* from
-		ptr @.TypeMapEntry.16330_from; char* to
-	}, ; 8526
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16334_to, ; char* from
-		ptr @.TypeMapEntry.16333_from; char* to
-	}, ; 8527
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16346_to, ; char* from
-		ptr null; char* to
-	}, ; 8528
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16346_to, ; char* from
-		ptr null; char* to
-	}, ; 8529
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16348_to, ; char* from
-		ptr null; char* to
-	}, ; 8530
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16348_to, ; char* from
-		ptr null; char* to
-	}, ; 8531
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16352_to, ; char* from
-		ptr null; char* to
-	}, ; 8532
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16352_to, ; char* from
-		ptr null; char* to
-	}, ; 8533
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16354_to, ; char* from
-		ptr null; char* to
-	}, ; 8534
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16354_to, ; char* from
-		ptr null; char* to
-	}, ; 8535
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16336_to, ; char* from
-		ptr @.TypeMapEntry.16335_from; char* to
-	}, ; 8536
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16338_to, ; char* from
-		ptr @.TypeMapEntry.16337_from; char* to
-	}, ; 8537
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16340_to, ; char* from
-		ptr @.TypeMapEntry.16339_from; char* to
-	}, ; 8538
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16342_to, ; char* from
-		ptr @.TypeMapEntry.16341_from; char* to
-	}, ; 8539
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16344_to, ; char* from
-		ptr @.TypeMapEntry.16343_from; char* to
-	}, ; 8540
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16360_to, ; char* from
-		ptr @.TypeMapEntry.16359_from; char* to
-	}, ; 8541
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16358_to, ; char* from
-		ptr @.TypeMapEntry.16357_from; char* to
-	}, ; 8542
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16362_to, ; char* from
-		ptr @.TypeMapEntry.16361_from; char* to
-	}, ; 8543
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16362_to, ; char* from
-		ptr @.TypeMapEntry.16361_from; char* to
-	}, ; 8544
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16374_to, ; char* from
-		ptr @.TypeMapEntry.16373_from; char* to
-	}, ; 8545
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16372_to, ; char* from
-		ptr @.TypeMapEntry.16371_from; char* to
-	}, ; 8546
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16376_to, ; char* from
-		ptr @.TypeMapEntry.16375_from; char* to
-	}, ; 8547
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16378_to, ; char* from
-		ptr @.TypeMapEntry.16377_from; char* to
-	}, ; 8548
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16368_to, ; char* from
-		ptr @.TypeMapEntry.16367_from; char* to
-	}, ; 8549
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16370_to, ; char* from
-		ptr @.TypeMapEntry.16369_from; char* to
-	}, ; 8550
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16365_to, ; char* from
-		ptr null; char* to
-	}, ; 8551
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16365_to, ; char* from
-		ptr null; char* to
-	}, ; 8552
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16463_to, ; char* from
-		ptr @.TypeMapEntry.16462_from; char* to
-	}, ; 8553
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16465_to, ; char* from
-		ptr @.TypeMapEntry.16464_from; char* to
-	}, ; 8554
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16465_to, ; char* from
-		ptr @.TypeMapEntry.16464_from; char* to
-	}, ; 8555
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16470_to, ; char* from
-		ptr @.TypeMapEntry.16469_from; char* to
-	}, ; 8556
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16468_to, ; char* from
-		ptr @.TypeMapEntry.16467_from; char* to
-	}, ; 8557
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16482_to, ; char* from
-		ptr @.TypeMapEntry.16481_from; char* to
-	}, ; 8558
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16484_to, ; char* from
-		ptr null; char* to
-	}, ; 8559
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16484_to, ; char* from
-		ptr null; char* to
-	}, ; 8560
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16490_to, ; char* from
-		ptr @.TypeMapEntry.16489_from; char* to
-	}, ; 8561
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16487_to, ; char* from
-		ptr null; char* to
-	}, ; 8562
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16487_to, ; char* from
-		ptr null; char* to
-	}, ; 8563
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16396_to, ; char* from
-		ptr null; char* to
-	}, ; 8564
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16396_to, ; char* from
-		ptr null; char* to
-	}, ; 8565
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16389_to, ; char* from
-		ptr @.TypeMapEntry.16388_from; char* to
-	}, ; 8566
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16389_to, ; char* from
-		ptr @.TypeMapEntry.16388_from; char* to
-	}, ; 8567
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16399_to, ; char* from
-		ptr null; char* to
-	}, ; 8568
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16399_to, ; char* from
-		ptr null; char* to
-	}, ; 8569
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16392_to, ; char* from
-		ptr @.TypeMapEntry.16391_from; char* to
-	}, ; 8570
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16394_to, ; char* from
-		ptr @.TypeMapEntry.16393_from; char* to
-	}, ; 8571
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16408_to, ; char* from
-		ptr @.TypeMapEntry.16407_from; char* to
-	}, ; 8572
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16410_to, ; char* from
-		ptr @.TypeMapEntry.16409_from; char* to
-	}, ; 8573
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16412_to, ; char* from
-		ptr @.TypeMapEntry.16411_from; char* to
-	}, ; 8574
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16402_to, ; char* from
-		ptr null; char* to
-	}, ; 8575
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16402_to, ; char* from
-		ptr null; char* to
-	}, ; 8576
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16405_to, ; char* from
-		ptr null; char* to
-	}, ; 8577
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16405_to, ; char* from
-		ptr null; char* to
-	}, ; 8578
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16414_to, ; char* from
-		ptr @.TypeMapEntry.16413_from; char* to
-	}, ; 8579
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16434_to, ; char* from
-		ptr null; char* to
-	}, ; 8580
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16434_to, ; char* from
-		ptr null; char* to
-	}, ; 8581
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16436_to, ; char* from
-		ptr null; char* to
-	}, ; 8582
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16436_to, ; char* from
-		ptr null; char* to
-	}, ; 8583
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16440_to, ; char* from
-		ptr null; char* to
-	}, ; 8584
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16440_to, ; char* from
-		ptr null; char* to
-	}, ; 8585
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16418_to, ; char* from
-		ptr @.TypeMapEntry.16417_from; char* to
-	}, ; 8586
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16416_to, ; char* from
-		ptr @.TypeMapEntry.16415_from; char* to
-	}, ; 8587
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16426_to, ; char* from
-		ptr @.TypeMapEntry.16425_from; char* to
-	}, ; 8588
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16423_to, ; char* from
-		ptr null; char* to
-	}, ; 8589
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16423_to, ; char* from
-		ptr null; char* to
-	}, ; 8590
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16428_to, ; char* from
-		ptr @.TypeMapEntry.16427_from; char* to
-	}, ; 8591
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16430_to, ; char* from
-		ptr @.TypeMapEntry.16429_from; char* to
-	}, ; 8592
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16432_to, ; char* from
-		ptr @.TypeMapEntry.16431_from; char* to
-	}, ; 8593
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16451_to, ; char* from
-		ptr @.TypeMapEntry.16450_from; char* to
-	}, ; 8594
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16453_to, ; char* from
-		ptr @.TypeMapEntry.16452_from; char* to
-	}, ; 8595
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16443_to, ; char* from
-		ptr null; char* to
-	}, ; 8596
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16443_to, ; char* from
-		ptr null; char* to
-	}, ; 8597
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16446_to, ; char* from
-		ptr null; char* to
-	}, ; 8598
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16446_to, ; char* from
-		ptr null; char* to
-	}, ; 8599
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16455_to, ; char* from
-		ptr @.TypeMapEntry.16454_from; char* to
-	}, ; 8600
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16459_to, ; char* from
-		ptr @.TypeMapEntry.16458_from; char* to
-	}, ; 8601
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16457_to, ; char* from
-		ptr @.TypeMapEntry.16456_from; char* to
-	}, ; 8602
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16461_to, ; char* from
-		ptr @.TypeMapEntry.16460_from; char* to
-	}, ; 8603
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16480_to, ; char* from
-		ptr @.TypeMapEntry.16479_from; char* to
-	}, ; 8604
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16472_to, ; char* from
-		ptr @.TypeMapEntry.16471_from; char* to
-	}, ; 8605
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16474_to, ; char* from
-		ptr null; char* to
-	}, ; 8606
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16474_to, ; char* from
-		ptr null; char* to
-	}, ; 8607
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16492_to, ; char* from
-		ptr @.TypeMapEntry.16491_from; char* to
-	}, ; 8608
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16496_to, ; char* from
-		ptr @.TypeMapEntry.16495_from; char* to
-	}, ; 8609
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16494_to, ; char* from
-		ptr @.TypeMapEntry.16493_from; char* to
-	}, ; 8610
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16535_to, ; char* from
-		ptr @.TypeMapEntry.16534_from; char* to
-	}, ; 8611
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16530_to, ; char* from
-		ptr null; char* to
-	}, ; 8612
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16530_to, ; char* from
-		ptr null; char* to
-	}, ; 8613
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16528_to, ; char* from
-		ptr @.TypeMapEntry.16527_from; char* to
-	}, ; 8614
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16533_to, ; char* from
-		ptr @.TypeMapEntry.16532_from; char* to
-	}, ; 8615
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16544_to, ; char* from
-		ptr @.TypeMapEntry.16543_from; char* to
-	}, ; 8616
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16537_to, ; char* from
-		ptr @.TypeMapEntry.16536_from; char* to
-	}, ; 8617
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16539_to, ; char* from
-		ptr null; char* to
-	}, ; 8618
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16539_to, ; char* from
-		ptr null; char* to
-	}, ; 8619
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16542_to, ; char* from
-		ptr @.TypeMapEntry.16541_from; char* to
-	}, ; 8620
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16546_to, ; char* from
-		ptr @.TypeMapEntry.16545_from; char* to
-	}, ; 8621
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16550_to, ; char* from
-		ptr @.TypeMapEntry.16549_from; char* to
-	}, ; 8622
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16548_to, ; char* from
-		ptr @.TypeMapEntry.16547_from; char* to
-	}, ; 8623
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16557_to, ; char* from
-		ptr @.TypeMapEntry.16556_from; char* to
-	}, ; 8624
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16552_to, ; char* from
-		ptr null; char* to
-	}, ; 8625
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16552_to, ; char* from
-		ptr null; char* to
-	}, ; 8626
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16555_to, ; char* from
-		ptr @.TypeMapEntry.16554_from; char* to
-	}, ; 8627
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16559_to, ; char* from
-		ptr @.TypeMapEntry.16558_from; char* to
-	}, ; 8628
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16570_to, ; char* from
-		ptr @.TypeMapEntry.16569_from; char* to
-	}, ; 8629
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16561_to, ; char* from
-		ptr @.TypeMapEntry.16560_from; char* to
-	}, ; 8630
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16563_to, ; char* from
-		ptr @.TypeMapEntry.16562_from; char* to
-	}, ; 8631
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16565_to, ; char* from
-		ptr null; char* to
-	}, ; 8632
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16565_to, ; char* from
-		ptr null; char* to
-	}, ; 8633
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16568_to, ; char* from
-		ptr @.TypeMapEntry.16567_from; char* to
-	}, ; 8634
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16572_to, ; char* from
-		ptr @.TypeMapEntry.16571_from; char* to
-	}, ; 8635
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16577_to, ; char* from
-		ptr null; char* to
-	}, ; 8636
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16577_to, ; char* from
-		ptr null; char* to
-	}, ; 8637
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16580_to, ; char* from
-		ptr null; char* to
-	}, ; 8638
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16580_to, ; char* from
-		ptr null; char* to
-	}, ; 8639
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16594_to, ; char* from
-		ptr @.TypeMapEntry.16593_from; char* to
-	}, ; 8640
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16592_to, ; char* from
-		ptr @.TypeMapEntry.16591_from; char* to
-	}, ; 8641
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16598_to, ; char* from
-		ptr @.TypeMapEntry.16597_from; char* to
-	}, ; 8642
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16596_to, ; char* from
-		ptr @.TypeMapEntry.16595_from; char* to
-	}, ; 8643
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16583_to, ; char* from
-		ptr null; char* to
-	}, ; 8644
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16583_to, ; char* from
-		ptr null; char* to
-	}, ; 8645
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16600_to, ; char* from
-		ptr @.TypeMapEntry.16599_from; char* to
-	}, ; 8646
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16586_to, ; char* from
-		ptr null; char* to
-	}, ; 8647
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16586_to, ; char* from
-		ptr null; char* to
-	}, ; 8648
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16602_to, ; char* from
-		ptr @.TypeMapEntry.16601_from; char* to
-	}, ; 8649
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16588_to, ; char* from
-		ptr null; char* to
-	}, ; 8650
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16588_to, ; char* from
-		ptr null; char* to
-	}, ; 8651
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16604_to, ; char* from
-		ptr @.TypeMapEntry.16603_from; char* to
-	}, ; 8652
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16606_to, ; char* from
-		ptr @.TypeMapEntry.16605_from; char* to
-	}, ; 8653
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16616_to, ; char* from
-		ptr @.TypeMapEntry.16615_from; char* to
-	}, ; 8654
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16608_to, ; char* from
-		ptr @.TypeMapEntry.16607_from; char* to
-	}, ; 8655
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16610_to, ; char* from
-		ptr @.TypeMapEntry.16609_from; char* to
-	}, ; 8656
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16612_to, ; char* from
-		ptr @.TypeMapEntry.16611_from; char* to
-	}, ; 8657
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16614_to, ; char* from
-		ptr @.TypeMapEntry.16613_from; char* to
-	}, ; 8658
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16618_to, ; char* from
-		ptr @.TypeMapEntry.16617_from; char* to
-	}, ; 8659
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16645_to, ; char* from
-		ptr @.TypeMapEntry.16644_from; char* to
-	}, ; 8660
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16653_to, ; char* from
-		ptr @.TypeMapEntry.16652_from; char* to
-	}, ; 8661
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16647_to, ; char* from
-		ptr @.TypeMapEntry.16646_from; char* to
-	}, ; 8662
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16649_to, ; char* from
-		ptr @.TypeMapEntry.16648_from; char* to
-	}, ; 8663
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16651_to, ; char* from
-		ptr @.TypeMapEntry.16650_from; char* to
-	}, ; 8664
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16657_to, ; char* from
-		ptr @.TypeMapEntry.16656_from; char* to
-	}, ; 8665
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16655_to, ; char* from
-		ptr @.TypeMapEntry.16654_from; char* to
-	}, ; 8666
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16668_to, ; char* from
-		ptr @.TypeMapEntry.16667_from; char* to
-	}, ; 8667
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16659_to, ; char* from
-		ptr @.TypeMapEntry.16658_from; char* to
-	}, ; 8668
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16661_to, ; char* from
-		ptr @.TypeMapEntry.16660_from; char* to
-	}, ; 8669
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16663_to, ; char* from
-		ptr null; char* to
-	}, ; 8670
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16663_to, ; char* from
-		ptr null; char* to
-	}, ; 8671
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16666_to, ; char* from
-		ptr @.TypeMapEntry.16665_from; char* to
-	}, ; 8672
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16672_to, ; char* from
-		ptr @.TypeMapEntry.16671_from; char* to
-	}, ; 8673
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16670_to, ; char* from
-		ptr @.TypeMapEntry.16669_from; char* to
-	}, ; 8674
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16620_to, ; char* from
-		ptr @.TypeMapEntry.16619_from; char* to
-	}, ; 8675
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16620_to, ; char* from
-		ptr @.TypeMapEntry.16619_from; char* to
-	}, ; 8676
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16625_to, ; char* from
-		ptr @.TypeMapEntry.16624_from; char* to
-	}, ; 8677
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16623_to, ; char* from
-		ptr @.TypeMapEntry.16622_from; char* to
-	}, ; 8678
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16629_to, ; char* from
-		ptr @.TypeMapEntry.16628_from; char* to
-	}, ; 8679
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16627_to, ; char* from
-		ptr @.TypeMapEntry.16626_from; char* to
-	}, ; 8680
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16633_to, ; char* from
-		ptr @.TypeMapEntry.16632_from; char* to
-	}, ; 8681
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16631_to, ; char* from
-		ptr @.TypeMapEntry.16630_from; char* to
-	}, ; 8682
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16637_to, ; char* from
-		ptr @.TypeMapEntry.16636_from; char* to
-	}, ; 8683
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16635_to, ; char* from
-		ptr @.TypeMapEntry.16634_from; char* to
-	}, ; 8684
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16639_to, ; char* from
-		ptr @.TypeMapEntry.16638_from; char* to
-	}, ; 8685
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16643_to, ; char* from
-		ptr @.TypeMapEntry.16642_from; char* to
-	}, ; 8686
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16641_to, ; char* from
-		ptr @.TypeMapEntry.16640_from; char* to
-	}, ; 8687
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16766_to, ; char* from
-		ptr @.TypeMapEntry.16765_from; char* to
-	}, ; 8688
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16805_to, ; char* from
-		ptr @.TypeMapEntry.16804_from; char* to
-	}, ; 8689
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16822_to, ; char* from
-		ptr @.TypeMapEntry.16821_from; char* to
-	}, ; 8690
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16685_to, ; char* from
-		ptr @.TypeMapEntry.16684_from; char* to
-	}, ; 8691
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16687_to, ; char* from
-		ptr @.TypeMapEntry.16686_from; char* to
-	}, ; 8692
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16689_to, ; char* from
-		ptr @.TypeMapEntry.16688_from; char* to
-	}, ; 8693
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16691_to, ; char* from
-		ptr @.TypeMapEntry.16690_from; char* to
-	}, ; 8694
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16693_to, ; char* from
-		ptr @.TypeMapEntry.16692_from; char* to
-	}, ; 8695
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16695_to, ; char* from
-		ptr @.TypeMapEntry.16694_from; char* to
-	}, ; 8696
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16697_to, ; char* from
-		ptr @.TypeMapEntry.16696_from; char* to
-	}, ; 8697
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16699_to, ; char* from
-		ptr @.TypeMapEntry.16698_from; char* to
-	}, ; 8698
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16699_to, ; char* from
-		ptr @.TypeMapEntry.16698_from; char* to
-	}, ; 8699
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16702_to, ; char* from
-		ptr @.TypeMapEntry.16701_from; char* to
-	}, ; 8700
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16704_to, ; char* from
-		ptr @.TypeMapEntry.16703_from; char* to
-	}, ; 8701
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16706_to, ; char* from
-		ptr @.TypeMapEntry.16705_from; char* to
-	}, ; 8702
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16708_to, ; char* from
-		ptr @.TypeMapEntry.16707_from; char* to
-	}, ; 8703
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16710_to, ; char* from
-		ptr @.TypeMapEntry.16709_from; char* to
-	}, ; 8704
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16712_to, ; char* from
-		ptr @.TypeMapEntry.16711_from; char* to
-	}, ; 8705
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16714_to, ; char* from
-		ptr @.TypeMapEntry.16713_from; char* to
-	}, ; 8706
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16718_to, ; char* from
-		ptr @.TypeMapEntry.16717_from; char* to
-	}, ; 8707
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16718_to, ; char* from
-		ptr @.TypeMapEntry.16717_from; char* to
-	}, ; 8708
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16716_to, ; char* from
-		ptr @.TypeMapEntry.16715_from; char* to
-	}, ; 8709
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16724_to, ; char* from
-		ptr @.TypeMapEntry.16723_from; char* to
-	}, ; 8710
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16721_to, ; char* from
-		ptr null; char* to
-	}, ; 8711
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16721_to, ; char* from
-		ptr null; char* to
-	}, ; 8712
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16726_to, ; char* from
-		ptr @.TypeMapEntry.16725_from; char* to
-	}, ; 8713
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16728_to, ; char* from
-		ptr @.TypeMapEntry.16727_from; char* to
-	}, ; 8714
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16730_to, ; char* from
-		ptr @.TypeMapEntry.16729_from; char* to
-	}, ; 8715
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16732_to, ; char* from
-		ptr @.TypeMapEntry.16731_from; char* to
-	}, ; 8716
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16734_to, ; char* from
-		ptr @.TypeMapEntry.16733_from; char* to
-	}, ; 8717
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16736_to, ; char* from
-		ptr @.TypeMapEntry.16735_from; char* to
-	}, ; 8718
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16738_to, ; char* from
-		ptr @.TypeMapEntry.16737_from; char* to
-	}, ; 8719
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16740_to, ; char* from
-		ptr @.TypeMapEntry.16739_from; char* to
-	}, ; 8720
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16742_to, ; char* from
-		ptr @.TypeMapEntry.16741_from; char* to
-	}, ; 8721
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16744_to, ; char* from
-		ptr @.TypeMapEntry.16743_from; char* to
-	}, ; 8722
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16746_to, ; char* from
-		ptr @.TypeMapEntry.16745_from; char* to
-	}, ; 8723
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16748_to, ; char* from
-		ptr @.TypeMapEntry.16747_from; char* to
-	}, ; 8724
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16750_to, ; char* from
-		ptr @.TypeMapEntry.16749_from; char* to
-	}, ; 8725
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16752_to, ; char* from
-		ptr @.TypeMapEntry.16751_from; char* to
-	}, ; 8726
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16754_to, ; char* from
-		ptr @.TypeMapEntry.16753_from; char* to
-	}, ; 8727
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16756_to, ; char* from
-		ptr @.TypeMapEntry.16755_from; char* to
-	}, ; 8728
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16758_to, ; char* from
-		ptr @.TypeMapEntry.16757_from; char* to
-	}, ; 8729
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16762_to, ; char* from
-		ptr @.TypeMapEntry.16761_from; char* to
-	}, ; 8730
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16760_to, ; char* from
-		ptr @.TypeMapEntry.16759_from; char* to
-	}, ; 8731
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16764_to, ; char* from
-		ptr @.TypeMapEntry.16763_from; char* to
-	}, ; 8732
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16768_to, ; char* from
-		ptr @.TypeMapEntry.16767_from; char* to
-	}, ; 8733
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16770_to, ; char* from
-		ptr @.TypeMapEntry.16769_from; char* to
-	}, ; 8734
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16772_to, ; char* from
-		ptr @.TypeMapEntry.16771_from; char* to
-	}, ; 8735
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16774_to, ; char* from
-		ptr @.TypeMapEntry.16773_from; char* to
-	}, ; 8736
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16774_to, ; char* from
-		ptr @.TypeMapEntry.16773_from; char* to
-	}, ; 8737
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16777_to, ; char* from
-		ptr @.TypeMapEntry.16776_from; char* to
-	}, ; 8738
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16779_to, ; char* from
-		ptr @.TypeMapEntry.16778_from; char* to
-	}, ; 8739
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16781_to, ; char* from
-		ptr @.TypeMapEntry.16780_from; char* to
-	}, ; 8740
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16783_to, ; char* from
-		ptr @.TypeMapEntry.16782_from; char* to
-	}, ; 8741
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16785_to, ; char* from
-		ptr @.TypeMapEntry.16784_from; char* to
-	}, ; 8742
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16787_to, ; char* from
-		ptr @.TypeMapEntry.16786_from; char* to
-	}, ; 8743
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16789_to, ; char* from
-		ptr @.TypeMapEntry.16788_from; char* to
-	}, ; 8744
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16791_to, ; char* from
-		ptr @.TypeMapEntry.16790_from; char* to
-	}, ; 8745
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16793_to, ; char* from
-		ptr @.TypeMapEntry.16792_from; char* to
-	}, ; 8746
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16795_to, ; char* from
-		ptr @.TypeMapEntry.16794_from; char* to
-	}, ; 8747
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16797_to, ; char* from
-		ptr @.TypeMapEntry.16796_from; char* to
-	}, ; 8748
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16799_to, ; char* from
-		ptr @.TypeMapEntry.16798_from; char* to
-	}, ; 8749
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16801_to, ; char* from
-		ptr @.TypeMapEntry.16800_from; char* to
-	}, ; 8750
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16803_to, ; char* from
-		ptr @.TypeMapEntry.16802_from; char* to
-	}, ; 8751
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16807_to, ; char* from
-		ptr @.TypeMapEntry.16806_from; char* to
-	}, ; 8752
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16809_to, ; char* from
-		ptr @.TypeMapEntry.16808_from; char* to
-	}, ; 8753
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16811_to, ; char* from
-		ptr @.TypeMapEntry.16810_from; char* to
-	}, ; 8754
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16813_to, ; char* from
-		ptr @.TypeMapEntry.16812_from; char* to
-	}, ; 8755
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16815_to, ; char* from
-		ptr null; char* to
-	}, ; 8756
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16815_to, ; char* from
-		ptr null; char* to
-	}, ; 8757
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16818_to, ; char* from
-		ptr @.TypeMapEntry.16817_from; char* to
-	}, ; 8758
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16820_to, ; char* from
-		ptr @.TypeMapEntry.16819_from; char* to
-	}, ; 8759
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16826_to, ; char* from
-		ptr null; char* to
-	}, ; 8760
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16826_to, ; char* from
-		ptr null; char* to
-	}, ; 8761
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16828_to, ; char* from
-		ptr null; char* to
-	}, ; 8762
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16828_to, ; char* from
-		ptr null; char* to
-	}, ; 8763
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16833_to, ; char* from
-		ptr null; char* to
-	}, ; 8764
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16833_to, ; char* from
-		ptr null; char* to
-	}, ; 8765
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16824_to, ; char* from
-		ptr @.TypeMapEntry.16823_from; char* to
-	}, ; 8766
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16837_to, ; char* from
-		ptr null; char* to
-	}, ; 8767
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16837_to, ; char* from
-		ptr null; char* to
-	}, ; 8768
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16840_to, ; char* from
-		ptr null; char* to
-	}, ; 8769
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16840_to, ; char* from
-		ptr null; char* to
-	}, ; 8770
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16848_to, ; char* from
-		ptr @.TypeMapEntry.16847_from; char* to
-	}, ; 8771
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16853_to, ; char* from
-		ptr @.TypeMapEntry.16852_from; char* to
-	}, ; 8772
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16850_to, ; char* from
-		ptr null; char* to
-	}, ; 8773
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16850_to, ; char* from
-		ptr null; char* to
-	}, ; 8774
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16845_to, ; char* from
-		ptr null; char* to
-	}, ; 8775
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16845_to, ; char* from
-		ptr null; char* to
-	}, ; 8776
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16855_to, ; char* from
-		ptr @.TypeMapEntry.16854_from; char* to
-	}, ; 8777
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16857_to, ; char* from
-		ptr @.TypeMapEntry.16856_from; char* to
-	}, ; 8778
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16859_to, ; char* from
-		ptr @.TypeMapEntry.16858_from; char* to
-	}, ; 8779
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16863_to, ; char* from
-		ptr @.TypeMapEntry.16862_from; char* to
-	}, ; 8780
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16863_to, ; char* from
-		ptr @.TypeMapEntry.16862_from; char* to
-	}, ; 8781
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16866_to, ; char* from
-		ptr null; char* to
-	}, ; 8782
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16866_to, ; char* from
-		ptr null; char* to
-	}, ; 8783
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16869_to, ; char* from
-		ptr null; char* to
-	}, ; 8784
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16869_to, ; char* from
-		ptr null; char* to
-	}, ; 8785
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16875_to, ; char* from
-		ptr @.TypeMapEntry.16874_from; char* to
-	}, ; 8786
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16875_to, ; char* from
-		ptr @.TypeMapEntry.16874_from; char* to
-	}, ; 8787
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16878_to, ; char* from
-		ptr @.TypeMapEntry.16877_from; char* to
-	}, ; 8788
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16872_to, ; char* from
-		ptr null; char* to
-	}, ; 8789
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16872_to, ; char* from
-		ptr null; char* to
-	}, ; 8790
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16882_to, ; char* from
-		ptr @.TypeMapEntry.16881_from; char* to
-	}, ; 8791
 	%struct.TypeMapEntry {
 		ptr @.TypeMapEntry.16884_to, ; char* from
 		ptr @.TypeMapEntry.16883_from; char* to
-	}, ; 8792
+	}, ; 8477
 	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16886_to, ; char* from
-		ptr @.TypeMapEntry.16885_from; char* to
-	}, ; 8793
+		ptr @.TypeMapEntry.16908_to, ; char* from
+		ptr @.TypeMapEntry.16907_from; char* to
+	}, ; 8478
 	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16888_to, ; char* from
-		ptr @.TypeMapEntry.16887_from; char* to
-	}, ; 8794
+		ptr @.TypeMapEntry.16898_to, ; char* from
+		ptr @.TypeMapEntry.16897_from; char* to
+	}, ; 8479
 	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16890_to, ; char* from
-		ptr @.TypeMapEntry.16889_from; char* to
-	}, ; 8795
+		ptr @.TypeMapEntry.16900_to, ; char* from
+		ptr @.TypeMapEntry.16899_from; char* to
+	}, ; 8480
 	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16892_to, ; char* from
-		ptr @.TypeMapEntry.16891_from; char* to
-	}, ; 8796
+		ptr @.TypeMapEntry.16902_to, ; char* from
+		ptr @.TypeMapEntry.16901_from; char* to
+	}, ; 8481
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16904_to, ; char* from
+		ptr @.TypeMapEntry.16903_from; char* to
+	}, ; 8482
 	%struct.TypeMapEntry {
 		ptr @.TypeMapEntry.16906_to, ; char* from
 		ptr @.TypeMapEntry.16905_from; char* to
-	}, ; 8797
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16906_to, ; char* from
-		ptr @.TypeMapEntry.16905_from; char* to
-	}, ; 8798
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16909_to, ; char* from
-		ptr @.TypeMapEntry.16908_from; char* to
-	}, ; 8799
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16911_to, ; char* from
-		ptr null; char* to
-	}, ; 8800
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16911_to, ; char* from
-		ptr null; char* to
-	}, ; 8801
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16914_to, ; char* from
-		ptr null; char* to
-	}, ; 8802
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16914_to, ; char* from
-		ptr null; char* to
-	}, ; 8803
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16916_to, ; char* from
-		ptr null; char* to
-	}, ; 8804
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16916_to, ; char* from
-		ptr null; char* to
-	}, ; 8805
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16928_to, ; char* from
-		ptr @.TypeMapEntry.16927_from; char* to
-	}, ; 8806
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16930_to, ; char* from
-		ptr @.TypeMapEntry.16929_from; char* to
-	}, ; 8807
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16920_to, ; char* from
-		ptr null; char* to
-	}, ; 8808
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16920_to, ; char* from
-		ptr null; char* to
-	}, ; 8809
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16932_to, ; char* from
-		ptr @.TypeMapEntry.16931_from; char* to
-	}, ; 8810
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16925_to, ; char* from
-		ptr null; char* to
-	}, ; 8811
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16925_to, ; char* from
-		ptr null; char* to
-	}, ; 8812
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16934_to, ; char* from
-		ptr @.TypeMapEntry.16933_from; char* to
-	}, ; 8813
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16984_to, ; char* from
-		ptr @.TypeMapEntry.16983_from; char* to
-	}, ; 8814
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16936_to, ; char* from
-		ptr @.TypeMapEntry.16935_from; char* to
-	}, ; 8815
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16938_to, ; char* from
-		ptr @.TypeMapEntry.16937_from; char* to
-	}, ; 8816
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16938_to, ; char* from
-		ptr @.TypeMapEntry.16937_from; char* to
-	}, ; 8817
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16941_to, ; char* from
-		ptr @.TypeMapEntry.16940_from; char* to
-	}, ; 8818
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16943_to, ; char* from
-		ptr @.TypeMapEntry.16942_from; char* to
-	}, ; 8819
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16945_to, ; char* from
-		ptr @.TypeMapEntry.16944_from; char* to
-	}, ; 8820
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16945_to, ; char* from
-		ptr @.TypeMapEntry.16944_from; char* to
-	}, ; 8821
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16948_to, ; char* from
-		ptr @.TypeMapEntry.16947_from; char* to
-	}, ; 8822
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16948_to, ; char* from
-		ptr @.TypeMapEntry.16947_from; char* to
-	}, ; 8823
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16951_to, ; char* from
-		ptr @.TypeMapEntry.16950_from; char* to
-	}, ; 8824
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16953_to, ; char* from
-		ptr @.TypeMapEntry.16952_from; char* to
-	}, ; 8825
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16955_to, ; char* from
-		ptr @.TypeMapEntry.16954_from; char* to
-	}, ; 8826
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16963_to, ; char* from
-		ptr @.TypeMapEntry.16962_from; char* to
-	}, ; 8827
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16963_to, ; char* from
-		ptr @.TypeMapEntry.16962_from; char* to
-	}, ; 8828
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16965_to, ; char* from
-		ptr @.TypeMapEntry.16964_from; char* to
-	}, ; 8829
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16968_to, ; char* from
-		ptr @.TypeMapEntry.16967_from; char* to
-	}, ; 8830
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16970_to, ; char* from
-		ptr @.TypeMapEntry.16969_from; char* to
-	}, ; 8831
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16972_to, ; char* from
-		ptr @.TypeMapEntry.16971_from; char* to
-	}, ; 8832
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16972_to, ; char* from
-		ptr @.TypeMapEntry.16971_from; char* to
-	}, ; 8833
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16957_to, ; char* from
-		ptr null; char* to
-	}, ; 8834
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16957_to, ; char* from
-		ptr null; char* to
-	}, ; 8835
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16960_to, ; char* from
-		ptr null; char* to
-	}, ; 8836
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16960_to, ; char* from
-		ptr null; char* to
-	}, ; 8837
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16978_to, ; char* from
-		ptr @.TypeMapEntry.16977_from; char* to
-	}, ; 8838
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16978_to, ; char* from
-		ptr @.TypeMapEntry.16977_from; char* to
-	}, ; 8839
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16981_to, ; char* from
-		ptr @.TypeMapEntry.16980_from; char* to
-	}, ; 8840
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16981_to, ; char* from
-		ptr @.TypeMapEntry.16980_from; char* to
-	}, ; 8841
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16986_to, ; char* from
-		ptr @.TypeMapEntry.16985_from; char* to
-	}, ; 8842
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16986_to, ; char* from
-		ptr @.TypeMapEntry.16985_from; char* to
-	}, ; 8843
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16989_to, ; char* from
-		ptr @.TypeMapEntry.16988_from; char* to
-	}, ; 8844
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16993_to, ; char* from
-		ptr @.TypeMapEntry.16992_from; char* to
-	}, ; 8845
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16991_to, ; char* from
-		ptr @.TypeMapEntry.16990_from; char* to
-	}, ; 8846
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16995_to, ; char* from
-		ptr @.TypeMapEntry.16994_from; char* to
-	}, ; 8847
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.17008_to, ; char* from
-		ptr @.TypeMapEntry.17007_from; char* to
-	}, ; 8848
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.17006_to, ; char* from
-		ptr @.TypeMapEntry.17005_from; char* to
-	}, ; 8849
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16997_to, ; char* from
-		ptr null; char* to
-	}, ; 8850
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16997_to, ; char* from
-		ptr null; char* to
-	}, ; 8851
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.17003_to, ; char* from
-		ptr null; char* to
-	}, ; 8852
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.17003_to, ; char* from
-		ptr null; char* to
-	}, ; 8853
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16999_to, ; char* from
-		ptr null; char* to
-	}, ; 8854
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16999_to, ; char* from
-		ptr null; char* to
-	}, ; 8855
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.17010_to, ; char* from
-		ptr @.TypeMapEntry.17009_from; char* to
-	}, ; 8856
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.17012_to, ; char* from
-		ptr @.TypeMapEntry.17011_from; char* to
-	}, ; 8857
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.17017_to, ; char* from
-		ptr @.TypeMapEntry.17016_from; char* to
-	}, ; 8858
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.17014_to, ; char* from
-		ptr null; char* to
-	}, ; 8859
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.17014_to, ; char* from
-		ptr null; char* to
-	}, ; 8860
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.17019_to, ; char* from
-		ptr @.TypeMapEntry.17018_from; char* to
-	}, ; 8861
+	}, ; 8483
 	%struct.TypeMapEntry {
 		ptr @.TypeMapEntry.17025_to, ; char* from
 		ptr @.TypeMapEntry.17024_from; char* to
-	}, ; 8862
+	}, ; 8484
 	%struct.TypeMapEntry {
 		ptr @.TypeMapEntry.17027_to, ; char* from
 		ptr @.TypeMapEntry.17026_from; char* to
-	}, ; 8863
+	}, ; 8485
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.17039_to, ; char* from
+		ptr @.TypeMapEntry.17038_from; char* to
+	}, ; 8486
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.17039_to, ; char* from
+		ptr @.TypeMapEntry.17038_from; char* to
+	}, ; 8487
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16287_to, ; char* from
+		ptr @.TypeMapEntry.16286_from; char* to
+	}, ; 8488
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16283_to, ; char* from
+		ptr @.TypeMapEntry.16282_from; char* to
+	}, ; 8489
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16285_to, ; char* from
+		ptr @.TypeMapEntry.16284_from; char* to
+	}, ; 8490
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16301_to, ; char* from
+		ptr null; char* to
+	}, ; 8491
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16301_to, ; char* from
+		ptr null; char* to
+	}, ; 8492
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16303_to, ; char* from
+		ptr null; char* to
+	}, ; 8493
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16303_to, ; char* from
+		ptr null; char* to
+	}, ; 8494
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16306_to, ; char* from
+		ptr null; char* to
+	}, ; 8495
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16306_to, ; char* from
+		ptr null; char* to
+	}, ; 8496
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16297_to, ; char* from
+		ptr @.TypeMapEntry.16296_from; char* to
+	}, ; 8497
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16299_to, ; char* from
+		ptr @.TypeMapEntry.16298_from; char* to
+	}, ; 8498
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16310_to, ; char* from
+		ptr @.TypeMapEntry.16309_from; char* to
+	}, ; 8499
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16384_to, ; char* from
+		ptr @.TypeMapEntry.16383_from; char* to
+	}, ; 8500
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16386_to, ; char* from
+		ptr @.TypeMapEntry.16385_from; char* to
+	}, ; 8501
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16388_to, ; char* from
+		ptr @.TypeMapEntry.16387_from; char* to
+	}, ; 8502
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16504_to, ; char* from
+		ptr null; char* to
+	}, ; 8503
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16504_to, ; char* from
+		ptr null; char* to
+	}, ; 8504
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16502_to, ; char* from
+		ptr @.TypeMapEntry.16501_from; char* to
+	}, ; 8505
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16507_to, ; char* from
+		ptr null; char* to
+	}, ; 8506
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16507_to, ; char* from
+		ptr null; char* to
+	}, ; 8507
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16525_to, ; char* from
+		ptr @.TypeMapEntry.16524_from; char* to
+	}, ; 8508
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16527_to, ; char* from
+		ptr @.TypeMapEntry.16526_from; char* to
+	}, ; 8509
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16510_to, ; char* from
+		ptr null; char* to
+	}, ; 8510
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16510_to, ; char* from
+		ptr null; char* to
+	}, ; 8511
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16678_to, ; char* from
+		ptr @.TypeMapEntry.16677_from; char* to
+	}, ; 8512
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16683_to, ; char* from
+		ptr @.TypeMapEntry.16682_from; char* to
+	}, ; 8513
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16680_to, ; char* from
+		ptr null; char* to
+	}, ; 8514
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16680_to, ; char* from
+		ptr null; char* to
+	}, ; 8515
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16685_to, ; char* from
+		ptr @.TypeMapEntry.16684_from; char* to
+	}, ; 8516
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16687_to, ; char* from
+		ptr @.TypeMapEntry.16686_from; char* to
+	}, ; 8517
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16513_to, ; char* from
+		ptr null; char* to
+	}, ; 8518
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16513_to, ; char* from
+		ptr null; char* to
+	}, ; 8519
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16516_to, ; char* from
+		ptr null; char* to
+	}, ; 8520
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16516_to, ; char* from
+		ptr null; char* to
+	}, ; 8521
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16519_to, ; char* from
+		ptr null; char* to
+	}, ; 8522
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16519_to, ; char* from
+		ptr null; char* to
+	}, ; 8523
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16333_to, ; char* from
+		ptr @.TypeMapEntry.16332_from; char* to
+	}, ; 8524
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16335_to, ; char* from
+		ptr @.TypeMapEntry.16334_from; char* to
+	}, ; 8525
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16335_to, ; char* from
+		ptr @.TypeMapEntry.16334_from; char* to
+	}, ; 8526
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16338_to, ; char* from
+		ptr @.TypeMapEntry.16337_from; char* to
+	}, ; 8527
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16350_to, ; char* from
+		ptr null; char* to
+	}, ; 8528
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16350_to, ; char* from
+		ptr null; char* to
+	}, ; 8529
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16352_to, ; char* from
+		ptr null; char* to
+	}, ; 8530
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16352_to, ; char* from
+		ptr null; char* to
+	}, ; 8531
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16356_to, ; char* from
+		ptr null; char* to
+	}, ; 8532
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16356_to, ; char* from
+		ptr null; char* to
+	}, ; 8533
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16358_to, ; char* from
+		ptr null; char* to
+	}, ; 8534
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16358_to, ; char* from
+		ptr null; char* to
+	}, ; 8535
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16340_to, ; char* from
+		ptr @.TypeMapEntry.16339_from; char* to
+	}, ; 8536
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16342_to, ; char* from
+		ptr @.TypeMapEntry.16341_from; char* to
+	}, ; 8537
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16344_to, ; char* from
+		ptr @.TypeMapEntry.16343_from; char* to
+	}, ; 8538
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16346_to, ; char* from
+		ptr @.TypeMapEntry.16345_from; char* to
+	}, ; 8539
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16348_to, ; char* from
+		ptr @.TypeMapEntry.16347_from; char* to
+	}, ; 8540
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16364_to, ; char* from
+		ptr @.TypeMapEntry.16363_from; char* to
+	}, ; 8541
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16362_to, ; char* from
+		ptr @.TypeMapEntry.16361_from; char* to
+	}, ; 8542
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16366_to, ; char* from
+		ptr @.TypeMapEntry.16365_from; char* to
+	}, ; 8543
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16366_to, ; char* from
+		ptr @.TypeMapEntry.16365_from; char* to
+	}, ; 8544
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16378_to, ; char* from
+		ptr @.TypeMapEntry.16377_from; char* to
+	}, ; 8545
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16376_to, ; char* from
+		ptr @.TypeMapEntry.16375_from; char* to
+	}, ; 8546
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16380_to, ; char* from
+		ptr @.TypeMapEntry.16379_from; char* to
+	}, ; 8547
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16382_to, ; char* from
+		ptr @.TypeMapEntry.16381_from; char* to
+	}, ; 8548
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16372_to, ; char* from
+		ptr @.TypeMapEntry.16371_from; char* to
+	}, ; 8549
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16374_to, ; char* from
+		ptr @.TypeMapEntry.16373_from; char* to
+	}, ; 8550
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16369_to, ; char* from
+		ptr null; char* to
+	}, ; 8551
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16369_to, ; char* from
+		ptr null; char* to
+	}, ; 8552
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16467_to, ; char* from
+		ptr @.TypeMapEntry.16466_from; char* to
+	}, ; 8553
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16469_to, ; char* from
+		ptr @.TypeMapEntry.16468_from; char* to
+	}, ; 8554
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16469_to, ; char* from
+		ptr @.TypeMapEntry.16468_from; char* to
+	}, ; 8555
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16474_to, ; char* from
+		ptr @.TypeMapEntry.16473_from; char* to
+	}, ; 8556
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16472_to, ; char* from
+		ptr @.TypeMapEntry.16471_from; char* to
+	}, ; 8557
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16486_to, ; char* from
+		ptr @.TypeMapEntry.16485_from; char* to
+	}, ; 8558
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16488_to, ; char* from
+		ptr null; char* to
+	}, ; 8559
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16488_to, ; char* from
+		ptr null; char* to
+	}, ; 8560
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16494_to, ; char* from
+		ptr @.TypeMapEntry.16493_from; char* to
+	}, ; 8561
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16491_to, ; char* from
+		ptr null; char* to
+	}, ; 8562
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16491_to, ; char* from
+		ptr null; char* to
+	}, ; 8563
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16400_to, ; char* from
+		ptr null; char* to
+	}, ; 8564
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16400_to, ; char* from
+		ptr null; char* to
+	}, ; 8565
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16393_to, ; char* from
+		ptr @.TypeMapEntry.16392_from; char* to
+	}, ; 8566
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16393_to, ; char* from
+		ptr @.TypeMapEntry.16392_from; char* to
+	}, ; 8567
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16403_to, ; char* from
+		ptr null; char* to
+	}, ; 8568
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16403_to, ; char* from
+		ptr null; char* to
+	}, ; 8569
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16396_to, ; char* from
+		ptr @.TypeMapEntry.16395_from; char* to
+	}, ; 8570
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16398_to, ; char* from
+		ptr @.TypeMapEntry.16397_from; char* to
+	}, ; 8571
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16412_to, ; char* from
+		ptr @.TypeMapEntry.16411_from; char* to
+	}, ; 8572
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16414_to, ; char* from
+		ptr @.TypeMapEntry.16413_from; char* to
+	}, ; 8573
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16416_to, ; char* from
+		ptr @.TypeMapEntry.16415_from; char* to
+	}, ; 8574
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16406_to, ; char* from
+		ptr null; char* to
+	}, ; 8575
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16406_to, ; char* from
+		ptr null; char* to
+	}, ; 8576
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16409_to, ; char* from
+		ptr null; char* to
+	}, ; 8577
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16409_to, ; char* from
+		ptr null; char* to
+	}, ; 8578
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16418_to, ; char* from
+		ptr @.TypeMapEntry.16417_from; char* to
+	}, ; 8579
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16438_to, ; char* from
+		ptr null; char* to
+	}, ; 8580
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16438_to, ; char* from
+		ptr null; char* to
+	}, ; 8581
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16440_to, ; char* from
+		ptr null; char* to
+	}, ; 8582
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16440_to, ; char* from
+		ptr null; char* to
+	}, ; 8583
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16444_to, ; char* from
+		ptr null; char* to
+	}, ; 8584
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16444_to, ; char* from
+		ptr null; char* to
+	}, ; 8585
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16422_to, ; char* from
+		ptr @.TypeMapEntry.16421_from; char* to
+	}, ; 8586
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16420_to, ; char* from
+		ptr @.TypeMapEntry.16419_from; char* to
+	}, ; 8587
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16430_to, ; char* from
+		ptr @.TypeMapEntry.16429_from; char* to
+	}, ; 8588
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16427_to, ; char* from
+		ptr null; char* to
+	}, ; 8589
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16427_to, ; char* from
+		ptr null; char* to
+	}, ; 8590
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16432_to, ; char* from
+		ptr @.TypeMapEntry.16431_from; char* to
+	}, ; 8591
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16434_to, ; char* from
+		ptr @.TypeMapEntry.16433_from; char* to
+	}, ; 8592
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16436_to, ; char* from
+		ptr @.TypeMapEntry.16435_from; char* to
+	}, ; 8593
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16455_to, ; char* from
+		ptr @.TypeMapEntry.16454_from; char* to
+	}, ; 8594
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16457_to, ; char* from
+		ptr @.TypeMapEntry.16456_from; char* to
+	}, ; 8595
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16447_to, ; char* from
+		ptr null; char* to
+	}, ; 8596
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16447_to, ; char* from
+		ptr null; char* to
+	}, ; 8597
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16450_to, ; char* from
+		ptr null; char* to
+	}, ; 8598
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16450_to, ; char* from
+		ptr null; char* to
+	}, ; 8599
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16459_to, ; char* from
+		ptr @.TypeMapEntry.16458_from; char* to
+	}, ; 8600
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16463_to, ; char* from
+		ptr @.TypeMapEntry.16462_from; char* to
+	}, ; 8601
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16461_to, ; char* from
+		ptr @.TypeMapEntry.16460_from; char* to
+	}, ; 8602
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16465_to, ; char* from
+		ptr @.TypeMapEntry.16464_from; char* to
+	}, ; 8603
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16484_to, ; char* from
+		ptr @.TypeMapEntry.16483_from; char* to
+	}, ; 8604
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16476_to, ; char* from
+		ptr @.TypeMapEntry.16475_from; char* to
+	}, ; 8605
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16478_to, ; char* from
+		ptr null; char* to
+	}, ; 8606
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16478_to, ; char* from
+		ptr null; char* to
+	}, ; 8607
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16496_to, ; char* from
+		ptr @.TypeMapEntry.16495_from; char* to
+	}, ; 8608
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16500_to, ; char* from
+		ptr @.TypeMapEntry.16499_from; char* to
+	}, ; 8609
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16498_to, ; char* from
+		ptr @.TypeMapEntry.16497_from; char* to
+	}, ; 8610
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16539_to, ; char* from
+		ptr @.TypeMapEntry.16538_from; char* to
+	}, ; 8611
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16534_to, ; char* from
+		ptr null; char* to
+	}, ; 8612
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16534_to, ; char* from
+		ptr null; char* to
+	}, ; 8613
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16532_to, ; char* from
+		ptr @.TypeMapEntry.16531_from; char* to
+	}, ; 8614
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16537_to, ; char* from
+		ptr @.TypeMapEntry.16536_from; char* to
+	}, ; 8615
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16548_to, ; char* from
+		ptr @.TypeMapEntry.16547_from; char* to
+	}, ; 8616
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16541_to, ; char* from
+		ptr @.TypeMapEntry.16540_from; char* to
+	}, ; 8617
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16543_to, ; char* from
+		ptr null; char* to
+	}, ; 8618
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16543_to, ; char* from
+		ptr null; char* to
+	}, ; 8619
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16546_to, ; char* from
+		ptr @.TypeMapEntry.16545_from; char* to
+	}, ; 8620
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16550_to, ; char* from
+		ptr @.TypeMapEntry.16549_from; char* to
+	}, ; 8621
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16554_to, ; char* from
+		ptr @.TypeMapEntry.16553_from; char* to
+	}, ; 8622
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16552_to, ; char* from
+		ptr @.TypeMapEntry.16551_from; char* to
+	}, ; 8623
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16561_to, ; char* from
+		ptr @.TypeMapEntry.16560_from; char* to
+	}, ; 8624
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16556_to, ; char* from
+		ptr null; char* to
+	}, ; 8625
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16556_to, ; char* from
+		ptr null; char* to
+	}, ; 8626
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16559_to, ; char* from
+		ptr @.TypeMapEntry.16558_from; char* to
+	}, ; 8627
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16563_to, ; char* from
+		ptr @.TypeMapEntry.16562_from; char* to
+	}, ; 8628
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16574_to, ; char* from
+		ptr @.TypeMapEntry.16573_from; char* to
+	}, ; 8629
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16565_to, ; char* from
+		ptr @.TypeMapEntry.16564_from; char* to
+	}, ; 8630
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16567_to, ; char* from
+		ptr @.TypeMapEntry.16566_from; char* to
+	}, ; 8631
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16569_to, ; char* from
+		ptr null; char* to
+	}, ; 8632
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16569_to, ; char* from
+		ptr null; char* to
+	}, ; 8633
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16572_to, ; char* from
+		ptr @.TypeMapEntry.16571_from; char* to
+	}, ; 8634
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16576_to, ; char* from
+		ptr @.TypeMapEntry.16575_from; char* to
+	}, ; 8635
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16581_to, ; char* from
+		ptr null; char* to
+	}, ; 8636
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16581_to, ; char* from
+		ptr null; char* to
+	}, ; 8637
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16584_to, ; char* from
+		ptr null; char* to
+	}, ; 8638
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16584_to, ; char* from
+		ptr null; char* to
+	}, ; 8639
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16598_to, ; char* from
+		ptr @.TypeMapEntry.16597_from; char* to
+	}, ; 8640
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16596_to, ; char* from
+		ptr @.TypeMapEntry.16595_from; char* to
+	}, ; 8641
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16602_to, ; char* from
+		ptr @.TypeMapEntry.16601_from; char* to
+	}, ; 8642
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16600_to, ; char* from
+		ptr @.TypeMapEntry.16599_from; char* to
+	}, ; 8643
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16587_to, ; char* from
+		ptr null; char* to
+	}, ; 8644
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16587_to, ; char* from
+		ptr null; char* to
+	}, ; 8645
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16604_to, ; char* from
+		ptr @.TypeMapEntry.16603_from; char* to
+	}, ; 8646
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16590_to, ; char* from
+		ptr null; char* to
+	}, ; 8647
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16590_to, ; char* from
+		ptr null; char* to
+	}, ; 8648
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16606_to, ; char* from
+		ptr @.TypeMapEntry.16605_from; char* to
+	}, ; 8649
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16592_to, ; char* from
+		ptr null; char* to
+	}, ; 8650
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16592_to, ; char* from
+		ptr null; char* to
+	}, ; 8651
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16608_to, ; char* from
+		ptr @.TypeMapEntry.16607_from; char* to
+	}, ; 8652
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16610_to, ; char* from
+		ptr @.TypeMapEntry.16609_from; char* to
+	}, ; 8653
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16620_to, ; char* from
+		ptr @.TypeMapEntry.16619_from; char* to
+	}, ; 8654
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16612_to, ; char* from
+		ptr @.TypeMapEntry.16611_from; char* to
+	}, ; 8655
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16614_to, ; char* from
+		ptr @.TypeMapEntry.16613_from; char* to
+	}, ; 8656
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16616_to, ; char* from
+		ptr @.TypeMapEntry.16615_from; char* to
+	}, ; 8657
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16618_to, ; char* from
+		ptr @.TypeMapEntry.16617_from; char* to
+	}, ; 8658
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16622_to, ; char* from
+		ptr @.TypeMapEntry.16621_from; char* to
+	}, ; 8659
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16649_to, ; char* from
+		ptr @.TypeMapEntry.16648_from; char* to
+	}, ; 8660
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16657_to, ; char* from
+		ptr @.TypeMapEntry.16656_from; char* to
+	}, ; 8661
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16651_to, ; char* from
+		ptr @.TypeMapEntry.16650_from; char* to
+	}, ; 8662
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16653_to, ; char* from
+		ptr @.TypeMapEntry.16652_from; char* to
+	}, ; 8663
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16655_to, ; char* from
+		ptr @.TypeMapEntry.16654_from; char* to
+	}, ; 8664
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16661_to, ; char* from
+		ptr @.TypeMapEntry.16660_from; char* to
+	}, ; 8665
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16659_to, ; char* from
+		ptr @.TypeMapEntry.16658_from; char* to
+	}, ; 8666
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16672_to, ; char* from
+		ptr @.TypeMapEntry.16671_from; char* to
+	}, ; 8667
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16663_to, ; char* from
+		ptr @.TypeMapEntry.16662_from; char* to
+	}, ; 8668
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16665_to, ; char* from
+		ptr @.TypeMapEntry.16664_from; char* to
+	}, ; 8669
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16667_to, ; char* from
+		ptr null; char* to
+	}, ; 8670
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16667_to, ; char* from
+		ptr null; char* to
+	}, ; 8671
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16670_to, ; char* from
+		ptr @.TypeMapEntry.16669_from; char* to
+	}, ; 8672
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16676_to, ; char* from
+		ptr @.TypeMapEntry.16675_from; char* to
+	}, ; 8673
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16674_to, ; char* from
+		ptr @.TypeMapEntry.16673_from; char* to
+	}, ; 8674
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16624_to, ; char* from
+		ptr @.TypeMapEntry.16623_from; char* to
+	}, ; 8675
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16624_to, ; char* from
+		ptr @.TypeMapEntry.16623_from; char* to
+	}, ; 8676
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16629_to, ; char* from
+		ptr @.TypeMapEntry.16628_from; char* to
+	}, ; 8677
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16627_to, ; char* from
+		ptr @.TypeMapEntry.16626_from; char* to
+	}, ; 8678
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16633_to, ; char* from
+		ptr @.TypeMapEntry.16632_from; char* to
+	}, ; 8679
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16631_to, ; char* from
+		ptr @.TypeMapEntry.16630_from; char* to
+	}, ; 8680
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16637_to, ; char* from
+		ptr @.TypeMapEntry.16636_from; char* to
+	}, ; 8681
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16635_to, ; char* from
+		ptr @.TypeMapEntry.16634_from; char* to
+	}, ; 8682
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16641_to, ; char* from
+		ptr @.TypeMapEntry.16640_from; char* to
+	}, ; 8683
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16639_to, ; char* from
+		ptr @.TypeMapEntry.16638_from; char* to
+	}, ; 8684
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16643_to, ; char* from
+		ptr @.TypeMapEntry.16642_from; char* to
+	}, ; 8685
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16647_to, ; char* from
+		ptr @.TypeMapEntry.16646_from; char* to
+	}, ; 8686
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16645_to, ; char* from
+		ptr @.TypeMapEntry.16644_from; char* to
+	}, ; 8687
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16770_to, ; char* from
+		ptr @.TypeMapEntry.16769_from; char* to
+	}, ; 8688
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16809_to, ; char* from
+		ptr @.TypeMapEntry.16808_from; char* to
+	}, ; 8689
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16826_to, ; char* from
+		ptr @.TypeMapEntry.16825_from; char* to
+	}, ; 8690
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16689_to, ; char* from
+		ptr @.TypeMapEntry.16688_from; char* to
+	}, ; 8691
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16691_to, ; char* from
+		ptr @.TypeMapEntry.16690_from; char* to
+	}, ; 8692
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16693_to, ; char* from
+		ptr @.TypeMapEntry.16692_from; char* to
+	}, ; 8693
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16695_to, ; char* from
+		ptr @.TypeMapEntry.16694_from; char* to
+	}, ; 8694
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16697_to, ; char* from
+		ptr @.TypeMapEntry.16696_from; char* to
+	}, ; 8695
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16699_to, ; char* from
+		ptr @.TypeMapEntry.16698_from; char* to
+	}, ; 8696
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16701_to, ; char* from
+		ptr @.TypeMapEntry.16700_from; char* to
+	}, ; 8697
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16703_to, ; char* from
+		ptr @.TypeMapEntry.16702_from; char* to
+	}, ; 8698
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16703_to, ; char* from
+		ptr @.TypeMapEntry.16702_from; char* to
+	}, ; 8699
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16706_to, ; char* from
+		ptr @.TypeMapEntry.16705_from; char* to
+	}, ; 8700
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16708_to, ; char* from
+		ptr @.TypeMapEntry.16707_from; char* to
+	}, ; 8701
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16710_to, ; char* from
+		ptr @.TypeMapEntry.16709_from; char* to
+	}, ; 8702
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16712_to, ; char* from
+		ptr @.TypeMapEntry.16711_from; char* to
+	}, ; 8703
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16714_to, ; char* from
+		ptr @.TypeMapEntry.16713_from; char* to
+	}, ; 8704
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16716_to, ; char* from
+		ptr @.TypeMapEntry.16715_from; char* to
+	}, ; 8705
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16718_to, ; char* from
+		ptr @.TypeMapEntry.16717_from; char* to
+	}, ; 8706
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16722_to, ; char* from
+		ptr @.TypeMapEntry.16721_from; char* to
+	}, ; 8707
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16722_to, ; char* from
+		ptr @.TypeMapEntry.16721_from; char* to
+	}, ; 8708
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16720_to, ; char* from
+		ptr @.TypeMapEntry.16719_from; char* to
+	}, ; 8709
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16728_to, ; char* from
+		ptr @.TypeMapEntry.16727_from; char* to
+	}, ; 8710
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16725_to, ; char* from
+		ptr null; char* to
+	}, ; 8711
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16725_to, ; char* from
+		ptr null; char* to
+	}, ; 8712
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16730_to, ; char* from
+		ptr @.TypeMapEntry.16729_from; char* to
+	}, ; 8713
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16732_to, ; char* from
+		ptr @.TypeMapEntry.16731_from; char* to
+	}, ; 8714
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16734_to, ; char* from
+		ptr @.TypeMapEntry.16733_from; char* to
+	}, ; 8715
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16736_to, ; char* from
+		ptr @.TypeMapEntry.16735_from; char* to
+	}, ; 8716
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16738_to, ; char* from
+		ptr @.TypeMapEntry.16737_from; char* to
+	}, ; 8717
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16740_to, ; char* from
+		ptr @.TypeMapEntry.16739_from; char* to
+	}, ; 8718
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16742_to, ; char* from
+		ptr @.TypeMapEntry.16741_from; char* to
+	}, ; 8719
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16744_to, ; char* from
+		ptr @.TypeMapEntry.16743_from; char* to
+	}, ; 8720
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16746_to, ; char* from
+		ptr @.TypeMapEntry.16745_from; char* to
+	}, ; 8721
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16748_to, ; char* from
+		ptr @.TypeMapEntry.16747_from; char* to
+	}, ; 8722
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16750_to, ; char* from
+		ptr @.TypeMapEntry.16749_from; char* to
+	}, ; 8723
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16752_to, ; char* from
+		ptr @.TypeMapEntry.16751_from; char* to
+	}, ; 8724
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16754_to, ; char* from
+		ptr @.TypeMapEntry.16753_from; char* to
+	}, ; 8725
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16756_to, ; char* from
+		ptr @.TypeMapEntry.16755_from; char* to
+	}, ; 8726
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16758_to, ; char* from
+		ptr @.TypeMapEntry.16757_from; char* to
+	}, ; 8727
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16760_to, ; char* from
+		ptr @.TypeMapEntry.16759_from; char* to
+	}, ; 8728
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16762_to, ; char* from
+		ptr @.TypeMapEntry.16761_from; char* to
+	}, ; 8729
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16766_to, ; char* from
+		ptr @.TypeMapEntry.16765_from; char* to
+	}, ; 8730
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16764_to, ; char* from
+		ptr @.TypeMapEntry.16763_from; char* to
+	}, ; 8731
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16768_to, ; char* from
+		ptr @.TypeMapEntry.16767_from; char* to
+	}, ; 8732
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16772_to, ; char* from
+		ptr @.TypeMapEntry.16771_from; char* to
+	}, ; 8733
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16774_to, ; char* from
+		ptr @.TypeMapEntry.16773_from; char* to
+	}, ; 8734
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16776_to, ; char* from
+		ptr @.TypeMapEntry.16775_from; char* to
+	}, ; 8735
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16778_to, ; char* from
+		ptr @.TypeMapEntry.16777_from; char* to
+	}, ; 8736
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16778_to, ; char* from
+		ptr @.TypeMapEntry.16777_from; char* to
+	}, ; 8737
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16781_to, ; char* from
+		ptr @.TypeMapEntry.16780_from; char* to
+	}, ; 8738
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16783_to, ; char* from
+		ptr @.TypeMapEntry.16782_from; char* to
+	}, ; 8739
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16785_to, ; char* from
+		ptr @.TypeMapEntry.16784_from; char* to
+	}, ; 8740
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16787_to, ; char* from
+		ptr @.TypeMapEntry.16786_from; char* to
+	}, ; 8741
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16789_to, ; char* from
+		ptr @.TypeMapEntry.16788_from; char* to
+	}, ; 8742
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16791_to, ; char* from
+		ptr @.TypeMapEntry.16790_from; char* to
+	}, ; 8743
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16793_to, ; char* from
+		ptr @.TypeMapEntry.16792_from; char* to
+	}, ; 8744
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16795_to, ; char* from
+		ptr @.TypeMapEntry.16794_from; char* to
+	}, ; 8745
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16797_to, ; char* from
+		ptr @.TypeMapEntry.16796_from; char* to
+	}, ; 8746
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16799_to, ; char* from
+		ptr @.TypeMapEntry.16798_from; char* to
+	}, ; 8747
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16801_to, ; char* from
+		ptr @.TypeMapEntry.16800_from; char* to
+	}, ; 8748
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16803_to, ; char* from
+		ptr @.TypeMapEntry.16802_from; char* to
+	}, ; 8749
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16805_to, ; char* from
+		ptr @.TypeMapEntry.16804_from; char* to
+	}, ; 8750
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16807_to, ; char* from
+		ptr @.TypeMapEntry.16806_from; char* to
+	}, ; 8751
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16811_to, ; char* from
+		ptr @.TypeMapEntry.16810_from; char* to
+	}, ; 8752
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16813_to, ; char* from
+		ptr @.TypeMapEntry.16812_from; char* to
+	}, ; 8753
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16815_to, ; char* from
+		ptr @.TypeMapEntry.16814_from; char* to
+	}, ; 8754
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16817_to, ; char* from
+		ptr @.TypeMapEntry.16816_from; char* to
+	}, ; 8755
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16819_to, ; char* from
+		ptr null; char* to
+	}, ; 8756
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16819_to, ; char* from
+		ptr null; char* to
+	}, ; 8757
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16822_to, ; char* from
+		ptr @.TypeMapEntry.16821_from; char* to
+	}, ; 8758
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16824_to, ; char* from
+		ptr @.TypeMapEntry.16823_from; char* to
+	}, ; 8759
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16830_to, ; char* from
+		ptr null; char* to
+	}, ; 8760
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16830_to, ; char* from
+		ptr null; char* to
+	}, ; 8761
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16832_to, ; char* from
+		ptr null; char* to
+	}, ; 8762
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16832_to, ; char* from
+		ptr null; char* to
+	}, ; 8763
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16837_to, ; char* from
+		ptr null; char* to
+	}, ; 8764
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16837_to, ; char* from
+		ptr null; char* to
+	}, ; 8765
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16828_to, ; char* from
+		ptr @.TypeMapEntry.16827_from; char* to
+	}, ; 8766
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16841_to, ; char* from
+		ptr null; char* to
+	}, ; 8767
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16841_to, ; char* from
+		ptr null; char* to
+	}, ; 8768
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16844_to, ; char* from
+		ptr null; char* to
+	}, ; 8769
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16844_to, ; char* from
+		ptr null; char* to
+	}, ; 8770
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16852_to, ; char* from
+		ptr @.TypeMapEntry.16851_from; char* to
+	}, ; 8771
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16857_to, ; char* from
+		ptr @.TypeMapEntry.16856_from; char* to
+	}, ; 8772
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16854_to, ; char* from
+		ptr null; char* to
+	}, ; 8773
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16854_to, ; char* from
+		ptr null; char* to
+	}, ; 8774
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16849_to, ; char* from
+		ptr null; char* to
+	}, ; 8775
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16849_to, ; char* from
+		ptr null; char* to
+	}, ; 8776
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16859_to, ; char* from
+		ptr @.TypeMapEntry.16858_from; char* to
+	}, ; 8777
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16861_to, ; char* from
+		ptr @.TypeMapEntry.16860_from; char* to
+	}, ; 8778
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16863_to, ; char* from
+		ptr @.TypeMapEntry.16862_from; char* to
+	}, ; 8779
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16867_to, ; char* from
+		ptr @.TypeMapEntry.16866_from; char* to
+	}, ; 8780
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16867_to, ; char* from
+		ptr @.TypeMapEntry.16866_from; char* to
+	}, ; 8781
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16870_to, ; char* from
+		ptr null; char* to
+	}, ; 8782
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16870_to, ; char* from
+		ptr null; char* to
+	}, ; 8783
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16873_to, ; char* from
+		ptr null; char* to
+	}, ; 8784
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16873_to, ; char* from
+		ptr null; char* to
+	}, ; 8785
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16879_to, ; char* from
+		ptr @.TypeMapEntry.16878_from; char* to
+	}, ; 8786
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16879_to, ; char* from
+		ptr @.TypeMapEntry.16878_from; char* to
+	}, ; 8787
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16882_to, ; char* from
+		ptr @.TypeMapEntry.16881_from; char* to
+	}, ; 8788
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16876_to, ; char* from
+		ptr null; char* to
+	}, ; 8789
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16876_to, ; char* from
+		ptr null; char* to
+	}, ; 8790
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16886_to, ; char* from
+		ptr @.TypeMapEntry.16885_from; char* to
+	}, ; 8791
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16888_to, ; char* from
+		ptr @.TypeMapEntry.16887_from; char* to
+	}, ; 8792
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16890_to, ; char* from
+		ptr @.TypeMapEntry.16889_from; char* to
+	}, ; 8793
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16892_to, ; char* from
+		ptr @.TypeMapEntry.16891_from; char* to
+	}, ; 8794
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16894_to, ; char* from
+		ptr @.TypeMapEntry.16893_from; char* to
+	}, ; 8795
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16896_to, ; char* from
+		ptr @.TypeMapEntry.16895_from; char* to
+	}, ; 8796
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16910_to, ; char* from
+		ptr @.TypeMapEntry.16909_from; char* to
+	}, ; 8797
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16910_to, ; char* from
+		ptr @.TypeMapEntry.16909_from; char* to
+	}, ; 8798
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16913_to, ; char* from
+		ptr @.TypeMapEntry.16912_from; char* to
+	}, ; 8799
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16915_to, ; char* from
+		ptr null; char* to
+	}, ; 8800
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16915_to, ; char* from
+		ptr null; char* to
+	}, ; 8801
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16918_to, ; char* from
+		ptr null; char* to
+	}, ; 8802
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16918_to, ; char* from
+		ptr null; char* to
+	}, ; 8803
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16920_to, ; char* from
+		ptr null; char* to
+	}, ; 8804
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16920_to, ; char* from
+		ptr null; char* to
+	}, ; 8805
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16932_to, ; char* from
+		ptr @.TypeMapEntry.16931_from; char* to
+	}, ; 8806
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16934_to, ; char* from
+		ptr @.TypeMapEntry.16933_from; char* to
+	}, ; 8807
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16924_to, ; char* from
+		ptr null; char* to
+	}, ; 8808
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16924_to, ; char* from
+		ptr null; char* to
+	}, ; 8809
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16936_to, ; char* from
+		ptr @.TypeMapEntry.16935_from; char* to
+	}, ; 8810
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16929_to, ; char* from
+		ptr null; char* to
+	}, ; 8811
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16929_to, ; char* from
+		ptr null; char* to
+	}, ; 8812
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16938_to, ; char* from
+		ptr @.TypeMapEntry.16937_from; char* to
+	}, ; 8813
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16988_to, ; char* from
+		ptr @.TypeMapEntry.16987_from; char* to
+	}, ; 8814
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16940_to, ; char* from
+		ptr @.TypeMapEntry.16939_from; char* to
+	}, ; 8815
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16942_to, ; char* from
+		ptr @.TypeMapEntry.16941_from; char* to
+	}, ; 8816
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16942_to, ; char* from
+		ptr @.TypeMapEntry.16941_from; char* to
+	}, ; 8817
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16945_to, ; char* from
+		ptr @.TypeMapEntry.16944_from; char* to
+	}, ; 8818
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16947_to, ; char* from
+		ptr @.TypeMapEntry.16946_from; char* to
+	}, ; 8819
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16949_to, ; char* from
+		ptr @.TypeMapEntry.16948_from; char* to
+	}, ; 8820
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16949_to, ; char* from
+		ptr @.TypeMapEntry.16948_from; char* to
+	}, ; 8821
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16952_to, ; char* from
+		ptr @.TypeMapEntry.16951_from; char* to
+	}, ; 8822
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16952_to, ; char* from
+		ptr @.TypeMapEntry.16951_from; char* to
+	}, ; 8823
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16955_to, ; char* from
+		ptr @.TypeMapEntry.16954_from; char* to
+	}, ; 8824
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16957_to, ; char* from
+		ptr @.TypeMapEntry.16956_from; char* to
+	}, ; 8825
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16959_to, ; char* from
+		ptr @.TypeMapEntry.16958_from; char* to
+	}, ; 8826
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16967_to, ; char* from
+		ptr @.TypeMapEntry.16966_from; char* to
+	}, ; 8827
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16967_to, ; char* from
+		ptr @.TypeMapEntry.16966_from; char* to
+	}, ; 8828
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16969_to, ; char* from
+		ptr @.TypeMapEntry.16968_from; char* to
+	}, ; 8829
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16972_to, ; char* from
+		ptr @.TypeMapEntry.16971_from; char* to
+	}, ; 8830
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16974_to, ; char* from
+		ptr @.TypeMapEntry.16973_from; char* to
+	}, ; 8831
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16976_to, ; char* from
+		ptr @.TypeMapEntry.16975_from; char* to
+	}, ; 8832
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16976_to, ; char* from
+		ptr @.TypeMapEntry.16975_from; char* to
+	}, ; 8833
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16961_to, ; char* from
+		ptr null; char* to
+	}, ; 8834
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16961_to, ; char* from
+		ptr null; char* to
+	}, ; 8835
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16964_to, ; char* from
+		ptr null; char* to
+	}, ; 8836
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16964_to, ; char* from
+		ptr null; char* to
+	}, ; 8837
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16982_to, ; char* from
+		ptr @.TypeMapEntry.16981_from; char* to
+	}, ; 8838
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16982_to, ; char* from
+		ptr @.TypeMapEntry.16981_from; char* to
+	}, ; 8839
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16985_to, ; char* from
+		ptr @.TypeMapEntry.16984_from; char* to
+	}, ; 8840
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16985_to, ; char* from
+		ptr @.TypeMapEntry.16984_from; char* to
+	}, ; 8841
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16990_to, ; char* from
+		ptr @.TypeMapEntry.16989_from; char* to
+	}, ; 8842
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16990_to, ; char* from
+		ptr @.TypeMapEntry.16989_from; char* to
+	}, ; 8843
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16993_to, ; char* from
+		ptr @.TypeMapEntry.16992_from; char* to
+	}, ; 8844
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16997_to, ; char* from
+		ptr @.TypeMapEntry.16996_from; char* to
+	}, ; 8845
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16995_to, ; char* from
+		ptr @.TypeMapEntry.16994_from; char* to
+	}, ; 8846
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16999_to, ; char* from
+		ptr @.TypeMapEntry.16998_from; char* to
+	}, ; 8847
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.17012_to, ; char* from
+		ptr @.TypeMapEntry.17011_from; char* to
+	}, ; 8848
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.17010_to, ; char* from
+		ptr @.TypeMapEntry.17009_from; char* to
+	}, ; 8849
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.17001_to, ; char* from
+		ptr null; char* to
+	}, ; 8850
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.17001_to, ; char* from
+		ptr null; char* to
+	}, ; 8851
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.17007_to, ; char* from
+		ptr null; char* to
+	}, ; 8852
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.17007_to, ; char* from
+		ptr null; char* to
+	}, ; 8853
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.17003_to, ; char* from
+		ptr null; char* to
+	}, ; 8854
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.17003_to, ; char* from
+		ptr null; char* to
+	}, ; 8855
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.17014_to, ; char* from
+		ptr @.TypeMapEntry.17013_from; char* to
+	}, ; 8856
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.17016_to, ; char* from
+		ptr @.TypeMapEntry.17015_from; char* to
+	}, ; 8857
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.17021_to, ; char* from
+		ptr @.TypeMapEntry.17020_from; char* to
+	}, ; 8858
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.17018_to, ; char* from
+		ptr null; char* to
+	}, ; 8859
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.17018_to, ; char* from
+		ptr null; char* to
+	}, ; 8860
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.17023_to, ; char* from
+		ptr @.TypeMapEntry.17022_from; char* to
+	}, ; 8861
 	%struct.TypeMapEntry {
 		ptr @.TypeMapEntry.17029_to, ; char* from
 		ptr @.TypeMapEntry.17028_from; char* to
-	}, ; 8864
+	}, ; 8862
 	%struct.TypeMapEntry {
 		ptr @.TypeMapEntry.17031_to, ; char* from
 		ptr @.TypeMapEntry.17030_from; char* to
-	}, ; 8865
+	}, ; 8863
 	%struct.TypeMapEntry {
 		ptr @.TypeMapEntry.17033_to, ; char* from
 		ptr @.TypeMapEntry.17032_from; char* to
+	}, ; 8864
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.17035_to, ; char* from
+		ptr @.TypeMapEntry.17034_from; char* to
+	}, ; 8865
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.17037_to, ; char* from
+		ptr @.TypeMapEntry.17036_from; char* to
 	}, ; 8866
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.17038_to, ; char* from
-		ptr @.TypeMapEntry.17037_from; char* to
-	}, ; 8867
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.17040_to, ; char* from
-		ptr @.TypeMapEntry.17039_from; char* to
-	}, ; 8868
 	%struct.TypeMapEntry {
 		ptr @.TypeMapEntry.17042_to, ; char* from
 		ptr @.TypeMapEntry.17041_from; char* to
-	}, ; 8869
+	}, ; 8867
 	%struct.TypeMapEntry {
 		ptr @.TypeMapEntry.17044_to, ; char* from
 		ptr @.TypeMapEntry.17043_from; char* to
-	}, ; 8870
+	}, ; 8868
 	%struct.TypeMapEntry {
 		ptr @.TypeMapEntry.17046_to, ; char* from
 		ptr @.TypeMapEntry.17045_from; char* to
-	}, ; 8871
+	}, ; 8869
 	%struct.TypeMapEntry {
 		ptr @.TypeMapEntry.17048_to, ; char* from
 		ptr @.TypeMapEntry.17047_from; char* to
-	}, ; 8872
+	}, ; 8870
 	%struct.TypeMapEntry {
 		ptr @.TypeMapEntry.17050_to, ; char* from
 		ptr @.TypeMapEntry.17049_from; char* to
-	}, ; 8873
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.17055_to, ; char* from
-		ptr @.TypeMapEntry.17054_from; char* to
-	}, ; 8874
+	}, ; 8871
 	%struct.TypeMapEntry {
 		ptr @.TypeMapEntry.17052_to, ; char* from
+		ptr @.TypeMapEntry.17051_from; char* to
+	}, ; 8872
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.17054_to, ; char* from
+		ptr @.TypeMapEntry.17053_from; char* to
+	}, ; 8873
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.17059_to, ; char* from
+		ptr @.TypeMapEntry.17058_from; char* to
+	}, ; 8874
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.17056_to, ; char* from
 		ptr null; char* to
 	}, ; 8875
 	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.17052_to, ; char* from
+		ptr @.TypeMapEntry.17056_to, ; char* from
 		ptr null; char* to
 	}, ; 8876
 	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.17060_to, ; char* from
-		ptr @.TypeMapEntry.17059_from; char* to
-	}, ; 8877
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.17062_to, ; char* from
-		ptr @.TypeMapEntry.17061_from; char* to
-	}, ; 8878
-	%struct.TypeMapEntry {
 		ptr @.TypeMapEntry.17064_to, ; char* from
 		ptr @.TypeMapEntry.17063_from; char* to
-	}, ; 8879
+	}, ; 8877
 	%struct.TypeMapEntry {
 		ptr @.TypeMapEntry.17066_to, ; char* from
 		ptr @.TypeMapEntry.17065_from; char* to
+	}, ; 8878
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.17068_to, ; char* from
+		ptr @.TypeMapEntry.17067_from; char* to
+	}, ; 8879
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.17070_to, ; char* from
+		ptr @.TypeMapEntry.17069_from; char* to
 	}, ; 8880
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.17084_to, ; char* from
-		ptr @.TypeMapEntry.17083_from; char* to
-	}, ; 8881
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.17057_to, ; char* from
-		ptr null; char* to
-	}, ; 8882
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.17057_to, ; char* from
-		ptr null; char* to
-	}, ; 8883
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.17086_to, ; char* from
-		ptr @.TypeMapEntry.17085_from; char* to
-	}, ; 8884
 	%struct.TypeMapEntry {
 		ptr @.TypeMapEntry.17088_to, ; char* from
 		ptr @.TypeMapEntry.17087_from; char* to
+	}, ; 8881
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.17061_to, ; char* from
+		ptr null; char* to
+	}, ; 8882
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.17061_to, ; char* from
+		ptr null; char* to
+	}, ; 8883
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.17090_to, ; char* from
+		ptr @.TypeMapEntry.17089_from; char* to
+	}, ; 8884
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.17092_to, ; char* from
+		ptr @.TypeMapEntry.17091_from; char* to
 	}, ; 8885
 	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.17077_to, ; char* from
-		ptr @.TypeMapEntry.17076_from; char* to
+		ptr @.TypeMapEntry.17081_to, ; char* from
+		ptr @.TypeMapEntry.17080_from; char* to
 	}, ; 8886
 	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.17068_to, ; char* from
+		ptr @.TypeMapEntry.17072_to, ; char* from
 		ptr null; char* to
 	}, ; 8887
 	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.17068_to, ; char* from
+		ptr @.TypeMapEntry.17072_to, ; char* from
 		ptr null; char* to
 	}, ; 8888
 	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.17071_to, ; char* from
+		ptr @.TypeMapEntry.17075_to, ; char* from
 		ptr null; char* to
 	}, ; 8889
 	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.17071_to, ; char* from
+		ptr @.TypeMapEntry.17075_to, ; char* from
 		ptr null; char* to
 	}, ; 8890
 	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.17074_to, ; char* from
+		ptr @.TypeMapEntry.17078_to, ; char* from
 		ptr null; char* to
 	}, ; 8891
 	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.17074_to, ; char* from
+		ptr @.TypeMapEntry.17078_to, ; char* from
 		ptr null; char* to
 	}, ; 8892
 	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.17079_to, ; char* from
-		ptr @.TypeMapEntry.17078_from; char* to
+		ptr @.TypeMapEntry.17083_to, ; char* from
+		ptr @.TypeMapEntry.17082_from; char* to
 	}, ; 8893
 	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.17081_to, ; char* from
-		ptr @.TypeMapEntry.17080_from; char* to
+		ptr @.TypeMapEntry.17085_to, ; char* from
+		ptr @.TypeMapEntry.17084_from; char* to
 	}, ; 8894
 	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.17081_to, ; char* from
-		ptr @.TypeMapEntry.17080_from; char* to
+		ptr @.TypeMapEntry.17085_to, ; char* from
+		ptr @.TypeMapEntry.17084_from; char* to
 	}, ; 8895
 	%struct.TypeMapEntry {
 		ptr @.TypeMapEntry.17145_to, ; char* from
@@ -107957,72 +107957,72 @@ target triple = "x86_64-unknown-linux-android21"
 		ptr @.TypeMapEntry.23543_from; char* to
 	}, ; 11215
 	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16279_to, ; char* from
+		ptr @.TypeMapEntry.16278_from; char* to
+	}, ; 11216
+	%struct.TypeMapEntry {
+		ptr @.TypeMapEntry.16281_to, ; char* from
+		ptr @.TypeMapEntry.16280_from; char* to
+	}, ; 11217
+	%struct.TypeMapEntry {
 		ptr @.TypeMapEntry.23815_to, ; char* from
 		ptr @.TypeMapEntry.23814_from; char* to
-	}, ; 11216
+	}, ; 11218
 	%struct.TypeMapEntry {
 		ptr @.TypeMapEntry.23817_to, ; char* from
 		ptr null; char* to
-	}, ; 11217
+	}, ; 11219
 	%struct.TypeMapEntry {
 		ptr @.TypeMapEntry.23819_to, ; char* from
 		ptr @.TypeMapEntry.23818_from; char* to
-	}, ; 11218
+	}, ; 11220
 	%struct.TypeMapEntry {
 		ptr @.TypeMapEntry.23823_to, ; char* from
 		ptr @.TypeMapEntry.23822_from; char* to
-	}, ; 11219
+	}, ; 11221
 	%struct.TypeMapEntry {
 		ptr @.TypeMapEntry.23821_to, ; char* from
 		ptr @.TypeMapEntry.23820_from; char* to
-	}, ; 11220
+	}, ; 11222
 	%struct.TypeMapEntry {
 		ptr @.TypeMapEntry.23827_to, ; char* from
 		ptr @.TypeMapEntry.23826_from; char* to
-	}, ; 11221
+	}, ; 11223
 	%struct.TypeMapEntry {
 		ptr @.TypeMapEntry.23825_to, ; char* from
 		ptr @.TypeMapEntry.23824_from; char* to
-	}, ; 11222
+	}, ; 11224
 	%struct.TypeMapEntry {
 		ptr @.TypeMapEntry.23831_to, ; char* from
 		ptr @.TypeMapEntry.23830_from; char* to
-	}, ; 11223
+	}, ; 11225
 	%struct.TypeMapEntry {
 		ptr @.TypeMapEntry.23662_to, ; char* from
 		ptr @.TypeMapEntry.23661_from; char* to
-	}, ; 11224
+	}, ; 11226
 	%struct.TypeMapEntry {
 		ptr @.TypeMapEntry.23664_to, ; char* from
 		ptr @.TypeMapEntry.23663_from; char* to
-	}, ; 11225
+	}, ; 11227
 	%struct.TypeMapEntry {
 		ptr @.TypeMapEntry.23532_to, ; char* from
 		ptr @.TypeMapEntry.23531_from; char* to
-	}, ; 11226
+	}, ; 11228
 	%struct.TypeMapEntry {
 		ptr @.TypeMapEntry.15812_to, ; char* from
 		ptr @.TypeMapEntry.15811_from; char* to
-	}, ; 11227
+	}, ; 11229
 	%struct.TypeMapEntry {
 		ptr @.TypeMapEntry.15824_to, ; char* from
 		ptr @.TypeMapEntry.15823_from; char* to
-	}, ; 11228
+	}, ; 11230
 	%struct.TypeMapEntry {
 		ptr @.TypeMapEntry.15862_to, ; char* from
 		ptr @.TypeMapEntry.15861_from; char* to
-	}, ; 11229
+	}, ; 11231
 	%struct.TypeMapEntry {
 		ptr @.TypeMapEntry.15860_to, ; char* from
 		ptr @.TypeMapEntry.15859_from; char* to
-	}, ; 11230
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.17090_to, ; char* from
-		ptr @.TypeMapEntry.17089_from; char* to
-	}, ; 11231
-	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.17092_to, ; char* from
-		ptr @.TypeMapEntry.17091_from; char* to
 	}, ; 11232
 	%struct.TypeMapEntry {
 		ptr @.TypeMapEntry.23784_to, ; char* from
@@ -121993,20 +121993,20 @@ target triple = "x86_64-unknown-linux-android21"
 		ptr @.TypeMapEntry.15952_from; char* to
 	}, ; 14724
 	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16448_to, ; char* from
-		ptr @.TypeMapEntry.16447_from; char* to
+		ptr @.TypeMapEntry.16452_to, ; char* from
+		ptr @.TypeMapEntry.16451_from; char* to
 	}, ; 14725
 	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16830_to, ; char* from
-		ptr @.TypeMapEntry.16829_from; char* to
+		ptr @.TypeMapEntry.16834_to, ; char* from
+		ptr @.TypeMapEntry.16833_from; char* to
 	}, ; 14726
 	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16842_to, ; char* from
-		ptr @.TypeMapEntry.16841_from; char* to
+		ptr @.TypeMapEntry.16846_to, ; char* from
+		ptr @.TypeMapEntry.16845_from; char* to
 	}, ; 14727
 	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16922_to, ; char* from
-		ptr @.TypeMapEntry.16921_from; char* to
+		ptr @.TypeMapEntry.16926_to, ; char* from
+		ptr @.TypeMapEntry.16925_from; char* to
 	}, ; 14728
 	%struct.TypeMapEntry {
 		ptr @.TypeMapEntry.17150_to, ; char* from
@@ -122757,68 +122757,68 @@ target triple = "x86_64-unknown-linux-android21"
 		ptr @.TypeMapEntry.16266_from; char* to
 	}, ; 14915
 	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16290_to, ; char* from
-		ptr @.TypeMapEntry.16289_from; char* to
+		ptr @.TypeMapEntry.16294_to, ; char* from
+		ptr @.TypeMapEntry.16293_from; char* to
 	}, ; 14916
 	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16290_to, ; char* from
-		ptr @.TypeMapEntry.16289_from; char* to
+		ptr @.TypeMapEntry.16294_to, ; char* from
+		ptr @.TypeMapEntry.16293_from; char* to
 	}, ; 14917
 	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16518_to, ; char* from
-		ptr @.TypeMapEntry.16517_from; char* to
+		ptr @.TypeMapEntry.16522_to, ; char* from
+		ptr @.TypeMapEntry.16521_from; char* to
 	}, ; 14918
 	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16518_to, ; char* from
-		ptr @.TypeMapEntry.16517_from; char* to
+		ptr @.TypeMapEntry.16522_to, ; char* from
+		ptr @.TypeMapEntry.16521_from; char* to
 	}, ; 14919
 	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16525_to, ; char* from
-		ptr @.TypeMapEntry.16524_from; char* to
+		ptr @.TypeMapEntry.16529_to, ; char* from
+		ptr @.TypeMapEntry.16528_from; char* to
 	}, ; 14920
 	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16525_to, ; char* from
-		ptr @.TypeMapEntry.16524_from; char* to
+		ptr @.TypeMapEntry.16529_to, ; char* from
+		ptr @.TypeMapEntry.16528_from; char* to
 	}, ; 14921
 	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16386_to, ; char* from
-		ptr @.TypeMapEntry.16385_from; char* to
+		ptr @.TypeMapEntry.16390_to, ; char* from
+		ptr @.TypeMapEntry.16389_from; char* to
 	}, ; 14922
 	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16386_to, ; char* from
-		ptr @.TypeMapEntry.16385_from; char* to
+		ptr @.TypeMapEntry.16390_to, ; char* from
+		ptr @.TypeMapEntry.16389_from; char* to
 	}, ; 14923
 	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16420_to, ; char* from
-		ptr @.TypeMapEntry.16419_from; char* to
+		ptr @.TypeMapEntry.16424_to, ; char* from
+		ptr @.TypeMapEntry.16423_from; char* to
 	}, ; 14924
 	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16420_to, ; char* from
-		ptr @.TypeMapEntry.16419_from; char* to
+		ptr @.TypeMapEntry.16424_to, ; char* from
+		ptr @.TypeMapEntry.16423_from; char* to
 	}, ; 14925
 	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16477_to, ; char* from
-		ptr @.TypeMapEntry.16476_from; char* to
+		ptr @.TypeMapEntry.16481_to, ; char* from
+		ptr @.TypeMapEntry.16480_from; char* to
 	}, ; 14926
 	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16477_to, ; char* from
-		ptr @.TypeMapEntry.16476_from; char* to
+		ptr @.TypeMapEntry.16481_to, ; char* from
+		ptr @.TypeMapEntry.16480_from; char* to
 	}, ; 14927
 	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16574_to, ; char* from
-		ptr @.TypeMapEntry.16573_from; char* to
+		ptr @.TypeMapEntry.16578_to, ; char* from
+		ptr @.TypeMapEntry.16577_from; char* to
 	}, ; 14928
 	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16574_to, ; char* from
-		ptr @.TypeMapEntry.16573_from; char* to
+		ptr @.TypeMapEntry.16578_to, ; char* from
+		ptr @.TypeMapEntry.16577_from; char* to
 	}, ; 14929
 	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16975_to, ; char* from
-		ptr @.TypeMapEntry.16974_from; char* to
+		ptr @.TypeMapEntry.16979_to, ; char* from
+		ptr @.TypeMapEntry.16978_from; char* to
 	}, ; 14930
 	%struct.TypeMapEntry {
-		ptr @.TypeMapEntry.16975_to, ; char* from
-		ptr @.TypeMapEntry.16974_from; char* to
+		ptr @.TypeMapEntry.16979_to, ; char* from
+		ptr @.TypeMapEntry.16978_from; char* to
 	}, ; 14931
 	%struct.TypeMapEntry {
 		ptr @.TypeMapEntry.17289_to, ; char* from
@@ -142439,821 +142439,821 @@ target triple = "x86_64-unknown-linux-android21"
 @.TypeMapEntry.16275_from = private unnamed_addr constant [61 x i8] c"AndroidX.Window.WindowSdkExtensions, Xamarin.AndroidX.Window\00", align 16
 @.TypeMapEntry.16276_to = private unnamed_addr constant [36 x i8] c"androidx/window/WindowSdkExtensions\00", align 16
 @.TypeMapEntry.16277_from = private unnamed_addr constant [68 x i8] c"AndroidX.Window.WindowSdkExtensionsInvoker, Xamarin.AndroidX.Window\00", align 16
-@.TypeMapEntry.16278_from = private unnamed_addr constant [84 x i8] c"Bumptech.Glide.DiskLruCache.DiskLruCache+Editor, Xamarin.Android.Glide.DiskLruCache\00", align 16
-@.TypeMapEntry.16279_to = private unnamed_addr constant [52 x i8] c"com/bumptech/glide/disklrucache/DiskLruCache$Editor\00", align 16
-@.TypeMapEntry.16280_from = private unnamed_addr constant [83 x i8] c"Bumptech.Glide.DiskLruCache.DiskLruCache+Value, Xamarin.Android.Glide.DiskLruCache\00", align 16
-@.TypeMapEntry.16281_to = private unnamed_addr constant [51 x i8] c"com/bumptech/glide/disklrucache/DiskLruCache$Value\00", align 16
-@.TypeMapEntry.16282_from = private unnamed_addr constant [77 x i8] c"Bumptech.Glide.DiskLruCache.DiskLruCache, Xamarin.Android.Glide.DiskLruCache\00", align 16
-@.TypeMapEntry.16283_to = private unnamed_addr constant [45 x i8] c"com/bumptech/glide/disklrucache/DiskLruCache\00", align 16
-@.TypeMapEntry.16284_from = private unnamed_addr constant [62 x i8] c"Bumptech.Glide.GeneratedAppGlideModule, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16285_to = private unnamed_addr constant [43 x i8] c"com/bumptech/glide/GeneratedAppGlideModule\00", align 16
-@.TypeMapEntry.16286_from = private unnamed_addr constant [69 x i8] c"Bumptech.Glide.GeneratedAppGlideModuleInvoker, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16287_from = private unnamed_addr constant [63 x i8] c"Bumptech.Glide.GenericTransitionOptions, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16288_to = private unnamed_addr constant [44 x i8] c"com/bumptech/glide/GenericTransitionOptions\00", align 16
-@.TypeMapEntry.16289_from = private unnamed_addr constant [71 x i8] c"Bumptech.Glide.GifDecoder.GifDecoder, Xamarin.Android.Glide.GifDecoder\00", align 16
-@.TypeMapEntry.16290_to = private unnamed_addr constant [55 x i8] c"mono/internal/com/bumptech/glide/gifdecoder/GifDecoder\00", align 16
-@.TypeMapEntry.16291_from = private unnamed_addr constant [77 x i8] c"Bumptech.Glide.GifDecoder.GifDecoderConsts, Xamarin.Android.Glide.GifDecoder\00", align 16
-@.TypeMapEntry.16292_from = private unnamed_addr constant [70 x i8] c"Bumptech.Glide.GifDecoder.GifHeader, Xamarin.Android.Glide.GifDecoder\00", align 16
-@.TypeMapEntry.16293_to = private unnamed_addr constant [40 x i8] c"com/bumptech/glide/gifdecoder/GifHeader\00", align 16
-@.TypeMapEntry.16294_from = private unnamed_addr constant [76 x i8] c"Bumptech.Glide.GifDecoder.GifHeaderParser, Xamarin.Android.Glide.GifDecoder\00", align 16
-@.TypeMapEntry.16295_to = private unnamed_addr constant [46 x i8] c"com/bumptech/glide/gifdecoder/GifHeaderParser\00", align 16
-@.TypeMapEntry.16296_from = private unnamed_addr constant [72 x i8] c"Bumptech.Glide.GifDecoder.IGifDecoder, Xamarin.Android.Glide.GifDecoder\00", align 16
-@.TypeMapEntry.16297_to = private unnamed_addr constant [41 x i8] c"com/bumptech/glide/gifdecoder/GifDecoder\00", align 16
-@.TypeMapEntry.16298_from = private unnamed_addr constant [86 x i8] c"Bumptech.Glide.GifDecoder.IGifDecoderBitmapProvider, Xamarin.Android.Glide.GifDecoder\00", align 16
-@.TypeMapEntry.16299_to = private unnamed_addr constant [56 x i8] c"com/bumptech/glide/gifdecoder/GifDecoder$BitmapProvider\00", align 16
-@.TypeMapEntry.16300_from = private unnamed_addr constant [93 x i8] c"Bumptech.Glide.GifDecoder.IGifDecoderBitmapProviderInvoker, Xamarin.Android.Glide.GifDecoder\00", align 16
-@.TypeMapEntry.16301_from = private unnamed_addr constant [87 x i8] c"Bumptech.Glide.GifDecoder.IGifDecoderGifDecodeStatus, Xamarin.Android.Glide.GifDecoder\00", align 16
-@.TypeMapEntry.16302_to = private unnamed_addr constant [57 x i8] c"com/bumptech/glide/gifdecoder/GifDecoder$GifDecodeStatus\00", align 16
-@.TypeMapEntry.16303_from = private unnamed_addr constant [94 x i8] c"Bumptech.Glide.GifDecoder.IGifDecoderGifDecodeStatusInvoker, Xamarin.Android.Glide.GifDecoder\00", align 16
-@.TypeMapEntry.16304_from = private unnamed_addr constant [79 x i8] c"Bumptech.Glide.GifDecoder.IGifDecoderInvoker, Xamarin.Android.Glide.GifDecoder\00", align 16
-@.TypeMapEntry.16305_from = private unnamed_addr constant [79 x i8] c"Bumptech.Glide.GifDecoder.StandardGifDecoder, Xamarin.Android.Glide.GifDecoder\00", align 16
-@.TypeMapEntry.16306_to = private unnamed_addr constant [49 x i8] c"com/bumptech/glide/gifdecoder/StandardGifDecoder\00", align 16
-@.TypeMapEntry.16307_from = private unnamed_addr constant [67 x i8] c"Bumptech.Glide.Glide+IRequestOptionsFactory, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16308_to = private unnamed_addr constant [47 x i8] c"com/bumptech/glide/Glide$RequestOptionsFactory\00", align 16
-@.TypeMapEntry.16309_from = private unnamed_addr constant [74 x i8] c"Bumptech.Glide.Glide+IRequestOptionsFactoryInvoker, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16310_from = private unnamed_addr constant [44 x i8] c"Bumptech.Glide.Glide, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16311_to = private unnamed_addr constant [25 x i8] c"com/bumptech/glide/Glide\00", align 16
-@.TypeMapEntry.16312_from = private unnamed_addr constant [69 x i8] c"Bumptech.Glide.GlideBuilder+LogRequestOrigins, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16313_to = private unnamed_addr constant [50 x i8] c"com/bumptech/glide/GlideBuilder$LogRequestOrigins\00", align 16
-@.TypeMapEntry.16314_from = private unnamed_addr constant [51 x i8] c"Bumptech.Glide.GlideBuilder, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16315_to = private unnamed_addr constant [32 x i8] c"com/bumptech/glide/GlideBuilder\00", align 16
-@.TypeMapEntry.16316_from = private unnamed_addr constant [51 x i8] c"Bumptech.Glide.GlideContext, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16317_to = private unnamed_addr constant [32 x i8] c"com/bumptech/glide/GlideContext\00", align 16
-@.TypeMapEntry.16318_from = private unnamed_addr constant [55 x i8] c"Bumptech.Glide.GlideExperiments, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16319_to = private unnamed_addr constant [36 x i8] c"com/bumptech/glide/GlideExperiments\00", align 16
-@.TypeMapEntry.16320_from = private unnamed_addr constant [74 x i8] c"Bumptech.Glide.ListPreloader+IPreloadModelProvider, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16321_to = private unnamed_addr constant [54 x i8] c"com/bumptech/glide/ListPreloader$PreloadModelProvider\00", align 16
-@.TypeMapEntry.16322_from = private unnamed_addr constant [81 x i8] c"Bumptech.Glide.ListPreloader+IPreloadModelProviderInvoker, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16323_from = private unnamed_addr constant [73 x i8] c"Bumptech.Glide.ListPreloader+IPreloadSizeProvider, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16324_to = private unnamed_addr constant [53 x i8] c"com/bumptech/glide/ListPreloader$PreloadSizeProvider\00", align 16
-@.TypeMapEntry.16325_from = private unnamed_addr constant [80 x i8] c"Bumptech.Glide.ListPreloader+IPreloadSizeProviderInvoker, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16326_from = private unnamed_addr constant [52 x i8] c"Bumptech.Glide.ListPreloader, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16327_to = private unnamed_addr constant [33 x i8] c"com/bumptech/glide/ListPreloader\00", align 16
-@.TypeMapEntry.16328_from = private unnamed_addr constant [83 x i8] c"Bumptech.Glide.Load.Data.AssetFileDescriptorLocalUriFetcher, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16329_to = private unnamed_addr constant [64 x i8] c"com/bumptech/glide/load/data/AssetFileDescriptorLocalUriFetcher\00", align 16
-@.TypeMapEntry.16330_from = private unnamed_addr constant [65 x i8] c"Bumptech.Glide.Load.Data.AssetPathFetcher, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16331_to = private unnamed_addr constant [46 x i8] c"com/bumptech/glide/load/data/AssetPathFetcher\00", align 16
-@.TypeMapEntry.16332_from = private unnamed_addr constant [72 x i8] c"Bumptech.Glide.Load.Data.AssetPathFetcherInvoker, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16333_from = private unnamed_addr constant [69 x i8] c"Bumptech.Glide.Load.Data.BufferedOutputStream, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16334_to = private unnamed_addr constant [50 x i8] c"com/bumptech/glide/load/data/BufferedOutputStream\00", align 16
-@.TypeMapEntry.16335_from = private unnamed_addr constant [69 x i8] c"Bumptech.Glide.Load.Data.DataRewinderRegistry, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16336_to = private unnamed_addr constant [50 x i8] c"com/bumptech/glide/load/data/DataRewinderRegistry\00", align 16
-@.TypeMapEntry.16337_from = private unnamed_addr constant [70 x i8] c"Bumptech.Glide.Load.Data.ExifOrientationStream, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16338_to = private unnamed_addr constant [51 x i8] c"com/bumptech/glide/load/data/ExifOrientationStream\00", align 16
-@.TypeMapEntry.16339_from = private unnamed_addr constant [79 x i8] c"Bumptech.Glide.Load.Data.FileDescriptorAssetPathFetcher, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16340_to = private unnamed_addr constant [60 x i8] c"com/bumptech/glide/load/data/FileDescriptorAssetPathFetcher\00", align 16
-@.TypeMapEntry.16341_from = private unnamed_addr constant [78 x i8] c"Bumptech.Glide.Load.Data.FileDescriptorLocalUriFetcher, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16342_to = private unnamed_addr constant [59 x i8] c"com/bumptech/glide/load/data/FileDescriptorLocalUriFetcher\00", align 16
-@.TypeMapEntry.16343_from = private unnamed_addr constant [63 x i8] c"Bumptech.Glide.Load.Data.HttpUrlFetcher, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16344_to = private unnamed_addr constant [44 x i8] c"com/bumptech/glide/load/data/HttpUrlFetcher\00", align 16
-@.TypeMapEntry.16345_from = private unnamed_addr constant [61 x i8] c"Bumptech.Glide.Load.Data.IDataFetcher, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16346_to = private unnamed_addr constant [41 x i8] c"com/bumptech/glide/load/data/DataFetcher\00", align 16
-@.TypeMapEntry.16347_from = private unnamed_addr constant [73 x i8] c"Bumptech.Glide.Load.Data.IDataFetcherDataCallback, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16348_to = private unnamed_addr constant [54 x i8] c"com/bumptech/glide/load/data/DataFetcher$DataCallback\00", align 16
-@.TypeMapEntry.16349_from = private unnamed_addr constant [80 x i8] c"Bumptech.Glide.Load.Data.IDataFetcherDataCallbackInvoker, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16350_from = private unnamed_addr constant [68 x i8] c"Bumptech.Glide.Load.Data.IDataFetcherInvoker, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16351_from = private unnamed_addr constant [62 x i8] c"Bumptech.Glide.Load.Data.IDataRewinder, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16352_to = private unnamed_addr constant [42 x i8] c"com/bumptech/glide/load/data/DataRewinder\00", align 16
-@.TypeMapEntry.16353_from = private unnamed_addr constant [69 x i8] c"Bumptech.Glide.Load.Data.IDataRewinderFactory, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16354_to = private unnamed_addr constant [50 x i8] c"com/bumptech/glide/load/data/DataRewinder$Factory\00", align 16
-@.TypeMapEntry.16355_from = private unnamed_addr constant [76 x i8] c"Bumptech.Glide.Load.Data.IDataRewinderFactoryInvoker, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16356_from = private unnamed_addr constant [69 x i8] c"Bumptech.Glide.Load.Data.IDataRewinderInvoker, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16357_from = private unnamed_addr constant [76 x i8] c"Bumptech.Glide.Load.Data.InputStreamRewinder+Factory, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16358_to = private unnamed_addr constant [57 x i8] c"com/bumptech/glide/load/data/InputStreamRewinder$Factory\00", align 16
-@.TypeMapEntry.16359_from = private unnamed_addr constant [68 x i8] c"Bumptech.Glide.Load.Data.InputStreamRewinder, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16360_to = private unnamed_addr constant [49 x i8] c"com/bumptech/glide/load/data/InputStreamRewinder\00", align 16
-@.TypeMapEntry.16361_from = private unnamed_addr constant [64 x i8] c"Bumptech.Glide.Load.Data.LocalUriFetcher, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16362_to = private unnamed_addr constant [45 x i8] c"com/bumptech/glide/load/data/LocalUriFetcher\00", align 16
-@.TypeMapEntry.16363_from = private unnamed_addr constant [71 x i8] c"Bumptech.Glide.Load.Data.LocalUriFetcherInvoker, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16364_from = private unnamed_addr constant [75 x i8] c"Bumptech.Glide.Load.Data.Mediastore.IThumbnailQuery, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16365_to = private unnamed_addr constant [55 x i8] c"com/bumptech/glide/load/data/mediastore/ThumbnailQuery\00", align 16
-@.TypeMapEntry.16366_from = private unnamed_addr constant [82 x i8] c"Bumptech.Glide.Load.Data.Mediastore.IThumbnailQueryInvoker, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16367_from = private unnamed_addr constant [74 x i8] c"Bumptech.Glide.Load.Data.Mediastore.MediaStoreUtil, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16368_to = private unnamed_addr constant [55 x i8] c"com/bumptech/glide/load/data/mediastore/MediaStoreUtil\00", align 16
-@.TypeMapEntry.16369_from = private unnamed_addr constant [72 x i8] c"Bumptech.Glide.Load.Data.Mediastore.ThumbFetcher, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16370_to = private unnamed_addr constant [53 x i8] c"com/bumptech/glide/load/data/mediastore/ThumbFetcher\00", align 16
-@.TypeMapEntry.16371_from = private unnamed_addr constant [85 x i8] c"Bumptech.Glide.Load.Data.ParcelFileDescriptorRewinder+Factory, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16372_to = private unnamed_addr constant [66 x i8] c"com/bumptech/glide/load/data/ParcelFileDescriptorRewinder$Factory\00", align 16
-@.TypeMapEntry.16373_from = private unnamed_addr constant [77 x i8] c"Bumptech.Glide.Load.Data.ParcelFileDescriptorRewinder, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16374_to = private unnamed_addr constant [58 x i8] c"com/bumptech/glide/load/data/ParcelFileDescriptorRewinder\00", align 16
-@.TypeMapEntry.16375_from = private unnamed_addr constant [71 x i8] c"Bumptech.Glide.Load.Data.StreamAssetPathFetcher, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16376_to = private unnamed_addr constant [52 x i8] c"com/bumptech/glide/load/data/StreamAssetPathFetcher\00", align 16
-@.TypeMapEntry.16377_from = private unnamed_addr constant [70 x i8] c"Bumptech.Glide.Load.Data.StreamLocalUriFetcher, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16378_to = private unnamed_addr constant [51 x i8] c"com/bumptech/glide/load/data/StreamLocalUriFetcher\00", align 16
-@.TypeMapEntry.16379_from = private unnamed_addr constant [54 x i8] c"Bumptech.Glide.Load.DataSource, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16380_to = private unnamed_addr constant [35 x i8] c"com/bumptech/glide/load/DataSource\00", align 16
-@.TypeMapEntry.16381_from = private unnamed_addr constant [56 x i8] c"Bumptech.Glide.Load.DecodeFormat, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16382_to = private unnamed_addr constant [37 x i8] c"com/bumptech/glide/load/DecodeFormat\00", align 16
-@.TypeMapEntry.16383_from = private unnamed_addr constant [58 x i8] c"Bumptech.Glide.Load.EncodeStrategy, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16384_to = private unnamed_addr constant [39 x i8] c"com/bumptech/glide/load/EncodeStrategy\00", align 16
-@.TypeMapEntry.16385_from = private unnamed_addr constant [74 x i8] c"Bumptech.Glide.Load.Engine.BitmapRecycle.ArrayPool, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16386_to = private unnamed_addr constant [70 x i8] c"mono/internal/com/bumptech/glide/load/engine/bitmap_recycle/ArrayPool\00", align 16
-@.TypeMapEntry.16387_from = private unnamed_addr constant [80 x i8] c"Bumptech.Glide.Load.Engine.BitmapRecycle.ArrayPoolConsts, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16388_from = private unnamed_addr constant [76 x i8] c"Bumptech.Glide.Load.Engine.BitmapRecycle.BaseKeyPool, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16389_to = private unnamed_addr constant [58 x i8] c"com/bumptech/glide/load/engine/bitmap_recycle/BaseKeyPool\00", align 16
-@.TypeMapEntry.16390_from = private unnamed_addr constant [83 x i8] c"Bumptech.Glide.Load.Engine.BitmapRecycle.BaseKeyPoolInvoker, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16391_from = private unnamed_addr constant [82 x i8] c"Bumptech.Glide.Load.Engine.BitmapRecycle.BitmapPoolAdapter, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16392_to = private unnamed_addr constant [64 x i8] c"com/bumptech/glide/load/engine/bitmap_recycle/BitmapPoolAdapter\00", align 16
-@.TypeMapEntry.16393_from = private unnamed_addr constant [81 x i8] c"Bumptech.Glide.Load.Engine.BitmapRecycle.ByteArrayAdapter, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16394_to = private unnamed_addr constant [63 x i8] c"com/bumptech/glide/load/engine/bitmap_recycle/ByteArrayAdapter\00", align 16
-@.TypeMapEntry.16395_from = private unnamed_addr constant [75 x i8] c"Bumptech.Glide.Load.Engine.BitmapRecycle.IArrayPool, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16396_to = private unnamed_addr constant [56 x i8] c"com/bumptech/glide/load/engine/bitmap_recycle/ArrayPool\00", align 16
-@.TypeMapEntry.16397_from = private unnamed_addr constant [82 x i8] c"Bumptech.Glide.Load.Engine.BitmapRecycle.IArrayPoolInvoker, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16398_from = private unnamed_addr constant [76 x i8] c"Bumptech.Glide.Load.Engine.BitmapRecycle.IBitmapPool, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16399_to = private unnamed_addr constant [57 x i8] c"com/bumptech/glide/load/engine/bitmap_recycle/BitmapPool\00", align 16
-@.TypeMapEntry.16400_from = private unnamed_addr constant [83 x i8] c"Bumptech.Glide.Load.Engine.BitmapRecycle.IBitmapPoolInvoker, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16401_from = private unnamed_addr constant [81 x i8] c"Bumptech.Glide.Load.Engine.BitmapRecycle.ILruPoolStrategy, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16402_to = private unnamed_addr constant [62 x i8] c"com/bumptech/glide/load/engine/bitmap_recycle/LruPoolStrategy\00", align 16
-@.TypeMapEntry.16403_from = private unnamed_addr constant [88 x i8] c"Bumptech.Glide.Load.Engine.BitmapRecycle.ILruPoolStrategyInvoker, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16404_from = private unnamed_addr constant [74 x i8] c"Bumptech.Glide.Load.Engine.BitmapRecycle.IPoolable, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16405_to = private unnamed_addr constant [55 x i8] c"com/bumptech/glide/load/engine/bitmap_recycle/Poolable\00", align 16
-@.TypeMapEntry.16406_from = private unnamed_addr constant [81 x i8] c"Bumptech.Glide.Load.Engine.BitmapRecycle.IPoolableInvoker, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16407_from = private unnamed_addr constant [84 x i8] c"Bumptech.Glide.Load.Engine.BitmapRecycle.IntegerArrayAdapter, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16408_to = private unnamed_addr constant [66 x i8] c"com/bumptech/glide/load/engine/bitmap_recycle/IntegerArrayAdapter\00", align 16
-@.TypeMapEntry.16409_from = private unnamed_addr constant [77 x i8] c"Bumptech.Glide.Load.Engine.BitmapRecycle.LruArrayPool, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16410_to = private unnamed_addr constant [59 x i8] c"com/bumptech/glide/load/engine/bitmap_recycle/LruArrayPool\00", align 16
-@.TypeMapEntry.16411_from = private unnamed_addr constant [78 x i8] c"Bumptech.Glide.Load.Engine.BitmapRecycle.LruBitmapPool, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16412_to = private unnamed_addr constant [60 x i8] c"com/bumptech/glide/load/engine/bitmap_recycle/LruBitmapPool\00", align 16
-@.TypeMapEntry.16413_from = private unnamed_addr constant [83 x i8] c"Bumptech.Glide.Load.Engine.BitmapRecycle.SizeConfigStrategy, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16414_to = private unnamed_addr constant [65 x i8] c"com/bumptech/glide/load/engine/bitmap_recycle/SizeConfigStrategy\00", align 16
-@.TypeMapEntry.16415_from = private unnamed_addr constant [81 x i8] c"Bumptech.Glide.Load.Engine.Cache.DiskCacheAdapter+Factory, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16416_to = private unnamed_addr constant [62 x i8] c"com/bumptech/glide/load/engine/cache/DiskCacheAdapter$Factory\00", align 16
-@.TypeMapEntry.16417_from = private unnamed_addr constant [73 x i8] c"Bumptech.Glide.Load.Engine.Cache.DiskCacheAdapter, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16418_to = private unnamed_addr constant [54 x i8] c"com/bumptech/glide/load/engine/cache/DiskCacheAdapter\00", align 16
-@.TypeMapEntry.16419_from = private unnamed_addr constant [73 x i8] c"Bumptech.Glide.Load.Engine.Cache.DiskCacheFactory, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16420_to = private unnamed_addr constant [69 x i8] c"mono/internal/com/bumptech/glide/load/engine/cache/DiskCache$Factory\00", align 16
-@.TypeMapEntry.16421_from = private unnamed_addr constant [79 x i8] c"Bumptech.Glide.Load.Engine.Cache.DiskCacheFactoryConsts, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16422_from = private unnamed_addr constant [98 x i8] c"Bumptech.Glide.Load.Engine.Cache.DiskLruCacheFactory+ICacheDirectoryGetter, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16423_to = private unnamed_addr constant [78 x i8] c"com/bumptech/glide/load/engine/cache/DiskLruCacheFactory$CacheDirectoryGetter\00", align 16
-@.TypeMapEntry.16424_from = private unnamed_addr constant [105 x i8] c"Bumptech.Glide.Load.Engine.Cache.DiskLruCacheFactory+ICacheDirectoryGetterInvoker, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16425_from = private unnamed_addr constant [76 x i8] c"Bumptech.Glide.Load.Engine.Cache.DiskLruCacheFactory, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16426_to = private unnamed_addr constant [57 x i8] c"com/bumptech/glide/load/engine/cache/DiskLruCacheFactory\00", align 16
-@.TypeMapEntry.16427_from = private unnamed_addr constant [76 x i8] c"Bumptech.Glide.Load.Engine.Cache.DiskLruCacheWrapper, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16428_to = private unnamed_addr constant [57 x i8] c"com/bumptech/glide/load/engine/cache/DiskLruCacheWrapper\00", align 16
-@.TypeMapEntry.16429_from = private unnamed_addr constant [86 x i8] c"Bumptech.Glide.Load.Engine.Cache.ExternalCacheDiskCacheFactory, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16430_to = private unnamed_addr constant [67 x i8] c"com/bumptech/glide/load/engine/cache/ExternalCacheDiskCacheFactory\00", align 16
-@.TypeMapEntry.16431_from = private unnamed_addr constant [95 x i8] c"Bumptech.Glide.Load.Engine.Cache.ExternalPreferredCacheDiskCacheFactory, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16432_to = private unnamed_addr constant [76 x i8] c"com/bumptech/glide/load/engine/cache/ExternalPreferredCacheDiskCacheFactory\00", align 16
-@.TypeMapEntry.16433_from = private unnamed_addr constant [67 x i8] c"Bumptech.Glide.Load.Engine.Cache.IDiskCache, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16434_to = private unnamed_addr constant [47 x i8] c"com/bumptech/glide/load/engine/cache/DiskCache\00", align 16
-@.TypeMapEntry.16435_from = private unnamed_addr constant [74 x i8] c"Bumptech.Glide.Load.Engine.Cache.IDiskCacheFactory, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16436_to = private unnamed_addr constant [55 x i8] c"com/bumptech/glide/load/engine/cache/DiskCache$Factory\00", align 16
-@.TypeMapEntry.16437_from = private unnamed_addr constant [81 x i8] c"Bumptech.Glide.Load.Engine.Cache.IDiskCacheFactoryInvoker, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16438_from = private unnamed_addr constant [74 x i8] c"Bumptech.Glide.Load.Engine.Cache.IDiskCacheInvoker, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16439_from = private unnamed_addr constant [73 x i8] c"Bumptech.Glide.Load.Engine.Cache.IDiskCacheWriter, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16440_to = private unnamed_addr constant [54 x i8] c"com/bumptech/glide/load/engine/cache/DiskCache$Writer\00", align 16
-@.TypeMapEntry.16441_from = private unnamed_addr constant [80 x i8] c"Bumptech.Glide.Load.Engine.Cache.IDiskCacheWriterInvoker, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16442_from = private unnamed_addr constant [69 x i8] c"Bumptech.Glide.Load.Engine.Cache.IMemoryCache, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16443_to = private unnamed_addr constant [49 x i8] c"com/bumptech/glide/load/engine/cache/MemoryCache\00", align 16
-@.TypeMapEntry.16444_from = private unnamed_addr constant [76 x i8] c"Bumptech.Glide.Load.Engine.Cache.IMemoryCacheInvoker, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16445_from = private unnamed_addr constant [92 x i8] c"Bumptech.Glide.Load.Engine.Cache.IMemoryCacheResourceRemovedListener, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16446_to = private unnamed_addr constant [73 x i8] c"com/bumptech/glide/load/engine/cache/MemoryCache$ResourceRemovedListener\00", align 16
-@.TypeMapEntry.16447_from = private unnamed_addr constant [103 x i8] c"Bumptech.Glide.Load.Engine.Cache.IMemoryCacheResourceRemovedListenerImplementor, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16448_to = private unnamed_addr constant [89 x i8] c"mono/com/bumptech/glide/load/engine/cache/MemoryCache_ResourceRemovedListenerImplementor\00", align 16
-@.TypeMapEntry.16449_from = private unnamed_addr constant [99 x i8] c"Bumptech.Glide.Load.Engine.Cache.IMemoryCacheResourceRemovedListenerInvoker, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16450_from = private unnamed_addr constant [86 x i8] c"Bumptech.Glide.Load.Engine.Cache.InternalCacheDiskCacheFactory, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16451_to = private unnamed_addr constant [67 x i8] c"com/bumptech/glide/load/engine/cache/InternalCacheDiskCacheFactory\00", align 16
-@.TypeMapEntry.16452_from = private unnamed_addr constant [73 x i8] c"Bumptech.Glide.Load.Engine.Cache.LruResourceCache, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16453_to = private unnamed_addr constant [54 x i8] c"com/bumptech/glide/load/engine/cache/LruResourceCache\00", align 16
-@.TypeMapEntry.16454_from = private unnamed_addr constant [75 x i8] c"Bumptech.Glide.Load.Engine.Cache.MemoryCacheAdapter, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16455_to = private unnamed_addr constant [56 x i8] c"com/bumptech/glide/load/engine/cache/MemoryCacheAdapter\00", align 16
-@.TypeMapEntry.16456_from = private unnamed_addr constant [85 x i8] c"Bumptech.Glide.Load.Engine.Cache.MemorySizeCalculator+Builder, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16457_to = private unnamed_addr constant [66 x i8] c"com/bumptech/glide/load/engine/cache/MemorySizeCalculator$Builder\00", align 16
-@.TypeMapEntry.16458_from = private unnamed_addr constant [77 x i8] c"Bumptech.Glide.Load.Engine.Cache.MemorySizeCalculator, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16459_to = private unnamed_addr constant [58 x i8] c"com/bumptech/glide/load/engine/cache/MemorySizeCalculator\00", align 16
-@.TypeMapEntry.16460_from = private unnamed_addr constant [73 x i8] c"Bumptech.Glide.Load.Engine.Cache.SafeKeyGenerator, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16461_to = private unnamed_addr constant [54 x i8] c"com/bumptech/glide/load/engine/cache/SafeKeyGenerator\00", align 16
-@.TypeMapEntry.16462_from = private unnamed_addr constant [61 x i8] c"Bumptech.Glide.Load.Engine.DecodePath, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16463_to = private unnamed_addr constant [42 x i8] c"com/bumptech/glide/load/engine/DecodePath\00", align 16
-@.TypeMapEntry.16464_from = private unnamed_addr constant [68 x i8] c"Bumptech.Glide.Load.Engine.DiskCacheStrategy, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16465_to = private unnamed_addr constant [49 x i8] c"com/bumptech/glide/load/engine/DiskCacheStrategy\00", align 16
-@.TypeMapEntry.16466_from = private unnamed_addr constant [75 x i8] c"Bumptech.Glide.Load.Engine.DiskCacheStrategyInvoker, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16467_from = private unnamed_addr constant [68 x i8] c"Bumptech.Glide.Load.Engine.Engine+LoadStatus, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16468_to = private unnamed_addr constant [49 x i8] c"com/bumptech/glide/load/engine/Engine$LoadStatus\00", align 16
-@.TypeMapEntry.16469_from = private unnamed_addr constant [57 x i8] c"Bumptech.Glide.Load.Engine.Engine, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16470_to = private unnamed_addr constant [38 x i8] c"com/bumptech/glide/load/engine/Engine\00", align 16
-@.TypeMapEntry.16471_from = private unnamed_addr constant [81 x i8] c"Bumptech.Glide.Load.Engine.Executor.GlideExecutor+Builder, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16472_to = private unnamed_addr constant [62 x i8] c"com/bumptech/glide/load/engine/executor/GlideExecutor$Builder\00", align 16
-@.TypeMapEntry.16473_from = private unnamed_addr constant [100 x i8] c"Bumptech.Glide.Load.Engine.Executor.GlideExecutor+IUncaughtThrowableStrategy, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16474_to = private unnamed_addr constant [80 x i8] c"com/bumptech/glide/load/engine/executor/GlideExecutor$UncaughtThrowableStrategy\00", align 16
-@.TypeMapEntry.16475_from = private unnamed_addr constant [107 x i8] c"Bumptech.Glide.Load.Engine.Executor.GlideExecutor+IUncaughtThrowableStrategyInvoker, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16476_from = private unnamed_addr constant [99 x i8] c"Bumptech.Glide.Load.Engine.Executor.GlideExecutor+UncaughtThrowableStrategy, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16477_to = private unnamed_addr constant [94 x i8] c"mono/internal/com/bumptech/glide/load/engine/executor/GlideExecutor$UncaughtThrowableStrategy\00", align 16
-@.TypeMapEntry.16478_from = private unnamed_addr constant [105 x i8] c"Bumptech.Glide.Load.Engine.Executor.GlideExecutor+UncaughtThrowableStrategyConsts, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16479_from = private unnamed_addr constant [73 x i8] c"Bumptech.Glide.Load.Engine.Executor.GlideExecutor, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16480_to = private unnamed_addr constant [54 x i8] c"com/bumptech/glide/load/engine/executor/GlideExecutor\00", align 16
-@.TypeMapEntry.16481_from = private unnamed_addr constant [65 x i8] c"Bumptech.Glide.Load.Engine.GlideException, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16482_to = private unnamed_addr constant [46 x i8] c"com/bumptech/glide/load/engine/GlideException\00", align 16
-@.TypeMapEntry.16483_from = private unnamed_addr constant [65 x i8] c"Bumptech.Glide.Load.Engine.IInitializable, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16484_to = private unnamed_addr constant [45 x i8] c"com/bumptech/glide/load/engine/Initializable\00", align 16
-@.TypeMapEntry.16485_from = private unnamed_addr constant [72 x i8] c"Bumptech.Glide.Load.Engine.IInitializableInvoker, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16486_from = private unnamed_addr constant [60 x i8] c"Bumptech.Glide.Load.Engine.IResource, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16487_to = private unnamed_addr constant [40 x i8] c"com/bumptech/glide/load/engine/Resource\00", align 16
-@.TypeMapEntry.16488_from = private unnamed_addr constant [67 x i8] c"Bumptech.Glide.Load.Engine.IResourceInvoker, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16489_from = private unnamed_addr constant [59 x i8] c"Bumptech.Glide.Load.Engine.LoadPath, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16490_to = private unnamed_addr constant [40 x i8] c"com/bumptech/glide/load/engine/LoadPath\00", align 16
-@.TypeMapEntry.16491_from = private unnamed_addr constant [74 x i8] c"Bumptech.Glide.Load.Engine.Prefill.BitmapPreFiller, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16492_to = private unnamed_addr constant [55 x i8] c"com/bumptech/glide/load/engine/prefill/BitmapPreFiller\00", align 16
-@.TypeMapEntry.16493_from = private unnamed_addr constant [78 x i8] c"Bumptech.Glide.Load.Engine.Prefill.PreFillType+Builder, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16494_to = private unnamed_addr constant [59 x i8] c"com/bumptech/glide/load/engine/prefill/PreFillType$Builder\00", align 16
-@.TypeMapEntry.16495_from = private unnamed_addr constant [70 x i8] c"Bumptech.Glide.Load.Engine.Prefill.PreFillType, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16496_to = private unnamed_addr constant [51 x i8] c"com/bumptech/glide/load/engine/prefill/PreFillType\00", align 16
-@.TypeMapEntry.16497_from = private unnamed_addr constant [57 x i8] c"Bumptech.Glide.Load.HttpException, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16498_to = private unnamed_addr constant [38 x i8] c"com/bumptech/glide/load/HttpException\00", align 16
-@.TypeMapEntry.16499_from = private unnamed_addr constant [52 x i8] c"Bumptech.Glide.Load.IEncoder, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16500_to = private unnamed_addr constant [32 x i8] c"com/bumptech/glide/load/Encoder\00", align 16
-@.TypeMapEntry.16501_from = private unnamed_addr constant [59 x i8] c"Bumptech.Glide.Load.IEncoderInvoker, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16502_from = private unnamed_addr constant [62 x i8] c"Bumptech.Glide.Load.IImageHeaderParser, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16503_to = private unnamed_addr constant [42 x i8] c"com/bumptech/glide/load/ImageHeaderParser\00", align 16
-@.TypeMapEntry.16504_from = private unnamed_addr constant [69 x i8] c"Bumptech.Glide.Load.IImageHeaderParserInvoker, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16505_from = private unnamed_addr constant [48 x i8] c"Bumptech.Glide.Load.IKey, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16506_to = private unnamed_addr constant [28 x i8] c"com/bumptech/glide/load/Key\00", align 16
-@.TypeMapEntry.16507_from = private unnamed_addr constant [55 x i8] c"Bumptech.Glide.Load.IKeyInvoker, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16508_from = private unnamed_addr constant [60 x i8] c"Bumptech.Glide.Load.IResourceDecoder, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16509_to = private unnamed_addr constant [40 x i8] c"com/bumptech/glide/load/ResourceDecoder\00", align 16
-@.TypeMapEntry.16510_from = private unnamed_addr constant [67 x i8] c"Bumptech.Glide.Load.IResourceDecoderInvoker, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16511_from = private unnamed_addr constant [60 x i8] c"Bumptech.Glide.Load.IResourceEncoder, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16512_to = private unnamed_addr constant [40 x i8] c"com/bumptech/glide/load/ResourceEncoder\00", align 16
-@.TypeMapEntry.16513_from = private unnamed_addr constant [67 x i8] c"Bumptech.Glide.Load.IResourceEncoderInvoker, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16514_from = private unnamed_addr constant [59 x i8] c"Bumptech.Glide.Load.ITransformation, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16515_to = private unnamed_addr constant [39 x i8] c"com/bumptech/glide/load/Transformation\00", align 16
-@.TypeMapEntry.16516_from = private unnamed_addr constant [66 x i8] c"Bumptech.Glide.Load.ITransformationInvoker, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16517_from = private unnamed_addr constant [61 x i8] c"Bumptech.Glide.Load.ImageHeaderParser, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16518_to = private unnamed_addr constant [56 x i8] c"mono/internal/com/bumptech/glide/load/ImageHeaderParser\00", align 16
-@.TypeMapEntry.16519_from = private unnamed_addr constant [67 x i8] c"Bumptech.Glide.Load.ImageHeaderParserConsts, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16520_from = private unnamed_addr constant [70 x i8] c"Bumptech.Glide.Load.ImageHeaderParserImageType, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16521_to = private unnamed_addr constant [52 x i8] c"com/bumptech/glide/load/ImageHeaderParser$ImageType\00", align 16
-@.TypeMapEntry.16522_from = private unnamed_addr constant [66 x i8] c"Bumptech.Glide.Load.ImageHeaderParserUtils, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16523_to = private unnamed_addr constant [47 x i8] c"com/bumptech/glide/load/ImageHeaderParserUtils\00", align 16
-@.TypeMapEntry.16524_from = private unnamed_addr constant [47 x i8] c"Bumptech.Glide.Load.Key, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16525_to = private unnamed_addr constant [42 x i8] c"mono/internal/com/bumptech/glide/load/Key\00", align 16
-@.TypeMapEntry.16526_from = private unnamed_addr constant [53 x i8] c"Bumptech.Glide.Load.KeyConsts, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16527_from = private unnamed_addr constant [86 x i8] c"Bumptech.Glide.Load.Model.AssetUriLoader+FileDescriptorFactory, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16528_to = private unnamed_addr constant [67 x i8] c"com/bumptech/glide/load/model/AssetUriLoader$FileDescriptorFactory\00", align 16
-@.TypeMapEntry.16529_from = private unnamed_addr constant [85 x i8] c"Bumptech.Glide.Load.Model.AssetUriLoader+IAssetFetcherFactory, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16530_to = private unnamed_addr constant [65 x i8] c"com/bumptech/glide/load/model/AssetUriLoader$AssetFetcherFactory\00", align 16
-@.TypeMapEntry.16531_from = private unnamed_addr constant [92 x i8] c"Bumptech.Glide.Load.Model.AssetUriLoader+IAssetFetcherFactoryInvoker, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16532_from = private unnamed_addr constant [78 x i8] c"Bumptech.Glide.Load.Model.AssetUriLoader+StreamFactory, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16533_to = private unnamed_addr constant [59 x i8] c"com/bumptech/glide/load/model/AssetUriLoader$StreamFactory\00", align 16
-@.TypeMapEntry.16534_from = private unnamed_addr constant [64 x i8] c"Bumptech.Glide.Load.Model.AssetUriLoader, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16535_to = private unnamed_addr constant [45 x i8] c"com/bumptech/glide/load/model/AssetUriLoader\00", align 16
-@.TypeMapEntry.16536_from = private unnamed_addr constant [83 x i8] c"Bumptech.Glide.Load.Model.ByteArrayLoader+ByteBufferFactory, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16537_to = private unnamed_addr constant [64 x i8] c"com/bumptech/glide/load/model/ByteArrayLoader$ByteBufferFactory\00", align 16
-@.TypeMapEntry.16538_from = private unnamed_addr constant [76 x i8] c"Bumptech.Glide.Load.Model.ByteArrayLoader+IConverter, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16539_to = private unnamed_addr constant [56 x i8] c"com/bumptech/glide/load/model/ByteArrayLoader$Converter\00", align 16
-@.TypeMapEntry.16540_from = private unnamed_addr constant [83 x i8] c"Bumptech.Glide.Load.Model.ByteArrayLoader+IConverterInvoker, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16541_from = private unnamed_addr constant [79 x i8] c"Bumptech.Glide.Load.Model.ByteArrayLoader+StreamFactory, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16542_to = private unnamed_addr constant [60 x i8] c"com/bumptech/glide/load/model/ByteArrayLoader$StreamFactory\00", align 16
-@.TypeMapEntry.16543_from = private unnamed_addr constant [65 x i8] c"Bumptech.Glide.Load.Model.ByteArrayLoader, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16544_to = private unnamed_addr constant [46 x i8] c"com/bumptech/glide/load/model/ByteArrayLoader\00", align 16
-@.TypeMapEntry.16545_from = private unnamed_addr constant [67 x i8] c"Bumptech.Glide.Load.Model.ByteBufferEncoder, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16546_to = private unnamed_addr constant [48 x i8] c"com/bumptech/glide/load/model/ByteBufferEncoder\00", align 16
-@.TypeMapEntry.16547_from = private unnamed_addr constant [78 x i8] c"Bumptech.Glide.Load.Model.ByteBufferFileLoader+Factory, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16548_to = private unnamed_addr constant [59 x i8] c"com/bumptech/glide/load/model/ByteBufferFileLoader$Factory\00", align 16
-@.TypeMapEntry.16549_from = private unnamed_addr constant [70 x i8] c"Bumptech.Glide.Load.Model.ByteBufferFileLoader, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16550_to = private unnamed_addr constant [51 x i8] c"com/bumptech/glide/load/model/ByteBufferFileLoader\00", align 16
-@.TypeMapEntry.16551_from = private unnamed_addr constant [76 x i8] c"Bumptech.Glide.Load.Model.DataUrlLoader+IDataDecoder, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16552_to = private unnamed_addr constant [56 x i8] c"com/bumptech/glide/load/model/DataUrlLoader$DataDecoder\00", align 16
-@.TypeMapEntry.16553_from = private unnamed_addr constant [83 x i8] c"Bumptech.Glide.Load.Model.DataUrlLoader+IDataDecoderInvoker, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16554_from = private unnamed_addr constant [77 x i8] c"Bumptech.Glide.Load.Model.DataUrlLoader+StreamFactory, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16555_to = private unnamed_addr constant [58 x i8] c"com/bumptech/glide/load/model/DataUrlLoader$StreamFactory\00", align 16
-@.TypeMapEntry.16556_from = private unnamed_addr constant [63 x i8] c"Bumptech.Glide.Load.Model.DataUrlLoader, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16557_to = private unnamed_addr constant [44 x i8] c"com/bumptech/glide/load/model/DataUrlLoader\00", align 16
-@.TypeMapEntry.16558_from = private unnamed_addr constant [70 x i8] c"Bumptech.Glide.Load.Model.DirectResourceLoader, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16559_to = private unnamed_addr constant [51 x i8] c"com/bumptech/glide/load/model/DirectResourceLoader\00", align 16
-@.TypeMapEntry.16560_from = private unnamed_addr constant [68 x i8] c"Bumptech.Glide.Load.Model.FileLoader+Factory, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16561_to = private unnamed_addr constant [49 x i8] c"com/bumptech/glide/load/model/FileLoader$Factory\00", align 16
-@.TypeMapEntry.16562_from = private unnamed_addr constant [82 x i8] c"Bumptech.Glide.Load.Model.FileLoader+FileDescriptorFactory, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16563_to = private unnamed_addr constant [63 x i8] c"com/bumptech/glide/load/model/FileLoader$FileDescriptorFactory\00", align 16
-@.TypeMapEntry.16564_from = private unnamed_addr constant [72 x i8] c"Bumptech.Glide.Load.Model.FileLoader+IFileOpener, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16565_to = private unnamed_addr constant [52 x i8] c"com/bumptech/glide/load/model/FileLoader$FileOpener\00", align 16
-@.TypeMapEntry.16566_from = private unnamed_addr constant [79 x i8] c"Bumptech.Glide.Load.Model.FileLoader+IFileOpenerInvoker, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16567_from = private unnamed_addr constant [74 x i8] c"Bumptech.Glide.Load.Model.FileLoader+StreamFactory, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16568_to = private unnamed_addr constant [55 x i8] c"com/bumptech/glide/load/model/FileLoader$StreamFactory\00", align 16
-@.TypeMapEntry.16569_from = private unnamed_addr constant [60 x i8] c"Bumptech.Glide.Load.Model.FileLoader, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16570_to = private unnamed_addr constant [41 x i8] c"com/bumptech/glide/load/model/FileLoader\00", align 16
-@.TypeMapEntry.16571_from = private unnamed_addr constant [58 x i8] c"Bumptech.Glide.Load.Model.GlideUrl, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16572_to = private unnamed_addr constant [39 x i8] c"com/bumptech/glide/load/model/GlideUrl\00", align 16
-@.TypeMapEntry.16573_from = private unnamed_addr constant [57 x i8] c"Bumptech.Glide.Load.Model.Headers, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16574_to = private unnamed_addr constant [52 x i8] c"mono/internal/com/bumptech/glide/load/model/Headers\00", align 16
-@.TypeMapEntry.16575_from = private unnamed_addr constant [63 x i8] c"Bumptech.Glide.Load.Model.HeadersConsts, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16576_from = private unnamed_addr constant [58 x i8] c"Bumptech.Glide.Load.Model.IHeaders, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16577_to = private unnamed_addr constant [38 x i8] c"com/bumptech/glide/load/model/Headers\00", align 16
-@.TypeMapEntry.16578_from = private unnamed_addr constant [65 x i8] c"Bumptech.Glide.Load.Model.IHeadersInvoker, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16579_from = private unnamed_addr constant [68 x i8] c"Bumptech.Glide.Load.Model.ILazyHeaderFactory, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16580_to = private unnamed_addr constant [48 x i8] c"com/bumptech/glide/load/model/LazyHeaderFactory\00", align 16
-@.TypeMapEntry.16581_from = private unnamed_addr constant [75 x i8] c"Bumptech.Glide.Load.Model.ILazyHeaderFactoryInvoker, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16582_from = private unnamed_addr constant [56 x i8] c"Bumptech.Glide.Load.Model.IModel, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16583_to = private unnamed_addr constant [36 x i8] c"com/bumptech/glide/load/model/Model\00", align 16
-@.TypeMapEntry.16584_from = private unnamed_addr constant [63 x i8] c"Bumptech.Glide.Load.Model.IModelInvoker, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16585_from = private unnamed_addr constant [62 x i8] c"Bumptech.Glide.Load.Model.IModelLoader, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16586_to = private unnamed_addr constant [42 x i8] c"com/bumptech/glide/load/model/ModelLoader\00", align 16
-@.TypeMapEntry.16587_from = private unnamed_addr constant [69 x i8] c"Bumptech.Glide.Load.Model.IModelLoaderFactory, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16588_to = private unnamed_addr constant [49 x i8] c"com/bumptech/glide/load/model/ModelLoaderFactory\00", align 16
-@.TypeMapEntry.16589_from = private unnamed_addr constant [76 x i8] c"Bumptech.Glide.Load.Model.IModelLoaderFactoryInvoker, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16590_from = private unnamed_addr constant [69 x i8] c"Bumptech.Glide.Load.Model.IModelLoaderInvoker, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16591_from = private unnamed_addr constant [69 x i8] c"Bumptech.Glide.Load.Model.LazyHeaders+Builder, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16592_to = private unnamed_addr constant [50 x i8] c"com/bumptech/glide/load/model/LazyHeaders$Builder\00", align 16
-@.TypeMapEntry.16593_from = private unnamed_addr constant [61 x i8] c"Bumptech.Glide.Load.Model.LazyHeaders, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16594_to = private unnamed_addr constant [42 x i8] c"com/bumptech/glide/load/model/LazyHeaders\00", align 16
-@.TypeMapEntry.16595_from = private unnamed_addr constant [78 x i8] c"Bumptech.Glide.Load.Model.MediaStoreFileLoader+Factory, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16596_to = private unnamed_addr constant [59 x i8] c"com/bumptech/glide/load/model/MediaStoreFileLoader$Factory\00", align 16
-@.TypeMapEntry.16597_from = private unnamed_addr constant [70 x i8] c"Bumptech.Glide.Load.Model.MediaStoreFileLoader, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16598_to = private unnamed_addr constant [51 x i8] c"com/bumptech/glide/load/model/MediaStoreFileLoader\00", align 16
-@.TypeMapEntry.16599_from = private unnamed_addr constant [60 x i8] c"Bumptech.Glide.Load.Model.ModelCache, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16600_to = private unnamed_addr constant [41 x i8] c"com/bumptech/glide/load/model/ModelCache\00", align 16
-@.TypeMapEntry.16601_from = private unnamed_addr constant [69 x i8] c"Bumptech.Glide.Load.Model.ModelLoaderLoadData, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16602_to = private unnamed_addr constant [51 x i8] c"com/bumptech/glide/load/model/ModelLoader$LoadData\00", align 16
-@.TypeMapEntry.16603_from = private unnamed_addr constant [69 x i8] c"Bumptech.Glide.Load.Model.ModelLoaderRegistry, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16604_to = private unnamed_addr constant [50 x i8] c"com/bumptech/glide/load/model/ModelLoaderRegistry\00", align 16
-@.TypeMapEntry.16605_from = private unnamed_addr constant [73 x i8] c"Bumptech.Glide.Load.Model.MultiModelLoaderFactory, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16606_to = private unnamed_addr constant [54 x i8] c"com/bumptech/glide/load/model/MultiModelLoaderFactory\00", align 16
-@.TypeMapEntry.16607_from = private unnamed_addr constant [91 x i8] c"Bumptech.Glide.Load.Model.ResourceLoader+AssetFileDescriptorFactory, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16608_to = private unnamed_addr constant [72 x i8] c"com/bumptech/glide/load/model/ResourceLoader$AssetFileDescriptorFactory\00", align 16
-@.TypeMapEntry.16609_from = private unnamed_addr constant [86 x i8] c"Bumptech.Glide.Load.Model.ResourceLoader+FileDescriptorFactory, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16610_to = private unnamed_addr constant [67 x i8] c"com/bumptech/glide/load/model/ResourceLoader$FileDescriptorFactory\00", align 16
-@.TypeMapEntry.16611_from = private unnamed_addr constant [78 x i8] c"Bumptech.Glide.Load.Model.ResourceLoader+StreamFactory, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16612_to = private unnamed_addr constant [59 x i8] c"com/bumptech/glide/load/model/ResourceLoader$StreamFactory\00", align 16
-@.TypeMapEntry.16613_from = private unnamed_addr constant [75 x i8] c"Bumptech.Glide.Load.Model.ResourceLoader+UriFactory, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16614_to = private unnamed_addr constant [56 x i8] c"com/bumptech/glide/load/model/ResourceLoader$UriFactory\00", align 16
-@.TypeMapEntry.16615_from = private unnamed_addr constant [64 x i8] c"Bumptech.Glide.Load.Model.ResourceLoader, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16616_to = private unnamed_addr constant [45 x i8] c"com/bumptech/glide/load/model/ResourceLoader\00", align 16
-@.TypeMapEntry.16617_from = private unnamed_addr constant [67 x i8] c"Bumptech.Glide.Load.Model.ResourceUriLoader, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16618_to = private unnamed_addr constant [48 x i8] c"com/bumptech/glide/load/model/ResourceUriLoader\00", align 16
-@.TypeMapEntry.16619_from = private unnamed_addr constant [75 x i8] c"Bumptech.Glide.Load.Model.Stream.BaseGlideUrlLoader, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16620_to = private unnamed_addr constant [56 x i8] c"com/bumptech/glide/load/model/stream/BaseGlideUrlLoader\00", align 16
-@.TypeMapEntry.16621_from = private unnamed_addr constant [82 x i8] c"Bumptech.Glide.Load.Model.Stream.BaseGlideUrlLoaderInvoker, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16622_from = private unnamed_addr constant [83 x i8] c"Bumptech.Glide.Load.Model.Stream.HttpGlideUrlLoader+Factory, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16623_to = private unnamed_addr constant [64 x i8] c"com/bumptech/glide/load/model/stream/HttpGlideUrlLoader$Factory\00", align 16
-@.TypeMapEntry.16624_from = private unnamed_addr constant [75 x i8] c"Bumptech.Glide.Load.Model.Stream.HttpGlideUrlLoader, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16625_to = private unnamed_addr constant [56 x i8] c"com/bumptech/glide/load/model/stream/HttpGlideUrlLoader\00", align 16
-@.TypeMapEntry.16626_from = private unnamed_addr constant [78 x i8] c"Bumptech.Glide.Load.Model.Stream.HttpUriLoader+Factory, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16627_to = private unnamed_addr constant [59 x i8] c"com/bumptech/glide/load/model/stream/HttpUriLoader$Factory\00", align 16
-@.TypeMapEntry.16628_from = private unnamed_addr constant [70 x i8] c"Bumptech.Glide.Load.Model.Stream.HttpUriLoader, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16629_to = private unnamed_addr constant [51 x i8] c"com/bumptech/glide/load/model/stream/HttpUriLoader\00", align 16
-@.TypeMapEntry.16630_from = private unnamed_addr constant [91 x i8] c"Bumptech.Glide.Load.Model.Stream.MediaStoreImageThumbLoader+Factory, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16631_to = private unnamed_addr constant [72 x i8] c"com/bumptech/glide/load/model/stream/MediaStoreImageThumbLoader$Factory\00", align 16
-@.TypeMapEntry.16632_from = private unnamed_addr constant [83 x i8] c"Bumptech.Glide.Load.Model.Stream.MediaStoreImageThumbLoader, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16633_to = private unnamed_addr constant [64 x i8] c"com/bumptech/glide/load/model/stream/MediaStoreImageThumbLoader\00", align 16
-@.TypeMapEntry.16634_from = private unnamed_addr constant [91 x i8] c"Bumptech.Glide.Load.Model.Stream.MediaStoreVideoThumbLoader+Factory, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16635_to = private unnamed_addr constant [72 x i8] c"com/bumptech/glide/load/model/stream/MediaStoreVideoThumbLoader$Factory\00", align 16
-@.TypeMapEntry.16636_from = private unnamed_addr constant [83 x i8] c"Bumptech.Glide.Load.Model.Stream.MediaStoreVideoThumbLoader, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16637_to = private unnamed_addr constant [64 x i8] c"com/bumptech/glide/load/model/stream/MediaStoreVideoThumbLoader\00", align 16
-@.TypeMapEntry.16638_from = private unnamed_addr constant [77 x i8] c"Bumptech.Glide.Load.Model.Stream.QMediaStoreUriLoader, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16639_to = private unnamed_addr constant [58 x i8] c"com/bumptech/glide/load/model/stream/QMediaStoreUriLoader\00", align 16
-@.TypeMapEntry.16640_from = private unnamed_addr constant [80 x i8] c"Bumptech.Glide.Load.Model.Stream.UrlLoader+StreamFactory, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16641_to = private unnamed_addr constant [61 x i8] c"com/bumptech/glide/load/model/stream/UrlLoader$StreamFactory\00", align 16
-@.TypeMapEntry.16642_from = private unnamed_addr constant [66 x i8] c"Bumptech.Glide.Load.Model.Stream.UrlLoader, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16643_to = private unnamed_addr constant [47 x i8] c"com/bumptech/glide/load/model/stream/UrlLoader\00", align 16
-@.TypeMapEntry.16644_from = private unnamed_addr constant [63 x i8] c"Bumptech.Glide.Load.Model.StreamEncoder, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16645_to = private unnamed_addr constant [44 x i8] c"com/bumptech/glide/load/model/StreamEncoder\00", align 16
-@.TypeMapEntry.16646_from = private unnamed_addr constant [89 x i8] c"Bumptech.Glide.Load.Model.StringLoader+AssetFileDescriptorFactory, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16647_to = private unnamed_addr constant [70 x i8] c"com/bumptech/glide/load/model/StringLoader$AssetFileDescriptorFactory\00", align 16
-@.TypeMapEntry.16648_from = private unnamed_addr constant [84 x i8] c"Bumptech.Glide.Load.Model.StringLoader+FileDescriptorFactory, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16649_to = private unnamed_addr constant [65 x i8] c"com/bumptech/glide/load/model/StringLoader$FileDescriptorFactory\00", align 16
-@.TypeMapEntry.16650_from = private unnamed_addr constant [76 x i8] c"Bumptech.Glide.Load.Model.StringLoader+StreamFactory, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16651_to = private unnamed_addr constant [57 x i8] c"com/bumptech/glide/load/model/StringLoader$StreamFactory\00", align 16
-@.TypeMapEntry.16652_from = private unnamed_addr constant [62 x i8] c"Bumptech.Glide.Load.Model.StringLoader, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16653_to = private unnamed_addr constant [43 x i8] c"com/bumptech/glide/load/model/StringLoader\00", align 16
-@.TypeMapEntry.16654_from = private unnamed_addr constant [73 x i8] c"Bumptech.Glide.Load.Model.UnitModelLoader+Factory, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16655_to = private unnamed_addr constant [54 x i8] c"com/bumptech/glide/load/model/UnitModelLoader$Factory\00", align 16
-@.TypeMapEntry.16656_from = private unnamed_addr constant [65 x i8] c"Bumptech.Glide.Load.Model.UnitModelLoader, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16657_to = private unnamed_addr constant [46 x i8] c"com/bumptech/glide/load/model/UnitModelLoader\00", align 16
-@.TypeMapEntry.16658_from = private unnamed_addr constant [86 x i8] c"Bumptech.Glide.Load.Model.UriLoader+AssetFileDescriptorFactory, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16659_to = private unnamed_addr constant [67 x i8] c"com/bumptech/glide/load/model/UriLoader$AssetFileDescriptorFactory\00", align 16
-@.TypeMapEntry.16660_from = private unnamed_addr constant [81 x i8] c"Bumptech.Glide.Load.Model.UriLoader+FileDescriptorFactory, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16661_to = private unnamed_addr constant [62 x i8] c"com/bumptech/glide/load/model/UriLoader$FileDescriptorFactory\00", align 16
-@.TypeMapEntry.16662_from = private unnamed_addr constant [83 x i8] c"Bumptech.Glide.Load.Model.UriLoader+ILocalUriFetcherFactory, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16663_to = private unnamed_addr constant [63 x i8] c"com/bumptech/glide/load/model/UriLoader$LocalUriFetcherFactory\00", align 16
-@.TypeMapEntry.16664_from = private unnamed_addr constant [90 x i8] c"Bumptech.Glide.Load.Model.UriLoader+ILocalUriFetcherFactoryInvoker, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16665_from = private unnamed_addr constant [73 x i8] c"Bumptech.Glide.Load.Model.UriLoader+StreamFactory, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16666_to = private unnamed_addr constant [54 x i8] c"com/bumptech/glide/load/model/UriLoader$StreamFactory\00", align 16
-@.TypeMapEntry.16667_from = private unnamed_addr constant [59 x i8] c"Bumptech.Glide.Load.Model.UriLoader, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16668_to = private unnamed_addr constant [40 x i8] c"com/bumptech/glide/load/model/UriLoader\00", align 16
-@.TypeMapEntry.16669_from = private unnamed_addr constant [76 x i8] c"Bumptech.Glide.Load.Model.UrlUriLoader+StreamFactory, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16670_to = private unnamed_addr constant [57 x i8] c"com/bumptech/glide/load/model/UrlUriLoader$StreamFactory\00", align 16
-@.TypeMapEntry.16671_from = private unnamed_addr constant [62 x i8] c"Bumptech.Glide.Load.Model.UrlUriLoader, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16672_to = private unnamed_addr constant [43 x i8] c"com/bumptech/glide/load/model/UrlUriLoader\00", align 16
-@.TypeMapEntry.16673_from = private unnamed_addr constant [63 x i8] c"Bumptech.Glide.Load.MultiTransformation, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16674_to = private unnamed_addr constant [44 x i8] c"com/bumptech/glide/load/MultiTransformation\00", align 16
-@.TypeMapEntry.16675_from = private unnamed_addr constant [67 x i8] c"Bumptech.Glide.Load.Option+ICacheKeyUpdater, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16676_to = private unnamed_addr constant [47 x i8] c"com/bumptech/glide/load/Option$CacheKeyUpdater\00", align 16
-@.TypeMapEntry.16677_from = private unnamed_addr constant [74 x i8] c"Bumptech.Glide.Load.Option+ICacheKeyUpdaterInvoker, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16678_from = private unnamed_addr constant [50 x i8] c"Bumptech.Glide.Load.Option, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16679_to = private unnamed_addr constant [31 x i8] c"com/bumptech/glide/load/Option\00", align 16
-@.TypeMapEntry.16680_from = private unnamed_addr constant [51 x i8] c"Bumptech.Glide.Load.Options, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16681_to = private unnamed_addr constant [32 x i8] c"com/bumptech/glide/load/Options\00", align 16
-@.TypeMapEntry.16682_from = private unnamed_addr constant [63 x i8] c"Bumptech.Glide.Load.PreferredColorSpace, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16683_to = private unnamed_addr constant [44 x i8] c"com/bumptech/glide/load/PreferredColorSpace\00", align 16
-@.TypeMapEntry.16684_from = private unnamed_addr constant [81 x i8] c"Bumptech.Glide.Load.Resource.Bitmap.BitmapDrawableDecoder, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16685_to = private unnamed_addr constant [62 x i8] c"com/bumptech/glide/load/resource/bitmap/BitmapDrawableDecoder\00", align 16
-@.TypeMapEntry.16686_from = private unnamed_addr constant [81 x i8] c"Bumptech.Glide.Load.Resource.Bitmap.BitmapDrawableEncoder, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16687_to = private unnamed_addr constant [62 x i8] c"com/bumptech/glide/load/resource/bitmap/BitmapDrawableEncoder\00", align 16
-@.TypeMapEntry.16688_from = private unnamed_addr constant [82 x i8] c"Bumptech.Glide.Load.Resource.Bitmap.BitmapDrawableResource, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16689_to = private unnamed_addr constant [63 x i8] c"com/bumptech/glide/load/resource/bitmap/BitmapDrawableResource\00", align 16
-@.TypeMapEntry.16690_from = private unnamed_addr constant [88 x i8] c"Bumptech.Glide.Load.Resource.Bitmap.BitmapDrawableTransformation, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16691_to = private unnamed_addr constant [69 x i8] c"com/bumptech/glide/load/resource/bitmap/BitmapDrawableTransformation\00", align 16
-@.TypeMapEntry.16692_from = private unnamed_addr constant [73 x i8] c"Bumptech.Glide.Load.Resource.Bitmap.BitmapEncoder, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16693_to = private unnamed_addr constant [54 x i8] c"com/bumptech/glide/load/resource/bitmap/BitmapEncoder\00", align 16
-@.TypeMapEntry.16694_from = private unnamed_addr constant [93 x i8] c"Bumptech.Glide.Load.Resource.Bitmap.BitmapImageDecoderResourceDecoder, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16695_to = private unnamed_addr constant [74 x i8] c"com/bumptech/glide/load/resource/bitmap/BitmapImageDecoderResourceDecoder\00", align 16
-@.TypeMapEntry.16696_from = private unnamed_addr constant [74 x i8] c"Bumptech.Glide.Load.Resource.Bitmap.BitmapResource, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16697_to = private unnamed_addr constant [55 x i8] c"com/bumptech/glide/load/resource/bitmap/BitmapResource\00", align 16
-@.TypeMapEntry.16698_from = private unnamed_addr constant [80 x i8] c"Bumptech.Glide.Load.Resource.Bitmap.BitmapTransformation, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16699_to = private unnamed_addr constant [61 x i8] c"com/bumptech/glide/load/resource/bitmap/BitmapTransformation\00", align 16
-@.TypeMapEntry.16700_from = private unnamed_addr constant [87 x i8] c"Bumptech.Glide.Load.Resource.Bitmap.BitmapTransformationInvoker, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16701_from = private unnamed_addr constant [83 x i8] c"Bumptech.Glide.Load.Resource.Bitmap.BitmapTransitionOptions, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16702_to = private unnamed_addr constant [64 x i8] c"com/bumptech/glide/load/resource/bitmap/BitmapTransitionOptions\00", align 16
-@.TypeMapEntry.16703_from = private unnamed_addr constant [83 x i8] c"Bumptech.Glide.Load.Resource.Bitmap.ByteBufferBitmapDecoder, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16704_to = private unnamed_addr constant [64 x i8] c"com/bumptech/glide/load/resource/bitmap/ByteBufferBitmapDecoder\00", align 16
-@.TypeMapEntry.16705_from = private unnamed_addr constant [103 x i8] c"Bumptech.Glide.Load.Resource.Bitmap.ByteBufferBitmapImageDecoderResourceDecoder, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16706_to = private unnamed_addr constant [84 x i8] c"com/bumptech/glide/load/resource/bitmap/ByteBufferBitmapImageDecoderResourceDecoder\00", align 16
-@.TypeMapEntry.16707_from = private unnamed_addr constant [70 x i8] c"Bumptech.Glide.Load.Resource.Bitmap.CenterCrop, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16708_to = private unnamed_addr constant [51 x i8] c"com/bumptech/glide/load/resource/bitmap/CenterCrop\00", align 16
-@.TypeMapEntry.16709_from = private unnamed_addr constant [72 x i8] c"Bumptech.Glide.Load.Resource.Bitmap.CenterInside, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16710_to = private unnamed_addr constant [53 x i8] c"com/bumptech/glide/load/resource/bitmap/CenterInside\00", align 16
-@.TypeMapEntry.16711_from = private unnamed_addr constant [70 x i8] c"Bumptech.Glide.Load.Resource.Bitmap.CircleCrop, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16712_to = private unnamed_addr constant [51 x i8] c"com/bumptech/glide/load/resource/bitmap/CircleCrop\00", align 16
-@.TypeMapEntry.16713_from = private unnamed_addr constant [84 x i8] c"Bumptech.Glide.Load.Resource.Bitmap.DefaultImageHeaderParser, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16714_to = private unnamed_addr constant [65 x i8] c"com/bumptech/glide/load/resource/bitmap/DefaultImageHeaderParser\00", align 16
-@.TypeMapEntry.16715_from = private unnamed_addr constant [97 x i8] c"Bumptech.Glide.Load.Resource.Bitmap.DownsampleStrategy+SampleSizeRounding, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16716_to = private unnamed_addr constant [78 x i8] c"com/bumptech/glide/load/resource/bitmap/DownsampleStrategy$SampleSizeRounding\00", align 16
-@.TypeMapEntry.16717_from = private unnamed_addr constant [78 x i8] c"Bumptech.Glide.Load.Resource.Bitmap.DownsampleStrategy, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16718_to = private unnamed_addr constant [59 x i8] c"com/bumptech/glide/load/resource/bitmap/DownsampleStrategy\00", align 16
-@.TypeMapEntry.16719_from = private unnamed_addr constant [85 x i8] c"Bumptech.Glide.Load.Resource.Bitmap.DownsampleStrategyInvoker, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16720_from = private unnamed_addr constant [88 x i8] c"Bumptech.Glide.Load.Resource.Bitmap.Downsampler+IDecodeCallbacks, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16721_to = private unnamed_addr constant [68 x i8] c"com/bumptech/glide/load/resource/bitmap/Downsampler$DecodeCallbacks\00", align 16
-@.TypeMapEntry.16722_from = private unnamed_addr constant [95 x i8] c"Bumptech.Glide.Load.Resource.Bitmap.Downsampler+IDecodeCallbacksInvoker, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16723_from = private unnamed_addr constant [71 x i8] c"Bumptech.Glide.Load.Resource.Bitmap.Downsampler, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16724_to = private unnamed_addr constant [52 x i8] c"com/bumptech/glide/load/resource/bitmap/Downsampler\00", align 16
-@.TypeMapEntry.16725_from = private unnamed_addr constant [82 x i8] c"Bumptech.Glide.Load.Resource.Bitmap.DrawableTransformation, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16726_to = private unnamed_addr constant [63 x i8] c"com/bumptech/glide/load/resource/bitmap/DrawableTransformation\00", align 16
-@.TypeMapEntry.16727_from = private unnamed_addr constant [90 x i8] c"Bumptech.Glide.Load.Resource.Bitmap.ExifInterfaceImageHeaderParser, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16728_to = private unnamed_addr constant [71 x i8] c"com/bumptech/glide/load/resource/bitmap/ExifInterfaceImageHeaderParser\00", align 16
-@.TypeMapEntry.16729_from = private unnamed_addr constant [69 x i8] c"Bumptech.Glide.Load.Resource.Bitmap.FitCenter, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16730_to = private unnamed_addr constant [50 x i8] c"com/bumptech/glide/load/resource/bitmap/FitCenter\00", align 16
-@.TypeMapEntry.16731_from = private unnamed_addr constant [82 x i8] c"Bumptech.Glide.Load.Resource.Bitmap.GranularRoundedCorners, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16732_to = private unnamed_addr constant [63 x i8] c"com/bumptech/glide/load/resource/bitmap/GranularRoundedCorners\00", align 16
-@.TypeMapEntry.16733_from = private unnamed_addr constant [79 x i8] c"Bumptech.Glide.Load.Resource.Bitmap.HardwareConfigState, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16734_to = private unnamed_addr constant [60 x i8] c"com/bumptech/glide/load/resource/bitmap/HardwareConfigState\00", align 16
-@.TypeMapEntry.16735_from = private unnamed_addr constant [104 x i8] c"Bumptech.Glide.Load.Resource.Bitmap.InputStreamBitmapImageDecoderResourceDecoder, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16736_to = private unnamed_addr constant [85 x i8] c"com/bumptech/glide/load/resource/bitmap/InputStreamBitmapImageDecoderResourceDecoder\00", align 16
-@.TypeMapEntry.16737_from = private unnamed_addr constant [86 x i8] c"Bumptech.Glide.Load.Resource.Bitmap.LazyBitmapDrawableResource, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16738_to = private unnamed_addr constant [67 x i8] c"com/bumptech/glide/load/resource/bitmap/LazyBitmapDrawableResource\00", align 16
-@.TypeMapEntry.16739_from = private unnamed_addr constant [93 x i8] c"Bumptech.Glide.Load.Resource.Bitmap.ParcelFileDescriptorBitmapDecoder, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16740_to = private unnamed_addr constant [74 x i8] c"com/bumptech/glide/load/resource/bitmap/ParcelFileDescriptorBitmapDecoder\00", align 16
-@.TypeMapEntry.16741_from = private unnamed_addr constant [89 x i8] c"Bumptech.Glide.Load.Resource.Bitmap.RecyclableBufferedInputStream, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16742_to = private unnamed_addr constant [70 x i8] c"com/bumptech/glide/load/resource/bitmap/RecyclableBufferedInputStream\00", align 16
-@.TypeMapEntry.16743_from = private unnamed_addr constant [81 x i8] c"Bumptech.Glide.Load.Resource.Bitmap.ResourceBitmapDecoder, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16744_to = private unnamed_addr constant [62 x i8] c"com/bumptech/glide/load/resource/bitmap/ResourceBitmapDecoder\00", align 16
-@.TypeMapEntry.16745_from = private unnamed_addr constant [66 x i8] c"Bumptech.Glide.Load.Resource.Bitmap.Rotate, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16746_to = private unnamed_addr constant [47 x i8] c"com/bumptech/glide/load/resource/bitmap/Rotate\00", align 16
-@.TypeMapEntry.16747_from = private unnamed_addr constant [74 x i8] c"Bumptech.Glide.Load.Resource.Bitmap.RoundedCorners, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16748_to = private unnamed_addr constant [55 x i8] c"com/bumptech/glide/load/resource/bitmap/RoundedCorners\00", align 16
-@.TypeMapEntry.16749_from = private unnamed_addr constant [79 x i8] c"Bumptech.Glide.Load.Resource.Bitmap.StreamBitmapDecoder, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16750_to = private unnamed_addr constant [60 x i8] c"com/bumptech/glide/load/resource/bitmap/StreamBitmapDecoder\00", align 16
-@.TypeMapEntry.16751_from = private unnamed_addr constant [79 x i8] c"Bumptech.Glide.Load.Resource.Bitmap.TransformationUtils, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16752_to = private unnamed_addr constant [60 x i8] c"com/bumptech/glide/load/resource/bitmap/TransformationUtils\00", align 16
-@.TypeMapEntry.16753_from = private unnamed_addr constant [77 x i8] c"Bumptech.Glide.Load.Resource.Bitmap.UnitBitmapDecoder, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16754_to = private unnamed_addr constant [58 x i8] c"com/bumptech/glide/load/resource/bitmap/UnitBitmapDecoder\00", align 16
-@.TypeMapEntry.16755_from = private unnamed_addr constant [78 x i8] c"Bumptech.Glide.Load.Resource.Bitmap.VideoBitmapDecoder, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16756_to = private unnamed_addr constant [59 x i8] c"com/bumptech/glide/load/resource/bitmap/VideoBitmapDecoder\00", align 16
-@.TypeMapEntry.16757_from = private unnamed_addr constant [72 x i8] c"Bumptech.Glide.Load.Resource.Bitmap.VideoDecoder, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16758_to = private unnamed_addr constant [53 x i8] c"com/bumptech/glide/load/resource/bitmap/VideoDecoder\00", align 16
-@.TypeMapEntry.16759_from = private unnamed_addr constant [85 x i8] c"Bumptech.Glide.Load.Resource.Bytes.ByteBufferRewinder+Factory, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16760_to = private unnamed_addr constant [66 x i8] c"com/bumptech/glide/load/resource/bytes/ByteBufferRewinder$Factory\00", align 16
-@.TypeMapEntry.16761_from = private unnamed_addr constant [77 x i8] c"Bumptech.Glide.Load.Resource.Bytes.ByteBufferRewinder, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16762_to = private unnamed_addr constant [58 x i8] c"com/bumptech/glide/load/resource/bytes/ByteBufferRewinder\00", align 16
-@.TypeMapEntry.16763_from = private unnamed_addr constant [72 x i8] c"Bumptech.Glide.Load.Resource.Bytes.BytesResource, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16764_to = private unnamed_addr constant [53 x i8] c"com/bumptech/glide/load/resource/bytes/BytesResource\00", align 16
-@.TypeMapEntry.16765_from = private unnamed_addr constant [83 x i8] c"Bumptech.Glide.Load.Resource.DefaultOnHeaderDecodedListener, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16766_to = private unnamed_addr constant [64 x i8] c"com/bumptech/glide/load/resource/DefaultOnHeaderDecodedListener\00", align 16
-@.TypeMapEntry.16767_from = private unnamed_addr constant [82 x i8] c"Bumptech.Glide.Load.Resource.Drawable.AnimatedImageDecoder, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16768_to = private unnamed_addr constant [63 x i8] c"com/bumptech/glide/load/resource/drawable/AnimatedImageDecoder\00", align 16
-@.TypeMapEntry.16769_from = private unnamed_addr constant [81 x i8] c"Bumptech.Glide.Load.Resource.Drawable.AnimatedWebpDecoder, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16770_to = private unnamed_addr constant [62 x i8] c"com/bumptech/glide/load/resource/drawable/AnimatedWebpDecoder\00", align 16
-@.TypeMapEntry.16771_from = private unnamed_addr constant [83 x i8] c"Bumptech.Glide.Load.Resource.Drawable.DrawableDecoderCompat, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16772_to = private unnamed_addr constant [64 x i8] c"com/bumptech/glide/load/resource/drawable/DrawableDecoderCompat\00", align 16
-@.TypeMapEntry.16773_from = private unnamed_addr constant [78 x i8] c"Bumptech.Glide.Load.Resource.Drawable.DrawableResource, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16774_to = private unnamed_addr constant [59 x i8] c"com/bumptech/glide/load/resource/drawable/DrawableResource\00", align 16
-@.TypeMapEntry.16775_from = private unnamed_addr constant [85 x i8] c"Bumptech.Glide.Load.Resource.Drawable.DrawableResourceInvoker, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16776_from = private unnamed_addr constant [87 x i8] c"Bumptech.Glide.Load.Resource.Drawable.DrawableTransitionOptions, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16777_to = private unnamed_addr constant [68 x i8] c"com/bumptech/glide/load/resource/drawable/DrawableTransitionOptions\00", align 16
-@.TypeMapEntry.16778_from = private unnamed_addr constant [85 x i8] c"Bumptech.Glide.Load.Resource.Drawable.ResourceDrawableDecoder, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16779_to = private unnamed_addr constant [66 x i8] c"com/bumptech/glide/load/resource/drawable/ResourceDrawableDecoder\00", align 16
-@.TypeMapEntry.16780_from = private unnamed_addr constant [81 x i8] c"Bumptech.Glide.Load.Resource.Drawable.UnitDrawableDecoder, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16781_to = private unnamed_addr constant [62 x i8] c"com/bumptech/glide/load/resource/drawable/UnitDrawableDecoder\00", align 16
-@.TypeMapEntry.16782_from = private unnamed_addr constant [69 x i8] c"Bumptech.Glide.Load.Resource.File.FileDecoder, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16783_to = private unnamed_addr constant [50 x i8] c"com/bumptech/glide/load/resource/file/FileDecoder\00", align 16
-@.TypeMapEntry.16784_from = private unnamed_addr constant [70 x i8] c"Bumptech.Glide.Load.Resource.File.FileResource, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16785_to = private unnamed_addr constant [51 x i8] c"com/bumptech/glide/load/resource/file/FileResource\00", align 16
-@.TypeMapEntry.16786_from = private unnamed_addr constant [77 x i8] c"Bumptech.Glide.Load.Resource.Gif.ByteBufferGifDecoder, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16787_to = private unnamed_addr constant [58 x i8] c"com/bumptech/glide/load/resource/gif/ByteBufferGifDecoder\00", align 16
-@.TypeMapEntry.16788_from = private unnamed_addr constant [74 x i8] c"Bumptech.Glide.Load.Resource.Gif.GifBitmapProvider, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16789_to = private unnamed_addr constant [55 x i8] c"com/bumptech/glide/load/resource/gif/GifBitmapProvider\00", align 16
-@.TypeMapEntry.16790_from = private unnamed_addr constant [68 x i8] c"Bumptech.Glide.Load.Resource.Gif.GifDrawable, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16791_to = private unnamed_addr constant [49 x i8] c"com/bumptech/glide/load/resource/gif/GifDrawable\00", align 16
-@.TypeMapEntry.16792_from = private unnamed_addr constant [75 x i8] c"Bumptech.Glide.Load.Resource.Gif.GifDrawableEncoder, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16793_to = private unnamed_addr constant [56 x i8] c"com/bumptech/glide/load/resource/gif/GifDrawableEncoder\00", align 16
-@.TypeMapEntry.16794_from = private unnamed_addr constant [76 x i8] c"Bumptech.Glide.Load.Resource.Gif.GifDrawableResource, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16795_to = private unnamed_addr constant [57 x i8] c"com/bumptech/glide/load/resource/gif/GifDrawableResource\00", align 16
-@.TypeMapEntry.16796_from = private unnamed_addr constant [82 x i8] c"Bumptech.Glide.Load.Resource.Gif.GifDrawableTransformation, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16797_to = private unnamed_addr constant [63 x i8] c"com/bumptech/glide/load/resource/gif/GifDrawableTransformation\00", align 16
-@.TypeMapEntry.16798_from = private unnamed_addr constant [80 x i8] c"Bumptech.Glide.Load.Resource.Gif.GifFrameResourceDecoder, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16799_to = private unnamed_addr constant [61 x i8] c"com/bumptech/glide/load/resource/gif/GifFrameResourceDecoder\00", align 16
-@.TypeMapEntry.16800_from = private unnamed_addr constant [67 x i8] c"Bumptech.Glide.Load.Resource.Gif.GifOptions, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16801_to = private unnamed_addr constant [48 x i8] c"com/bumptech/glide/load/resource/gif/GifOptions\00", align 16
-@.TypeMapEntry.16802_from = private unnamed_addr constant [73 x i8] c"Bumptech.Glide.Load.Resource.Gif.StreamGifDecoder, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16803_to = private unnamed_addr constant [54 x i8] c"com/bumptech/glide/load/resource/gif/StreamGifDecoder\00", align 16
-@.TypeMapEntry.16804_from = private unnamed_addr constant [67 x i8] c"Bumptech.Glide.Load.Resource.SimpleResource, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16805_to = private unnamed_addr constant [48 x i8] c"com/bumptech/glide/load/resource/SimpleResource\00", align 16
-@.TypeMapEntry.16806_from = private unnamed_addr constant [84 x i8] c"Bumptech.Glide.Load.Resource.Transcode.BitmapBytesTranscoder, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16807_to = private unnamed_addr constant [65 x i8] c"com/bumptech/glide/load/resource/transcode/BitmapBytesTranscoder\00", align 16
-@.TypeMapEntry.16808_from = private unnamed_addr constant [87 x i8] c"Bumptech.Glide.Load.Resource.Transcode.BitmapDrawableTranscoder, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16809_to = private unnamed_addr constant [68 x i8] c"com/bumptech/glide/load/resource/transcode/BitmapDrawableTranscoder\00", align 16
-@.TypeMapEntry.16810_from = private unnamed_addr constant [86 x i8] c"Bumptech.Glide.Load.Resource.Transcode.DrawableBytesTranscoder, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16811_to = private unnamed_addr constant [67 x i8] c"com/bumptech/glide/load/resource/transcode/DrawableBytesTranscoder\00", align 16
-@.TypeMapEntry.16812_from = private unnamed_addr constant [89 x i8] c"Bumptech.Glide.Load.Resource.Transcode.GifDrawableBytesTranscoder, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16813_to = private unnamed_addr constant [70 x i8] c"com/bumptech/glide/load/resource/transcode/GifDrawableBytesTranscoder\00", align 16
-@.TypeMapEntry.16814_from = private unnamed_addr constant [82 x i8] c"Bumptech.Glide.Load.Resource.Transcode.IResourceTranscoder, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16815_to = private unnamed_addr constant [62 x i8] c"com/bumptech/glide/load/resource/transcode/ResourceTranscoder\00", align 16
-@.TypeMapEntry.16816_from = private unnamed_addr constant [89 x i8] c"Bumptech.Glide.Load.Resource.Transcode.IResourceTranscoderInvoker, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16817_from = private unnamed_addr constant [81 x i8] c"Bumptech.Glide.Load.Resource.Transcode.TranscoderRegistry, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16818_to = private unnamed_addr constant [62 x i8] c"com/bumptech/glide/load/resource/transcode/TranscoderRegistry\00", align 16
-@.TypeMapEntry.16819_from = private unnamed_addr constant [77 x i8] c"Bumptech.Glide.Load.Resource.Transcode.UnitTranscoder, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16820_to = private unnamed_addr constant [58 x i8] c"com/bumptech/glide/load/resource/transcode/UnitTranscoder\00", align 16
-@.TypeMapEntry.16821_from = private unnamed_addr constant [71 x i8] c"Bumptech.Glide.Load.Resource.UnitTransformation, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16822_to = private unnamed_addr constant [52 x i8] c"com/bumptech/glide/load/resource/UnitTransformation\00", align 16
-@.TypeMapEntry.16823_from = private unnamed_addr constant [80 x i8] c"Bumptech.Glide.Manager.DefaultConnectivityMonitorFactory, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16824_to = private unnamed_addr constant [61 x i8] c"com/bumptech/glide/manager/DefaultConnectivityMonitorFactory\00", align 16
-@.TypeMapEntry.16825_from = private unnamed_addr constant [67 x i8] c"Bumptech.Glide.Manager.IConnectivityMonitor, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16826_to = private unnamed_addr constant [47 x i8] c"com/bumptech/glide/manager/ConnectivityMonitor\00", align 16
-@.TypeMapEntry.16827_from = private unnamed_addr constant [87 x i8] c"Bumptech.Glide.Manager.IConnectivityMonitorConnectivityListener, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16828_to = private unnamed_addr constant [68 x i8] c"com/bumptech/glide/manager/ConnectivityMonitor$ConnectivityListener\00", align 16
-@.TypeMapEntry.16829_from = private unnamed_addr constant [98 x i8] c"Bumptech.Glide.Manager.IConnectivityMonitorConnectivityListenerImplementor, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16830_to = private unnamed_addr constant [84 x i8] c"mono/com/bumptech/glide/manager/ConnectivityMonitor_ConnectivityListenerImplementor\00", align 16
-@.TypeMapEntry.16831_from = private unnamed_addr constant [94 x i8] c"Bumptech.Glide.Manager.IConnectivityMonitorConnectivityListenerInvoker, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16832_from = private unnamed_addr constant [74 x i8] c"Bumptech.Glide.Manager.IConnectivityMonitorFactory, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16833_to = private unnamed_addr constant [54 x i8] c"com/bumptech/glide/manager/ConnectivityMonitorFactory\00", align 16
-@.TypeMapEntry.16834_from = private unnamed_addr constant [81 x i8] c"Bumptech.Glide.Manager.IConnectivityMonitorFactoryInvoker, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16835_from = private unnamed_addr constant [74 x i8] c"Bumptech.Glide.Manager.IConnectivityMonitorInvoker, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16836_from = private unnamed_addr constant [57 x i8] c"Bumptech.Glide.Manager.ILifecycle, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16837_to = private unnamed_addr constant [37 x i8] c"com/bumptech/glide/manager/Lifecycle\00", align 16
-@.TypeMapEntry.16838_from = private unnamed_addr constant [64 x i8] c"Bumptech.Glide.Manager.ILifecycleInvoker, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16839_from = private unnamed_addr constant [65 x i8] c"Bumptech.Glide.Manager.ILifecycleListener, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16840_to = private unnamed_addr constant [45 x i8] c"com/bumptech/glide/manager/LifecycleListener\00", align 16
-@.TypeMapEntry.16841_from = private unnamed_addr constant [76 x i8] c"Bumptech.Glide.Manager.ILifecycleListenerImplementor, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16842_to = private unnamed_addr constant [61 x i8] c"mono/com/bumptech/glide/manager/LifecycleListenerImplementor\00", align 16
-@.TypeMapEntry.16843_from = private unnamed_addr constant [72 x i8] c"Bumptech.Glide.Manager.ILifecycleListenerInvoker, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16844_from = private unnamed_addr constant [70 x i8] c"Bumptech.Glide.Manager.IRequestManagerTreeNode, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16845_to = private unnamed_addr constant [50 x i8] c"com/bumptech/glide/manager/RequestManagerTreeNode\00", align 16
-@.TypeMapEntry.16846_from = private unnamed_addr constant [77 x i8] c"Bumptech.Glide.Manager.IRequestManagerTreeNodeInvoker, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16847_from = private unnamed_addr constant [69 x i8] c"Bumptech.Glide.Manager.RequestManagerFragment, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16848_to = private unnamed_addr constant [50 x i8] c"com/bumptech/glide/manager/RequestManagerFragment\00", align 16
-@.TypeMapEntry.16849_from = private unnamed_addr constant [93 x i8] c"Bumptech.Glide.Manager.RequestManagerRetriever+IRequestManagerFactory, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16850_to = private unnamed_addr constant [73 x i8] c"com/bumptech/glide/manager/RequestManagerRetriever$RequestManagerFactory\00", align 16
-@.TypeMapEntry.16851_from = private unnamed_addr constant [100 x i8] c"Bumptech.Glide.Manager.RequestManagerRetriever+IRequestManagerFactoryInvoker, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16852_from = private unnamed_addr constant [70 x i8] c"Bumptech.Glide.Manager.RequestManagerRetriever, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16853_to = private unnamed_addr constant [51 x i8] c"com/bumptech/glide/manager/RequestManagerRetriever\00", align 16
-@.TypeMapEntry.16854_from = private unnamed_addr constant [61 x i8] c"Bumptech.Glide.Manager.RequestTracker, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16855_to = private unnamed_addr constant [42 x i8] c"com/bumptech/glide/manager/RequestTracker\00", align 16
-@.TypeMapEntry.16856_from = private unnamed_addr constant [76 x i8] c"Bumptech.Glide.Manager.SupportRequestManagerFragment, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16857_to = private unnamed_addr constant [57 x i8] c"com/bumptech/glide/manager/SupportRequestManagerFragment\00", align 16
-@.TypeMapEntry.16858_from = private unnamed_addr constant [60 x i8] c"Bumptech.Glide.Manager.TargetTracker, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16859_to = private unnamed_addr constant [41 x i8] c"com/bumptech/glide/manager/TargetTracker\00", align 16
-@.TypeMapEntry.16860_from = private unnamed_addr constant [53 x i8] c"Bumptech.Glide.MemoryCategory, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16861_to = private unnamed_addr constant [34 x i8] c"com/bumptech/glide/MemoryCategory\00", align 16
-@.TypeMapEntry.16862_from = private unnamed_addr constant [60 x i8] c"Bumptech.Glide.Module.AppGlideModule, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16863_to = private unnamed_addr constant [41 x i8] c"com/bumptech/glide/module/AppGlideModule\00", align 16
-@.TypeMapEntry.16864_from = private unnamed_addr constant [67 x i8] c"Bumptech.Glide.Module.AppGlideModuleInvoker, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16865_from = private unnamed_addr constant [61 x i8] c"Bumptech.Glide.Module.IAppliesOptions, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16866_to = private unnamed_addr constant [41 x i8] c"com/bumptech/glide/module/AppliesOptions\00", align 16
-@.TypeMapEntry.16867_from = private unnamed_addr constant [68 x i8] c"Bumptech.Glide.Module.IAppliesOptionsInvoker, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16868_from = private unnamed_addr constant [58 x i8] c"Bumptech.Glide.Module.IGlideModule, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16869_to = private unnamed_addr constant [38 x i8] c"com/bumptech/glide/module/GlideModule\00", align 16
-@.TypeMapEntry.16870_from = private unnamed_addr constant [65 x i8] c"Bumptech.Glide.Module.IGlideModuleInvoker, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16871_from = private unnamed_addr constant [66 x i8] c"Bumptech.Glide.Module.IRegistersComponents, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16872_to = private unnamed_addr constant [46 x i8] c"com/bumptech/glide/module/RegistersComponents\00", align 16
-@.TypeMapEntry.16873_from = private unnamed_addr constant [73 x i8] c"Bumptech.Glide.Module.IRegistersComponentsInvoker, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16874_from = private unnamed_addr constant [64 x i8] c"Bumptech.Glide.Module.LibraryGlideModule, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16875_to = private unnamed_addr constant [45 x i8] c"com/bumptech/glide/module/LibraryGlideModule\00", align 16
-@.TypeMapEntry.16876_from = private unnamed_addr constant [71 x i8] c"Bumptech.Glide.Module.LibraryGlideModuleInvoker, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16877_from = private unnamed_addr constant [60 x i8] c"Bumptech.Glide.Module.ManifestParser, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16878_to = private unnamed_addr constant [41 x i8] c"com/bumptech/glide/module/ManifestParser\00", align 16
-@.TypeMapEntry.16879_from = private unnamed_addr constant [47 x i8] c"Bumptech.Glide.Priority, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16880_to = private unnamed_addr constant [28 x i8] c"com/bumptech/glide/Priority\00", align 16
-@.TypeMapEntry.16881_from = private unnamed_addr constant [63 x i8] c"Bumptech.Glide.Provider.EncoderRegistry, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16882_to = private unnamed_addr constant [44 x i8] c"com/bumptech/glide/provider/EncoderRegistry\00", align 16
-@.TypeMapEntry.16883_from = private unnamed_addr constant [73 x i8] c"Bumptech.Glide.Provider.ImageHeaderParserRegistry, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16884_to = private unnamed_addr constant [54 x i8] c"com/bumptech/glide/provider/ImageHeaderParserRegistry\00", align 16
-@.TypeMapEntry.16885_from = private unnamed_addr constant [61 x i8] c"Bumptech.Glide.Provider.LoadPathCache, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16886_to = private unnamed_addr constant [42 x i8] c"com/bumptech/glide/provider/LoadPathCache\00", align 16
-@.TypeMapEntry.16887_from = private unnamed_addr constant [73 x i8] c"Bumptech.Glide.Provider.ModelToResourceClassCache, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16888_to = private unnamed_addr constant [54 x i8] c"com/bumptech/glide/provider/ModelToResourceClassCache\00", align 16
-@.TypeMapEntry.16889_from = private unnamed_addr constant [71 x i8] c"Bumptech.Glide.Provider.ResourceDecoderRegistry, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16890_to = private unnamed_addr constant [52 x i8] c"com/bumptech/glide/provider/ResourceDecoderRegistry\00", align 16
-@.TypeMapEntry.16891_from = private unnamed_addr constant [71 x i8] c"Bumptech.Glide.Provider.ResourceEncoderRegistry, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16892_to = private unnamed_addr constant [52 x i8] c"com/bumptech/glide/provider/ResourceEncoderRegistry\00", align 16
-@.TypeMapEntry.16893_from = private unnamed_addr constant [73 x i8] c"Bumptech.Glide.Registry+MissingComponentException, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16894_to = private unnamed_addr constant [54 x i8] c"com/bumptech/glide/Registry$MissingComponentException\00", align 16
-@.TypeMapEntry.16895_from = private unnamed_addr constant [76 x i8] c"Bumptech.Glide.Registry+NoImageHeaderParserException, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16896_to = private unnamed_addr constant [57 x i8] c"com/bumptech/glide/Registry$NoImageHeaderParserException\00", align 16
-@.TypeMapEntry.16897_from = private unnamed_addr constant [79 x i8] c"Bumptech.Glide.Registry+NoModelLoaderAvailableException, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16898_to = private unnamed_addr constant [60 x i8] c"com/bumptech/glide/Registry$NoModelLoaderAvailableException\00", align 16
-@.TypeMapEntry.16899_from = private unnamed_addr constant [81 x i8] c"Bumptech.Glide.Registry+NoResultEncoderAvailableException, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16900_to = private unnamed_addr constant [62 x i8] c"com/bumptech/glide/Registry$NoResultEncoderAvailableException\00", align 16
-@.TypeMapEntry.16901_from = private unnamed_addr constant [81 x i8] c"Bumptech.Glide.Registry+NoSourceEncoderAvailableException, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16902_to = private unnamed_addr constant [62 x i8] c"com/bumptech/glide/Registry$NoSourceEncoderAvailableException\00", align 16
-@.TypeMapEntry.16903_from = private unnamed_addr constant [47 x i8] c"Bumptech.Glide.Registry, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16904_to = private unnamed_addr constant [28 x i8] c"com/bumptech/glide/Registry\00", align 16
-@.TypeMapEntry.16905_from = private unnamed_addr constant [65 x i8] c"Bumptech.Glide.Request.BaseRequestOptions, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16906_to = private unnamed_addr constant [46 x i8] c"com/bumptech/glide/request/BaseRequestOptions\00", align 16
-@.TypeMapEntry.16907_from = private unnamed_addr constant [72 x i8] c"Bumptech.Glide.Request.BaseRequestOptionsInvoker, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16908_from = private unnamed_addr constant [70 x i8] c"Bumptech.Glide.Request.ErrorRequestCoordinator, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16909_to = private unnamed_addr constant [51 x i8] c"com/bumptech/glide/request/ErrorRequestCoordinator\00", align 16
-@.TypeMapEntry.16910_from = private unnamed_addr constant [60 x i8] c"Bumptech.Glide.Request.IFutureTarget, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16911_to = private unnamed_addr constant [40 x i8] c"com/bumptech/glide/request/FutureTarget\00", align 16
-@.TypeMapEntry.16912_from = private unnamed_addr constant [67 x i8] c"Bumptech.Glide.Request.IFutureTargetInvoker, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16913_from = private unnamed_addr constant [55 x i8] c"Bumptech.Glide.Request.IRequest, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16914_to = private unnamed_addr constant [35 x i8] c"com/bumptech/glide/request/Request\00", align 16
-@.TypeMapEntry.16915_from = private unnamed_addr constant [66 x i8] c"Bumptech.Glide.Request.IRequestCoordinator, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16916_to = private unnamed_addr constant [46 x i8] c"com/bumptech/glide/request/RequestCoordinator\00", align 16
-@.TypeMapEntry.16917_from = private unnamed_addr constant [73 x i8] c"Bumptech.Glide.Request.IRequestCoordinatorInvoker, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16918_from = private unnamed_addr constant [62 x i8] c"Bumptech.Glide.Request.IRequestInvoker, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16919_from = private unnamed_addr constant [63 x i8] c"Bumptech.Glide.Request.IRequestListener, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16920_to = private unnamed_addr constant [43 x i8] c"com/bumptech/glide/request/RequestListener\00", align 16
-@.TypeMapEntry.16921_from = private unnamed_addr constant [74 x i8] c"Bumptech.Glide.Request.IRequestListenerImplementor, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16922_to = private unnamed_addr constant [59 x i8] c"mono/com/bumptech/glide/request/RequestListenerImplementor\00", align 16
-@.TypeMapEntry.16923_from = private unnamed_addr constant [70 x i8] c"Bumptech.Glide.Request.IRequestListenerInvoker, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16924_from = private unnamed_addr constant [64 x i8] c"Bumptech.Glide.Request.IResourceCallback, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16925_to = private unnamed_addr constant [44 x i8] c"com/bumptech/glide/request/ResourceCallback\00", align 16
-@.TypeMapEntry.16926_from = private unnamed_addr constant [71 x i8] c"Bumptech.Glide.Request.IResourceCallbackInvoker, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16927_from = private unnamed_addr constant [77 x i8] c"Bumptech.Glide.Request.RequestCoordinatorRequestState, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16928_to = private unnamed_addr constant [59 x i8] c"com/bumptech/glide/request/RequestCoordinator$RequestState\00", align 16
-@.TypeMapEntry.16929_from = private unnamed_addr constant [66 x i8] c"Bumptech.Glide.Request.RequestFutureTarget, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16930_to = private unnamed_addr constant [47 x i8] c"com/bumptech/glide/request/RequestFutureTarget\00", align 16
-@.TypeMapEntry.16931_from = private unnamed_addr constant [61 x i8] c"Bumptech.Glide.Request.RequestOptions, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16932_to = private unnamed_addr constant [42 x i8] c"com/bumptech/glide/request/RequestOptions\00", align 16
-@.TypeMapEntry.16933_from = private unnamed_addr constant [60 x i8] c"Bumptech.Glide.Request.SingleRequest, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16934_to = private unnamed_addr constant [41 x i8] c"com/bumptech/glide/request/SingleRequest\00", align 16
-@.TypeMapEntry.16935_from = private unnamed_addr constant [69 x i8] c"Bumptech.Glide.Request.Target.AppWidgetTarget, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16936_to = private unnamed_addr constant [50 x i8] c"com/bumptech/glide/request/target/AppWidgetTarget\00", align 16
-@.TypeMapEntry.16937_from = private unnamed_addr constant [64 x i8] c"Bumptech.Glide.Request.Target.BaseTarget, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16938_to = private unnamed_addr constant [45 x i8] c"com/bumptech/glide/request/target/BaseTarget\00", align 16
-@.TypeMapEntry.16939_from = private unnamed_addr constant [71 x i8] c"Bumptech.Glide.Request.Target.BaseTargetInvoker, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16940_from = private unnamed_addr constant [75 x i8] c"Bumptech.Glide.Request.Target.BitmapImageViewTarget, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16941_to = private unnamed_addr constant [56 x i8] c"com/bumptech/glide/request/target/BitmapImageViewTarget\00", align 16
-@.TypeMapEntry.16942_from = private unnamed_addr constant [84 x i8] c"Bumptech.Glide.Request.Target.BitmapThumbnailImageViewTarget, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16943_to = private unnamed_addr constant [65 x i8] c"com/bumptech/glide/request/target/BitmapThumbnailImageViewTarget\00", align 16
-@.TypeMapEntry.16944_from = private unnamed_addr constant [66 x i8] c"Bumptech.Glide.Request.Target.CustomTarget, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16945_to = private unnamed_addr constant [47 x i8] c"com/bumptech/glide/request/target/CustomTarget\00", align 16
-@.TypeMapEntry.16946_from = private unnamed_addr constant [73 x i8] c"Bumptech.Glide.Request.Target.CustomTargetInvoker, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16947_from = private unnamed_addr constant [70 x i8] c"Bumptech.Glide.Request.Target.CustomViewTarget, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16948_to = private unnamed_addr constant [51 x i8] c"com/bumptech/glide/request/target/CustomViewTarget\00", align 16
-@.TypeMapEntry.16949_from = private unnamed_addr constant [77 x i8] c"Bumptech.Glide.Request.Target.CustomViewTargetInvoker, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16950_from = private unnamed_addr constant [77 x i8] c"Bumptech.Glide.Request.Target.DrawableImageViewTarget, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16951_to = private unnamed_addr constant [58 x i8] c"com/bumptech/glide/request/target/DrawableImageViewTarget\00", align 16
-@.TypeMapEntry.16952_from = private unnamed_addr constant [86 x i8] c"Bumptech.Glide.Request.Target.DrawableThumbnailImageViewTarget, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16953_to = private unnamed_addr constant [67 x i8] c"com/bumptech/glide/request/target/DrawableThumbnailImageViewTarget\00", align 16
-@.TypeMapEntry.16954_from = private unnamed_addr constant [71 x i8] c"Bumptech.Glide.Request.Target.FixedSizeDrawable, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16955_to = private unnamed_addr constant [52 x i8] c"com/bumptech/glide/request/target/FixedSizeDrawable\00", align 16
-@.TypeMapEntry.16956_from = private unnamed_addr constant [72 x i8] c"Bumptech.Glide.Request.Target.ISizeReadyCallback, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16957_to = private unnamed_addr constant [52 x i8] c"com/bumptech/glide/request/target/SizeReadyCallback\00", align 16
-@.TypeMapEntry.16958_from = private unnamed_addr constant [79 x i8] c"Bumptech.Glide.Request.Target.ISizeReadyCallbackInvoker, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16959_from = private unnamed_addr constant [61 x i8] c"Bumptech.Glide.Request.Target.ITarget, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16960_to = private unnamed_addr constant [41 x i8] c"com/bumptech/glide/request/target/Target\00", align 16
-@.TypeMapEntry.16961_from = private unnamed_addr constant [68 x i8] c"Bumptech.Glide.Request.Target.ITargetInvoker, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16962_from = private unnamed_addr constant [69 x i8] c"Bumptech.Glide.Request.Target.ImageViewTarget, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16963_to = private unnamed_addr constant [50 x i8] c"com/bumptech/glide/request/target/ImageViewTarget\00", align 16
-@.TypeMapEntry.16964_from = private unnamed_addr constant [76 x i8] c"Bumptech.Glide.Request.Target.ImageViewTargetFactory, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16965_to = private unnamed_addr constant [57 x i8] c"com/bumptech/glide/request/target/ImageViewTargetFactory\00", align 16
-@.TypeMapEntry.16966_from = private unnamed_addr constant [76 x i8] c"Bumptech.Glide.Request.Target.ImageViewTargetInvoker, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16967_from = private unnamed_addr constant [72 x i8] c"Bumptech.Glide.Request.Target.NotificationTarget, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16968_to = private unnamed_addr constant [53 x i8] c"com/bumptech/glide/request/target/NotificationTarget\00", align 16
-@.TypeMapEntry.16969_from = private unnamed_addr constant [67 x i8] c"Bumptech.Glide.Request.Target.PreloadTarget, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16970_to = private unnamed_addr constant [48 x i8] c"com/bumptech/glide/request/target/PreloadTarget\00", align 16
-@.TypeMapEntry.16971_from = private unnamed_addr constant [66 x i8] c"Bumptech.Glide.Request.Target.SimpleTarget, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16972_to = private unnamed_addr constant [47 x i8] c"com/bumptech/glide/request/target/SimpleTarget\00", align 16
-@.TypeMapEntry.16973_from = private unnamed_addr constant [73 x i8] c"Bumptech.Glide.Request.Target.SimpleTargetInvoker, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16974_from = private unnamed_addr constant [60 x i8] c"Bumptech.Glide.Request.Target.Target, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16975_to = private unnamed_addr constant [55 x i8] c"mono/internal/com/bumptech/glide/request/target/Target\00", align 16
-@.TypeMapEntry.16976_from = private unnamed_addr constant [66 x i8] c"Bumptech.Glide.Request.Target.TargetConsts, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16977_from = private unnamed_addr constant [78 x i8] c"Bumptech.Glide.Request.Target.ThumbnailImageViewTarget, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16978_to = private unnamed_addr constant [59 x i8] c"com/bumptech/glide/request/target/ThumbnailImageViewTarget\00", align 16
-@.TypeMapEntry.16979_from = private unnamed_addr constant [85 x i8] c"Bumptech.Glide.Request.Target.ThumbnailImageViewTargetInvoker, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16980_from = private unnamed_addr constant [64 x i8] c"Bumptech.Glide.Request.Target.ViewTarget, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16981_to = private unnamed_addr constant [45 x i8] c"com/bumptech/glide/request/target/ViewTarget\00", align 16
-@.TypeMapEntry.16982_from = private unnamed_addr constant [71 x i8] c"Bumptech.Glide.Request.Target.ViewTargetInvoker, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16983_from = private unnamed_addr constant [74 x i8] c"Bumptech.Glide.Request.ThumbnailRequestCoordinator, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16984_to = private unnamed_addr constant [55 x i8] c"com/bumptech/glide/request/ThumbnailRequestCoordinator\00", align 16
-@.TypeMapEntry.16985_from = private unnamed_addr constant [90 x i8] c"Bumptech.Glide.Request.Transition.BitmapContainerTransitionFactory, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16986_to = private unnamed_addr constant [71 x i8] c"com/bumptech/glide/request/transition/BitmapContainerTransitionFactory\00", align 16
-@.TypeMapEntry.16987_from = private unnamed_addr constant [97 x i8] c"Bumptech.Glide.Request.Transition.BitmapContainerTransitionFactoryInvoker, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16988_from = private unnamed_addr constant [81 x i8] c"Bumptech.Glide.Request.Transition.BitmapTransitionFactory, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16989_to = private unnamed_addr constant [62 x i8] c"com/bumptech/glide/request/transition/BitmapTransitionFactory\00", align 16
-@.TypeMapEntry.16990_from = private unnamed_addr constant [90 x i8] c"Bumptech.Glide.Request.Transition.DrawableCrossFadeFactory+Builder, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16991_to = private unnamed_addr constant [71 x i8] c"com/bumptech/glide/request/transition/DrawableCrossFadeFactory$Builder\00", align 16
-@.TypeMapEntry.16992_from = private unnamed_addr constant [82 x i8] c"Bumptech.Glide.Request.Transition.DrawableCrossFadeFactory, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16993_to = private unnamed_addr constant [63 x i8] c"com/bumptech/glide/request/transition/DrawableCrossFadeFactory\00", align 16
-@.TypeMapEntry.16994_from = private unnamed_addr constant [85 x i8] c"Bumptech.Glide.Request.Transition.DrawableCrossFadeTransition, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16995_to = private unnamed_addr constant [66 x i8] c"com/bumptech/glide/request/transition/DrawableCrossFadeTransition\00", align 16
-@.TypeMapEntry.16996_from = private unnamed_addr constant [69 x i8] c"Bumptech.Glide.Request.Transition.ITransition, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16997_to = private unnamed_addr constant [49 x i8] c"com/bumptech/glide/request/transition/Transition\00", align 16
-@.TypeMapEntry.16998_from = private unnamed_addr constant [76 x i8] c"Bumptech.Glide.Request.Transition.ITransitionFactory, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.16999_to = private unnamed_addr constant [56 x i8] c"com/bumptech/glide/request/transition/TransitionFactory\00", align 16
-@.TypeMapEntry.17000_from = private unnamed_addr constant [83 x i8] c"Bumptech.Glide.Request.Transition.ITransitionFactoryInvoker, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.17001_from = private unnamed_addr constant [76 x i8] c"Bumptech.Glide.Request.Transition.ITransitionInvoker, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.17002_from = private unnamed_addr constant [80 x i8] c"Bumptech.Glide.Request.Transition.ITransitionViewAdapter, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.17003_to = private unnamed_addr constant [61 x i8] c"com/bumptech/glide/request/transition/Transition$ViewAdapter\00", align 16
-@.TypeMapEntry.17004_from = private unnamed_addr constant [87 x i8] c"Bumptech.Glide.Request.Transition.ITransitionViewAdapterInvoker, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.17005_from = private unnamed_addr constant [89 x i8] c"Bumptech.Glide.Request.Transition.NoTransition+NoAnimationFactory, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.17006_to = private unnamed_addr constant [70 x i8] c"com/bumptech/glide/request/transition/NoTransition$NoAnimationFactory\00", align 16
-@.TypeMapEntry.17007_from = private unnamed_addr constant [70 x i8] c"Bumptech.Glide.Request.Transition.NoTransition, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.17008_to = private unnamed_addr constant [51 x i8] c"com/bumptech/glide/request/transition/NoTransition\00", align 16
-@.TypeMapEntry.17009_from = private unnamed_addr constant [78 x i8] c"Bumptech.Glide.Request.Transition.ViewAnimationFactory, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.17010_to = private unnamed_addr constant [59 x i8] c"com/bumptech/glide/request/transition/ViewAnimationFactory\00", align 16
-@.TypeMapEntry.17011_from = private unnamed_addr constant [86 x i8] c"Bumptech.Glide.Request.Transition.ViewPropertyAnimationFactory, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.17012_to = private unnamed_addr constant [67 x i8] c"com/bumptech/glide/request/transition/ViewPropertyAnimationFactory\00", align 16
-@.TypeMapEntry.17013_from = private unnamed_addr constant [90 x i8] c"Bumptech.Glide.Request.Transition.ViewPropertyTransition+IAnimator, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.17014_to = private unnamed_addr constant [70 x i8] c"com/bumptech/glide/request/transition/ViewPropertyTransition$Animator\00", align 16
-@.TypeMapEntry.17015_from = private unnamed_addr constant [97 x i8] c"Bumptech.Glide.Request.Transition.ViewPropertyTransition+IAnimatorInvoker, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.17016_from = private unnamed_addr constant [80 x i8] c"Bumptech.Glide.Request.Transition.ViewPropertyTransition, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.17017_to = private unnamed_addr constant [61 x i8] c"com/bumptech/glide/request/transition/ViewPropertyTransition\00", align 16
-@.TypeMapEntry.17018_from = private unnamed_addr constant [72 x i8] c"Bumptech.Glide.Request.Transition.ViewTransition, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.17019_to = private unnamed_addr constant [53 x i8] c"com/bumptech/glide/request/transition/ViewTransition\00", align 16
-@.TypeMapEntry.17020_from = private unnamed_addr constant [53 x i8] c"Bumptech.Glide.RequestBuilder, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.17021_to = private unnamed_addr constant [34 x i8] c"com/bumptech/glide/RequestBuilder\00", align 16
-@.TypeMapEntry.17022_from = private unnamed_addr constant [53 x i8] c"Bumptech.Glide.RequestManager, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.17023_to = private unnamed_addr constant [34 x i8] c"com/bumptech/glide/RequestManager\00", align 16
-@.TypeMapEntry.17024_from = private unnamed_addr constant [73 x i8] c"Bumptech.Glide.Signature.AndroidResourceSignature, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.17025_to = private unnamed_addr constant [54 x i8] c"com/bumptech/glide/signature/AndroidResourceSignature\00", align 16
-@.TypeMapEntry.17026_from = private unnamed_addr constant [76 x i8] c"Bumptech.Glide.Signature.ApplicationVersionSignature, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.17027_to = private unnamed_addr constant [57 x i8] c"com/bumptech/glide/signature/ApplicationVersionSignature\00", align 16
-@.TypeMapEntry.17028_from = private unnamed_addr constant [63 x i8] c"Bumptech.Glide.Signature.EmptySignature, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.17029_to = private unnamed_addr constant [44 x i8] c"com/bumptech/glide/signature/EmptySignature\00", align 16
-@.TypeMapEntry.17030_from = private unnamed_addr constant [68 x i8] c"Bumptech.Glide.Signature.MediaStoreSignature, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.17031_to = private unnamed_addr constant [49 x i8] c"com/bumptech/glide/signature/MediaStoreSignature\00", align 16
-@.TypeMapEntry.17032_from = private unnamed_addr constant [58 x i8] c"Bumptech.Glide.Signature.ObjectKey, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.17033_to = private unnamed_addr constant [39 x i8] c"com/bumptech/glide/signature/ObjectKey\00", align 16
-@.TypeMapEntry.17034_from = private unnamed_addr constant [56 x i8] c"Bumptech.Glide.TransitionOptions, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.17035_to = private unnamed_addr constant [37 x i8] c"com/bumptech/glide/TransitionOptions\00", align 16
-@.TypeMapEntry.17036_from = private unnamed_addr constant [63 x i8] c"Bumptech.Glide.TransitionOptionsInvoker, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.17037_from = private unnamed_addr constant [58 x i8] c"Bumptech.Glide.Util.ByteBufferUtil, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.17038_to = private unnamed_addr constant [39 x i8] c"com/bumptech/glide/util/ByteBufferUtil\00", align 16
-@.TypeMapEntry.17039_from = private unnamed_addr constant [66 x i8] c"Bumptech.Glide.Util.CachedHashCodeArrayMap, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.17040_to = private unnamed_addr constant [47 x i8] c"com/bumptech/glide/util/CachedHashCodeArrayMap\00", align 16
-@.TypeMapEntry.17041_from = private unnamed_addr constant [68 x i8] c"Bumptech.Glide.Util.ContentLengthInputStream, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.17042_to = private unnamed_addr constant [49 x i8] c"com/bumptech/glide/util/ContentLengthInputStream\00", align 16
-@.TypeMapEntry.17043_from = private unnamed_addr constant [72 x i8] c"Bumptech.Glide.Util.ExceptionCatchingInputStream, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.17044_to = private unnamed_addr constant [53 x i8] c"com/bumptech/glide/util/ExceptionCatchingInputStream\00", align 16
-@.TypeMapEntry.17045_from = private unnamed_addr constant [75 x i8] c"Bumptech.Glide.Util.ExceptionPassthroughInputStream, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.17046_to = private unnamed_addr constant [56 x i8] c"com/bumptech/glide/util/ExceptionPassthroughInputStream\00", align 16
-@.TypeMapEntry.17047_from = private unnamed_addr constant [53 x i8] c"Bumptech.Glide.Util.Executors, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.17048_to = private unnamed_addr constant [34 x i8] c"com/bumptech/glide/util/Executors\00", align 16
-@.TypeMapEntry.17049_from = private unnamed_addr constant [68 x i8] c"Bumptech.Glide.Util.FixedPreloadSizeProvider, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.17050_to = private unnamed_addr constant [49 x i8] c"com/bumptech/glide/util/FixedPreloadSizeProvider\00", align 16
-@.TypeMapEntry.17051_from = private unnamed_addr constant [73 x i8] c"Bumptech.Glide.Util.GlideSuppliers+IGlideSupplier, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.17052_to = private unnamed_addr constant [53 x i8] c"com/bumptech/glide/util/GlideSuppliers$GlideSupplier\00", align 16
-@.TypeMapEntry.17053_from = private unnamed_addr constant [80 x i8] c"Bumptech.Glide.Util.GlideSuppliers+IGlideSupplierInvoker, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.17054_from = private unnamed_addr constant [58 x i8] c"Bumptech.Glide.Util.GlideSuppliers, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.17055_to = private unnamed_addr constant [39 x i8] c"com/bumptech/glide/util/GlideSuppliers\00", align 16
-@.TypeMapEntry.17056_from = private unnamed_addr constant [54 x i8] c"Bumptech.Glide.Util.ISynthetic, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.17057_to = private unnamed_addr constant [34 x i8] c"com/bumptech/glide/util/Synthetic\00", align 16
-@.TypeMapEntry.17058_from = private unnamed_addr constant [61 x i8] c"Bumptech.Glide.Util.ISyntheticInvoker, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.17059_from = private unnamed_addr constant [51 x i8] c"Bumptech.Glide.Util.LogTime, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.17060_to = private unnamed_addr constant [32 x i8] c"com/bumptech/glide/util/LogTime\00", align 16
-@.TypeMapEntry.17061_from = private unnamed_addr constant [52 x i8] c"Bumptech.Glide.Util.LruCache, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.17062_to = private unnamed_addr constant [33 x i8] c"com/bumptech/glide/util/LruCache\00", align 16
-@.TypeMapEntry.17063_from = private unnamed_addr constant [68 x i8] c"Bumptech.Glide.Util.MarkEnforcingInputStream, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.17064_to = private unnamed_addr constant [49 x i8] c"com/bumptech/glide/util/MarkEnforcingInputStream\00", align 16
-@.TypeMapEntry.17065_from = private unnamed_addr constant [57 x i8] c"Bumptech.Glide.Util.MultiClassKey, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.17066_to = private unnamed_addr constant [38 x i8] c"com/bumptech/glide/util/MultiClassKey\00", align 16
-@.TypeMapEntry.17067_from = private unnamed_addr constant [70 x i8] c"Bumptech.Glide.Util.Pool.FactoryPools+IFactory, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.17068_to = private unnamed_addr constant [50 x i8] c"com/bumptech/glide/util/pool/FactoryPools$Factory\00", align 16
-@.TypeMapEntry.17069_from = private unnamed_addr constant [77 x i8] c"Bumptech.Glide.Util.Pool.FactoryPools+IFactoryInvoker, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.17070_from = private unnamed_addr constant [71 x i8] c"Bumptech.Glide.Util.Pool.FactoryPools+IPoolable, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.17071_to = private unnamed_addr constant [51 x i8] c"com/bumptech/glide/util/pool/FactoryPools$Poolable\00", align 16
-@.TypeMapEntry.17072_from = private unnamed_addr constant [78 x i8] c"Bumptech.Glide.Util.Pool.FactoryPools+IPoolableInvoker, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.17073_from = private unnamed_addr constant [71 x i8] c"Bumptech.Glide.Util.Pool.FactoryPools+IResetter, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.17074_to = private unnamed_addr constant [51 x i8] c"com/bumptech/glide/util/pool/FactoryPools$Resetter\00", align 16
-@.TypeMapEntry.17075_from = private unnamed_addr constant [78 x i8] c"Bumptech.Glide.Util.Pool.FactoryPools+IResetterInvoker, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.17076_from = private unnamed_addr constant [61 x i8] c"Bumptech.Glide.Util.Pool.FactoryPools, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.17077_to = private unnamed_addr constant [42 x i8] c"com/bumptech/glide/util/pool/FactoryPools\00", align 16
-@.TypeMapEntry.17078_from = private unnamed_addr constant [59 x i8] c"Bumptech.Glide.Util.Pool.GlideTrace, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.17079_to = private unnamed_addr constant [40 x i8] c"com/bumptech/glide/util/pool/GlideTrace\00", align 16
-@.TypeMapEntry.17080_from = private unnamed_addr constant [62 x i8] c"Bumptech.Glide.Util.Pool.StateVerifier, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.17081_to = private unnamed_addr constant [43 x i8] c"com/bumptech/glide/util/pool/StateVerifier\00", align 16
-@.TypeMapEntry.17082_from = private unnamed_addr constant [69 x i8] c"Bumptech.Glide.Util.Pool.StateVerifierInvoker, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.17083_from = private unnamed_addr constant [57 x i8] c"Bumptech.Glide.Util.Preconditions, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.17084_to = private unnamed_addr constant [38 x i8] c"com/bumptech/glide/util/Preconditions\00", align 16
-@.TypeMapEntry.17085_from = private unnamed_addr constant [48 x i8] c"Bumptech.Glide.Util.Util, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.17086_to = private unnamed_addr constant [29 x i8] c"com/bumptech/glide/util/Util\00", align 16
-@.TypeMapEntry.17087_from = private unnamed_addr constant [67 x i8] c"Bumptech.Glide.Util.ViewPreloadSizeProvider, Xamarin.Android.Glide\00", align 16
-@.TypeMapEntry.17088_to = private unnamed_addr constant [48 x i8] c"com/bumptech/glide/util/ViewPreloadSizeProvider\00", align 16
-@.TypeMapEntry.17089_from = private unnamed_addr constant [32 x i8] c"ColorApp.MainActivity, ColorApp\00", align 16
-@.TypeMapEntry.17090_to = private unnamed_addr constant [35 x i8] c"crc64adef2489d83fdd2b/MainActivity\00", align 16
-@.TypeMapEntry.17091_from = private unnamed_addr constant [35 x i8] c"ColorApp.MainApplication, ColorApp\00", align 16
-@.TypeMapEntry.17092_to = private unnamed_addr constant [38 x i8] c"crc64adef2489d83fdd2b/MainApplication\00", align 16
+@.TypeMapEntry.16278_from = private unnamed_addr constant [32 x i8] c"BillsApp.MainActivity, BillsApp\00", align 16
+@.TypeMapEntry.16279_to = private unnamed_addr constant [35 x i8] c"crc6469c57b31f9d341cd/MainActivity\00", align 16
+@.TypeMapEntry.16280_from = private unnamed_addr constant [35 x i8] c"BillsApp.MainApplication, BillsApp\00", align 16
+@.TypeMapEntry.16281_to = private unnamed_addr constant [38 x i8] c"crc6469c57b31f9d341cd/MainApplication\00", align 16
+@.TypeMapEntry.16282_from = private unnamed_addr constant [84 x i8] c"Bumptech.Glide.DiskLruCache.DiskLruCache+Editor, Xamarin.Android.Glide.DiskLruCache\00", align 16
+@.TypeMapEntry.16283_to = private unnamed_addr constant [52 x i8] c"com/bumptech/glide/disklrucache/DiskLruCache$Editor\00", align 16
+@.TypeMapEntry.16284_from = private unnamed_addr constant [83 x i8] c"Bumptech.Glide.DiskLruCache.DiskLruCache+Value, Xamarin.Android.Glide.DiskLruCache\00", align 16
+@.TypeMapEntry.16285_to = private unnamed_addr constant [51 x i8] c"com/bumptech/glide/disklrucache/DiskLruCache$Value\00", align 16
+@.TypeMapEntry.16286_from = private unnamed_addr constant [77 x i8] c"Bumptech.Glide.DiskLruCache.DiskLruCache, Xamarin.Android.Glide.DiskLruCache\00", align 16
+@.TypeMapEntry.16287_to = private unnamed_addr constant [45 x i8] c"com/bumptech/glide/disklrucache/DiskLruCache\00", align 16
+@.TypeMapEntry.16288_from = private unnamed_addr constant [62 x i8] c"Bumptech.Glide.GeneratedAppGlideModule, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16289_to = private unnamed_addr constant [43 x i8] c"com/bumptech/glide/GeneratedAppGlideModule\00", align 16
+@.TypeMapEntry.16290_from = private unnamed_addr constant [69 x i8] c"Bumptech.Glide.GeneratedAppGlideModuleInvoker, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16291_from = private unnamed_addr constant [63 x i8] c"Bumptech.Glide.GenericTransitionOptions, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16292_to = private unnamed_addr constant [44 x i8] c"com/bumptech/glide/GenericTransitionOptions\00", align 16
+@.TypeMapEntry.16293_from = private unnamed_addr constant [71 x i8] c"Bumptech.Glide.GifDecoder.GifDecoder, Xamarin.Android.Glide.GifDecoder\00", align 16
+@.TypeMapEntry.16294_to = private unnamed_addr constant [55 x i8] c"mono/internal/com/bumptech/glide/gifdecoder/GifDecoder\00", align 16
+@.TypeMapEntry.16295_from = private unnamed_addr constant [77 x i8] c"Bumptech.Glide.GifDecoder.GifDecoderConsts, Xamarin.Android.Glide.GifDecoder\00", align 16
+@.TypeMapEntry.16296_from = private unnamed_addr constant [70 x i8] c"Bumptech.Glide.GifDecoder.GifHeader, Xamarin.Android.Glide.GifDecoder\00", align 16
+@.TypeMapEntry.16297_to = private unnamed_addr constant [40 x i8] c"com/bumptech/glide/gifdecoder/GifHeader\00", align 16
+@.TypeMapEntry.16298_from = private unnamed_addr constant [76 x i8] c"Bumptech.Glide.GifDecoder.GifHeaderParser, Xamarin.Android.Glide.GifDecoder\00", align 16
+@.TypeMapEntry.16299_to = private unnamed_addr constant [46 x i8] c"com/bumptech/glide/gifdecoder/GifHeaderParser\00", align 16
+@.TypeMapEntry.16300_from = private unnamed_addr constant [72 x i8] c"Bumptech.Glide.GifDecoder.IGifDecoder, Xamarin.Android.Glide.GifDecoder\00", align 16
+@.TypeMapEntry.16301_to = private unnamed_addr constant [41 x i8] c"com/bumptech/glide/gifdecoder/GifDecoder\00", align 16
+@.TypeMapEntry.16302_from = private unnamed_addr constant [86 x i8] c"Bumptech.Glide.GifDecoder.IGifDecoderBitmapProvider, Xamarin.Android.Glide.GifDecoder\00", align 16
+@.TypeMapEntry.16303_to = private unnamed_addr constant [56 x i8] c"com/bumptech/glide/gifdecoder/GifDecoder$BitmapProvider\00", align 16
+@.TypeMapEntry.16304_from = private unnamed_addr constant [93 x i8] c"Bumptech.Glide.GifDecoder.IGifDecoderBitmapProviderInvoker, Xamarin.Android.Glide.GifDecoder\00", align 16
+@.TypeMapEntry.16305_from = private unnamed_addr constant [87 x i8] c"Bumptech.Glide.GifDecoder.IGifDecoderGifDecodeStatus, Xamarin.Android.Glide.GifDecoder\00", align 16
+@.TypeMapEntry.16306_to = private unnamed_addr constant [57 x i8] c"com/bumptech/glide/gifdecoder/GifDecoder$GifDecodeStatus\00", align 16
+@.TypeMapEntry.16307_from = private unnamed_addr constant [94 x i8] c"Bumptech.Glide.GifDecoder.IGifDecoderGifDecodeStatusInvoker, Xamarin.Android.Glide.GifDecoder\00", align 16
+@.TypeMapEntry.16308_from = private unnamed_addr constant [79 x i8] c"Bumptech.Glide.GifDecoder.IGifDecoderInvoker, Xamarin.Android.Glide.GifDecoder\00", align 16
+@.TypeMapEntry.16309_from = private unnamed_addr constant [79 x i8] c"Bumptech.Glide.GifDecoder.StandardGifDecoder, Xamarin.Android.Glide.GifDecoder\00", align 16
+@.TypeMapEntry.16310_to = private unnamed_addr constant [49 x i8] c"com/bumptech/glide/gifdecoder/StandardGifDecoder\00", align 16
+@.TypeMapEntry.16311_from = private unnamed_addr constant [67 x i8] c"Bumptech.Glide.Glide+IRequestOptionsFactory, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16312_to = private unnamed_addr constant [47 x i8] c"com/bumptech/glide/Glide$RequestOptionsFactory\00", align 16
+@.TypeMapEntry.16313_from = private unnamed_addr constant [74 x i8] c"Bumptech.Glide.Glide+IRequestOptionsFactoryInvoker, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16314_from = private unnamed_addr constant [44 x i8] c"Bumptech.Glide.Glide, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16315_to = private unnamed_addr constant [25 x i8] c"com/bumptech/glide/Glide\00", align 16
+@.TypeMapEntry.16316_from = private unnamed_addr constant [69 x i8] c"Bumptech.Glide.GlideBuilder+LogRequestOrigins, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16317_to = private unnamed_addr constant [50 x i8] c"com/bumptech/glide/GlideBuilder$LogRequestOrigins\00", align 16
+@.TypeMapEntry.16318_from = private unnamed_addr constant [51 x i8] c"Bumptech.Glide.GlideBuilder, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16319_to = private unnamed_addr constant [32 x i8] c"com/bumptech/glide/GlideBuilder\00", align 16
+@.TypeMapEntry.16320_from = private unnamed_addr constant [51 x i8] c"Bumptech.Glide.GlideContext, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16321_to = private unnamed_addr constant [32 x i8] c"com/bumptech/glide/GlideContext\00", align 16
+@.TypeMapEntry.16322_from = private unnamed_addr constant [55 x i8] c"Bumptech.Glide.GlideExperiments, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16323_to = private unnamed_addr constant [36 x i8] c"com/bumptech/glide/GlideExperiments\00", align 16
+@.TypeMapEntry.16324_from = private unnamed_addr constant [74 x i8] c"Bumptech.Glide.ListPreloader+IPreloadModelProvider, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16325_to = private unnamed_addr constant [54 x i8] c"com/bumptech/glide/ListPreloader$PreloadModelProvider\00", align 16
+@.TypeMapEntry.16326_from = private unnamed_addr constant [81 x i8] c"Bumptech.Glide.ListPreloader+IPreloadModelProviderInvoker, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16327_from = private unnamed_addr constant [73 x i8] c"Bumptech.Glide.ListPreloader+IPreloadSizeProvider, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16328_to = private unnamed_addr constant [53 x i8] c"com/bumptech/glide/ListPreloader$PreloadSizeProvider\00", align 16
+@.TypeMapEntry.16329_from = private unnamed_addr constant [80 x i8] c"Bumptech.Glide.ListPreloader+IPreloadSizeProviderInvoker, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16330_from = private unnamed_addr constant [52 x i8] c"Bumptech.Glide.ListPreloader, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16331_to = private unnamed_addr constant [33 x i8] c"com/bumptech/glide/ListPreloader\00", align 16
+@.TypeMapEntry.16332_from = private unnamed_addr constant [83 x i8] c"Bumptech.Glide.Load.Data.AssetFileDescriptorLocalUriFetcher, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16333_to = private unnamed_addr constant [64 x i8] c"com/bumptech/glide/load/data/AssetFileDescriptorLocalUriFetcher\00", align 16
+@.TypeMapEntry.16334_from = private unnamed_addr constant [65 x i8] c"Bumptech.Glide.Load.Data.AssetPathFetcher, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16335_to = private unnamed_addr constant [46 x i8] c"com/bumptech/glide/load/data/AssetPathFetcher\00", align 16
+@.TypeMapEntry.16336_from = private unnamed_addr constant [72 x i8] c"Bumptech.Glide.Load.Data.AssetPathFetcherInvoker, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16337_from = private unnamed_addr constant [69 x i8] c"Bumptech.Glide.Load.Data.BufferedOutputStream, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16338_to = private unnamed_addr constant [50 x i8] c"com/bumptech/glide/load/data/BufferedOutputStream\00", align 16
+@.TypeMapEntry.16339_from = private unnamed_addr constant [69 x i8] c"Bumptech.Glide.Load.Data.DataRewinderRegistry, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16340_to = private unnamed_addr constant [50 x i8] c"com/bumptech/glide/load/data/DataRewinderRegistry\00", align 16
+@.TypeMapEntry.16341_from = private unnamed_addr constant [70 x i8] c"Bumptech.Glide.Load.Data.ExifOrientationStream, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16342_to = private unnamed_addr constant [51 x i8] c"com/bumptech/glide/load/data/ExifOrientationStream\00", align 16
+@.TypeMapEntry.16343_from = private unnamed_addr constant [79 x i8] c"Bumptech.Glide.Load.Data.FileDescriptorAssetPathFetcher, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16344_to = private unnamed_addr constant [60 x i8] c"com/bumptech/glide/load/data/FileDescriptorAssetPathFetcher\00", align 16
+@.TypeMapEntry.16345_from = private unnamed_addr constant [78 x i8] c"Bumptech.Glide.Load.Data.FileDescriptorLocalUriFetcher, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16346_to = private unnamed_addr constant [59 x i8] c"com/bumptech/glide/load/data/FileDescriptorLocalUriFetcher\00", align 16
+@.TypeMapEntry.16347_from = private unnamed_addr constant [63 x i8] c"Bumptech.Glide.Load.Data.HttpUrlFetcher, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16348_to = private unnamed_addr constant [44 x i8] c"com/bumptech/glide/load/data/HttpUrlFetcher\00", align 16
+@.TypeMapEntry.16349_from = private unnamed_addr constant [61 x i8] c"Bumptech.Glide.Load.Data.IDataFetcher, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16350_to = private unnamed_addr constant [41 x i8] c"com/bumptech/glide/load/data/DataFetcher\00", align 16
+@.TypeMapEntry.16351_from = private unnamed_addr constant [73 x i8] c"Bumptech.Glide.Load.Data.IDataFetcherDataCallback, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16352_to = private unnamed_addr constant [54 x i8] c"com/bumptech/glide/load/data/DataFetcher$DataCallback\00", align 16
+@.TypeMapEntry.16353_from = private unnamed_addr constant [80 x i8] c"Bumptech.Glide.Load.Data.IDataFetcherDataCallbackInvoker, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16354_from = private unnamed_addr constant [68 x i8] c"Bumptech.Glide.Load.Data.IDataFetcherInvoker, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16355_from = private unnamed_addr constant [62 x i8] c"Bumptech.Glide.Load.Data.IDataRewinder, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16356_to = private unnamed_addr constant [42 x i8] c"com/bumptech/glide/load/data/DataRewinder\00", align 16
+@.TypeMapEntry.16357_from = private unnamed_addr constant [69 x i8] c"Bumptech.Glide.Load.Data.IDataRewinderFactory, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16358_to = private unnamed_addr constant [50 x i8] c"com/bumptech/glide/load/data/DataRewinder$Factory\00", align 16
+@.TypeMapEntry.16359_from = private unnamed_addr constant [76 x i8] c"Bumptech.Glide.Load.Data.IDataRewinderFactoryInvoker, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16360_from = private unnamed_addr constant [69 x i8] c"Bumptech.Glide.Load.Data.IDataRewinderInvoker, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16361_from = private unnamed_addr constant [76 x i8] c"Bumptech.Glide.Load.Data.InputStreamRewinder+Factory, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16362_to = private unnamed_addr constant [57 x i8] c"com/bumptech/glide/load/data/InputStreamRewinder$Factory\00", align 16
+@.TypeMapEntry.16363_from = private unnamed_addr constant [68 x i8] c"Bumptech.Glide.Load.Data.InputStreamRewinder, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16364_to = private unnamed_addr constant [49 x i8] c"com/bumptech/glide/load/data/InputStreamRewinder\00", align 16
+@.TypeMapEntry.16365_from = private unnamed_addr constant [64 x i8] c"Bumptech.Glide.Load.Data.LocalUriFetcher, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16366_to = private unnamed_addr constant [45 x i8] c"com/bumptech/glide/load/data/LocalUriFetcher\00", align 16
+@.TypeMapEntry.16367_from = private unnamed_addr constant [71 x i8] c"Bumptech.Glide.Load.Data.LocalUriFetcherInvoker, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16368_from = private unnamed_addr constant [75 x i8] c"Bumptech.Glide.Load.Data.Mediastore.IThumbnailQuery, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16369_to = private unnamed_addr constant [55 x i8] c"com/bumptech/glide/load/data/mediastore/ThumbnailQuery\00", align 16
+@.TypeMapEntry.16370_from = private unnamed_addr constant [82 x i8] c"Bumptech.Glide.Load.Data.Mediastore.IThumbnailQueryInvoker, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16371_from = private unnamed_addr constant [74 x i8] c"Bumptech.Glide.Load.Data.Mediastore.MediaStoreUtil, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16372_to = private unnamed_addr constant [55 x i8] c"com/bumptech/glide/load/data/mediastore/MediaStoreUtil\00", align 16
+@.TypeMapEntry.16373_from = private unnamed_addr constant [72 x i8] c"Bumptech.Glide.Load.Data.Mediastore.ThumbFetcher, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16374_to = private unnamed_addr constant [53 x i8] c"com/bumptech/glide/load/data/mediastore/ThumbFetcher\00", align 16
+@.TypeMapEntry.16375_from = private unnamed_addr constant [85 x i8] c"Bumptech.Glide.Load.Data.ParcelFileDescriptorRewinder+Factory, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16376_to = private unnamed_addr constant [66 x i8] c"com/bumptech/glide/load/data/ParcelFileDescriptorRewinder$Factory\00", align 16
+@.TypeMapEntry.16377_from = private unnamed_addr constant [77 x i8] c"Bumptech.Glide.Load.Data.ParcelFileDescriptorRewinder, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16378_to = private unnamed_addr constant [58 x i8] c"com/bumptech/glide/load/data/ParcelFileDescriptorRewinder\00", align 16
+@.TypeMapEntry.16379_from = private unnamed_addr constant [71 x i8] c"Bumptech.Glide.Load.Data.StreamAssetPathFetcher, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16380_to = private unnamed_addr constant [52 x i8] c"com/bumptech/glide/load/data/StreamAssetPathFetcher\00", align 16
+@.TypeMapEntry.16381_from = private unnamed_addr constant [70 x i8] c"Bumptech.Glide.Load.Data.StreamLocalUriFetcher, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16382_to = private unnamed_addr constant [51 x i8] c"com/bumptech/glide/load/data/StreamLocalUriFetcher\00", align 16
+@.TypeMapEntry.16383_from = private unnamed_addr constant [54 x i8] c"Bumptech.Glide.Load.DataSource, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16384_to = private unnamed_addr constant [35 x i8] c"com/bumptech/glide/load/DataSource\00", align 16
+@.TypeMapEntry.16385_from = private unnamed_addr constant [56 x i8] c"Bumptech.Glide.Load.DecodeFormat, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16386_to = private unnamed_addr constant [37 x i8] c"com/bumptech/glide/load/DecodeFormat\00", align 16
+@.TypeMapEntry.16387_from = private unnamed_addr constant [58 x i8] c"Bumptech.Glide.Load.EncodeStrategy, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16388_to = private unnamed_addr constant [39 x i8] c"com/bumptech/glide/load/EncodeStrategy\00", align 16
+@.TypeMapEntry.16389_from = private unnamed_addr constant [74 x i8] c"Bumptech.Glide.Load.Engine.BitmapRecycle.ArrayPool, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16390_to = private unnamed_addr constant [70 x i8] c"mono/internal/com/bumptech/glide/load/engine/bitmap_recycle/ArrayPool\00", align 16
+@.TypeMapEntry.16391_from = private unnamed_addr constant [80 x i8] c"Bumptech.Glide.Load.Engine.BitmapRecycle.ArrayPoolConsts, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16392_from = private unnamed_addr constant [76 x i8] c"Bumptech.Glide.Load.Engine.BitmapRecycle.BaseKeyPool, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16393_to = private unnamed_addr constant [58 x i8] c"com/bumptech/glide/load/engine/bitmap_recycle/BaseKeyPool\00", align 16
+@.TypeMapEntry.16394_from = private unnamed_addr constant [83 x i8] c"Bumptech.Glide.Load.Engine.BitmapRecycle.BaseKeyPoolInvoker, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16395_from = private unnamed_addr constant [82 x i8] c"Bumptech.Glide.Load.Engine.BitmapRecycle.BitmapPoolAdapter, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16396_to = private unnamed_addr constant [64 x i8] c"com/bumptech/glide/load/engine/bitmap_recycle/BitmapPoolAdapter\00", align 16
+@.TypeMapEntry.16397_from = private unnamed_addr constant [81 x i8] c"Bumptech.Glide.Load.Engine.BitmapRecycle.ByteArrayAdapter, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16398_to = private unnamed_addr constant [63 x i8] c"com/bumptech/glide/load/engine/bitmap_recycle/ByteArrayAdapter\00", align 16
+@.TypeMapEntry.16399_from = private unnamed_addr constant [75 x i8] c"Bumptech.Glide.Load.Engine.BitmapRecycle.IArrayPool, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16400_to = private unnamed_addr constant [56 x i8] c"com/bumptech/glide/load/engine/bitmap_recycle/ArrayPool\00", align 16
+@.TypeMapEntry.16401_from = private unnamed_addr constant [82 x i8] c"Bumptech.Glide.Load.Engine.BitmapRecycle.IArrayPoolInvoker, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16402_from = private unnamed_addr constant [76 x i8] c"Bumptech.Glide.Load.Engine.BitmapRecycle.IBitmapPool, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16403_to = private unnamed_addr constant [57 x i8] c"com/bumptech/glide/load/engine/bitmap_recycle/BitmapPool\00", align 16
+@.TypeMapEntry.16404_from = private unnamed_addr constant [83 x i8] c"Bumptech.Glide.Load.Engine.BitmapRecycle.IBitmapPoolInvoker, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16405_from = private unnamed_addr constant [81 x i8] c"Bumptech.Glide.Load.Engine.BitmapRecycle.ILruPoolStrategy, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16406_to = private unnamed_addr constant [62 x i8] c"com/bumptech/glide/load/engine/bitmap_recycle/LruPoolStrategy\00", align 16
+@.TypeMapEntry.16407_from = private unnamed_addr constant [88 x i8] c"Bumptech.Glide.Load.Engine.BitmapRecycle.ILruPoolStrategyInvoker, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16408_from = private unnamed_addr constant [74 x i8] c"Bumptech.Glide.Load.Engine.BitmapRecycle.IPoolable, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16409_to = private unnamed_addr constant [55 x i8] c"com/bumptech/glide/load/engine/bitmap_recycle/Poolable\00", align 16
+@.TypeMapEntry.16410_from = private unnamed_addr constant [81 x i8] c"Bumptech.Glide.Load.Engine.BitmapRecycle.IPoolableInvoker, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16411_from = private unnamed_addr constant [84 x i8] c"Bumptech.Glide.Load.Engine.BitmapRecycle.IntegerArrayAdapter, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16412_to = private unnamed_addr constant [66 x i8] c"com/bumptech/glide/load/engine/bitmap_recycle/IntegerArrayAdapter\00", align 16
+@.TypeMapEntry.16413_from = private unnamed_addr constant [77 x i8] c"Bumptech.Glide.Load.Engine.BitmapRecycle.LruArrayPool, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16414_to = private unnamed_addr constant [59 x i8] c"com/bumptech/glide/load/engine/bitmap_recycle/LruArrayPool\00", align 16
+@.TypeMapEntry.16415_from = private unnamed_addr constant [78 x i8] c"Bumptech.Glide.Load.Engine.BitmapRecycle.LruBitmapPool, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16416_to = private unnamed_addr constant [60 x i8] c"com/bumptech/glide/load/engine/bitmap_recycle/LruBitmapPool\00", align 16
+@.TypeMapEntry.16417_from = private unnamed_addr constant [83 x i8] c"Bumptech.Glide.Load.Engine.BitmapRecycle.SizeConfigStrategy, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16418_to = private unnamed_addr constant [65 x i8] c"com/bumptech/glide/load/engine/bitmap_recycle/SizeConfigStrategy\00", align 16
+@.TypeMapEntry.16419_from = private unnamed_addr constant [81 x i8] c"Bumptech.Glide.Load.Engine.Cache.DiskCacheAdapter+Factory, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16420_to = private unnamed_addr constant [62 x i8] c"com/bumptech/glide/load/engine/cache/DiskCacheAdapter$Factory\00", align 16
+@.TypeMapEntry.16421_from = private unnamed_addr constant [73 x i8] c"Bumptech.Glide.Load.Engine.Cache.DiskCacheAdapter, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16422_to = private unnamed_addr constant [54 x i8] c"com/bumptech/glide/load/engine/cache/DiskCacheAdapter\00", align 16
+@.TypeMapEntry.16423_from = private unnamed_addr constant [73 x i8] c"Bumptech.Glide.Load.Engine.Cache.DiskCacheFactory, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16424_to = private unnamed_addr constant [69 x i8] c"mono/internal/com/bumptech/glide/load/engine/cache/DiskCache$Factory\00", align 16
+@.TypeMapEntry.16425_from = private unnamed_addr constant [79 x i8] c"Bumptech.Glide.Load.Engine.Cache.DiskCacheFactoryConsts, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16426_from = private unnamed_addr constant [98 x i8] c"Bumptech.Glide.Load.Engine.Cache.DiskLruCacheFactory+ICacheDirectoryGetter, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16427_to = private unnamed_addr constant [78 x i8] c"com/bumptech/glide/load/engine/cache/DiskLruCacheFactory$CacheDirectoryGetter\00", align 16
+@.TypeMapEntry.16428_from = private unnamed_addr constant [105 x i8] c"Bumptech.Glide.Load.Engine.Cache.DiskLruCacheFactory+ICacheDirectoryGetterInvoker, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16429_from = private unnamed_addr constant [76 x i8] c"Bumptech.Glide.Load.Engine.Cache.DiskLruCacheFactory, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16430_to = private unnamed_addr constant [57 x i8] c"com/bumptech/glide/load/engine/cache/DiskLruCacheFactory\00", align 16
+@.TypeMapEntry.16431_from = private unnamed_addr constant [76 x i8] c"Bumptech.Glide.Load.Engine.Cache.DiskLruCacheWrapper, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16432_to = private unnamed_addr constant [57 x i8] c"com/bumptech/glide/load/engine/cache/DiskLruCacheWrapper\00", align 16
+@.TypeMapEntry.16433_from = private unnamed_addr constant [86 x i8] c"Bumptech.Glide.Load.Engine.Cache.ExternalCacheDiskCacheFactory, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16434_to = private unnamed_addr constant [67 x i8] c"com/bumptech/glide/load/engine/cache/ExternalCacheDiskCacheFactory\00", align 16
+@.TypeMapEntry.16435_from = private unnamed_addr constant [95 x i8] c"Bumptech.Glide.Load.Engine.Cache.ExternalPreferredCacheDiskCacheFactory, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16436_to = private unnamed_addr constant [76 x i8] c"com/bumptech/glide/load/engine/cache/ExternalPreferredCacheDiskCacheFactory\00", align 16
+@.TypeMapEntry.16437_from = private unnamed_addr constant [67 x i8] c"Bumptech.Glide.Load.Engine.Cache.IDiskCache, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16438_to = private unnamed_addr constant [47 x i8] c"com/bumptech/glide/load/engine/cache/DiskCache\00", align 16
+@.TypeMapEntry.16439_from = private unnamed_addr constant [74 x i8] c"Bumptech.Glide.Load.Engine.Cache.IDiskCacheFactory, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16440_to = private unnamed_addr constant [55 x i8] c"com/bumptech/glide/load/engine/cache/DiskCache$Factory\00", align 16
+@.TypeMapEntry.16441_from = private unnamed_addr constant [81 x i8] c"Bumptech.Glide.Load.Engine.Cache.IDiskCacheFactoryInvoker, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16442_from = private unnamed_addr constant [74 x i8] c"Bumptech.Glide.Load.Engine.Cache.IDiskCacheInvoker, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16443_from = private unnamed_addr constant [73 x i8] c"Bumptech.Glide.Load.Engine.Cache.IDiskCacheWriter, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16444_to = private unnamed_addr constant [54 x i8] c"com/bumptech/glide/load/engine/cache/DiskCache$Writer\00", align 16
+@.TypeMapEntry.16445_from = private unnamed_addr constant [80 x i8] c"Bumptech.Glide.Load.Engine.Cache.IDiskCacheWriterInvoker, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16446_from = private unnamed_addr constant [69 x i8] c"Bumptech.Glide.Load.Engine.Cache.IMemoryCache, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16447_to = private unnamed_addr constant [49 x i8] c"com/bumptech/glide/load/engine/cache/MemoryCache\00", align 16
+@.TypeMapEntry.16448_from = private unnamed_addr constant [76 x i8] c"Bumptech.Glide.Load.Engine.Cache.IMemoryCacheInvoker, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16449_from = private unnamed_addr constant [92 x i8] c"Bumptech.Glide.Load.Engine.Cache.IMemoryCacheResourceRemovedListener, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16450_to = private unnamed_addr constant [73 x i8] c"com/bumptech/glide/load/engine/cache/MemoryCache$ResourceRemovedListener\00", align 16
+@.TypeMapEntry.16451_from = private unnamed_addr constant [103 x i8] c"Bumptech.Glide.Load.Engine.Cache.IMemoryCacheResourceRemovedListenerImplementor, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16452_to = private unnamed_addr constant [89 x i8] c"mono/com/bumptech/glide/load/engine/cache/MemoryCache_ResourceRemovedListenerImplementor\00", align 16
+@.TypeMapEntry.16453_from = private unnamed_addr constant [99 x i8] c"Bumptech.Glide.Load.Engine.Cache.IMemoryCacheResourceRemovedListenerInvoker, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16454_from = private unnamed_addr constant [86 x i8] c"Bumptech.Glide.Load.Engine.Cache.InternalCacheDiskCacheFactory, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16455_to = private unnamed_addr constant [67 x i8] c"com/bumptech/glide/load/engine/cache/InternalCacheDiskCacheFactory\00", align 16
+@.TypeMapEntry.16456_from = private unnamed_addr constant [73 x i8] c"Bumptech.Glide.Load.Engine.Cache.LruResourceCache, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16457_to = private unnamed_addr constant [54 x i8] c"com/bumptech/glide/load/engine/cache/LruResourceCache\00", align 16
+@.TypeMapEntry.16458_from = private unnamed_addr constant [75 x i8] c"Bumptech.Glide.Load.Engine.Cache.MemoryCacheAdapter, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16459_to = private unnamed_addr constant [56 x i8] c"com/bumptech/glide/load/engine/cache/MemoryCacheAdapter\00", align 16
+@.TypeMapEntry.16460_from = private unnamed_addr constant [85 x i8] c"Bumptech.Glide.Load.Engine.Cache.MemorySizeCalculator+Builder, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16461_to = private unnamed_addr constant [66 x i8] c"com/bumptech/glide/load/engine/cache/MemorySizeCalculator$Builder\00", align 16
+@.TypeMapEntry.16462_from = private unnamed_addr constant [77 x i8] c"Bumptech.Glide.Load.Engine.Cache.MemorySizeCalculator, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16463_to = private unnamed_addr constant [58 x i8] c"com/bumptech/glide/load/engine/cache/MemorySizeCalculator\00", align 16
+@.TypeMapEntry.16464_from = private unnamed_addr constant [73 x i8] c"Bumptech.Glide.Load.Engine.Cache.SafeKeyGenerator, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16465_to = private unnamed_addr constant [54 x i8] c"com/bumptech/glide/load/engine/cache/SafeKeyGenerator\00", align 16
+@.TypeMapEntry.16466_from = private unnamed_addr constant [61 x i8] c"Bumptech.Glide.Load.Engine.DecodePath, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16467_to = private unnamed_addr constant [42 x i8] c"com/bumptech/glide/load/engine/DecodePath\00", align 16
+@.TypeMapEntry.16468_from = private unnamed_addr constant [68 x i8] c"Bumptech.Glide.Load.Engine.DiskCacheStrategy, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16469_to = private unnamed_addr constant [49 x i8] c"com/bumptech/glide/load/engine/DiskCacheStrategy\00", align 16
+@.TypeMapEntry.16470_from = private unnamed_addr constant [75 x i8] c"Bumptech.Glide.Load.Engine.DiskCacheStrategyInvoker, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16471_from = private unnamed_addr constant [68 x i8] c"Bumptech.Glide.Load.Engine.Engine+LoadStatus, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16472_to = private unnamed_addr constant [49 x i8] c"com/bumptech/glide/load/engine/Engine$LoadStatus\00", align 16
+@.TypeMapEntry.16473_from = private unnamed_addr constant [57 x i8] c"Bumptech.Glide.Load.Engine.Engine, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16474_to = private unnamed_addr constant [38 x i8] c"com/bumptech/glide/load/engine/Engine\00", align 16
+@.TypeMapEntry.16475_from = private unnamed_addr constant [81 x i8] c"Bumptech.Glide.Load.Engine.Executor.GlideExecutor+Builder, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16476_to = private unnamed_addr constant [62 x i8] c"com/bumptech/glide/load/engine/executor/GlideExecutor$Builder\00", align 16
+@.TypeMapEntry.16477_from = private unnamed_addr constant [100 x i8] c"Bumptech.Glide.Load.Engine.Executor.GlideExecutor+IUncaughtThrowableStrategy, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16478_to = private unnamed_addr constant [80 x i8] c"com/bumptech/glide/load/engine/executor/GlideExecutor$UncaughtThrowableStrategy\00", align 16
+@.TypeMapEntry.16479_from = private unnamed_addr constant [107 x i8] c"Bumptech.Glide.Load.Engine.Executor.GlideExecutor+IUncaughtThrowableStrategyInvoker, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16480_from = private unnamed_addr constant [99 x i8] c"Bumptech.Glide.Load.Engine.Executor.GlideExecutor+UncaughtThrowableStrategy, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16481_to = private unnamed_addr constant [94 x i8] c"mono/internal/com/bumptech/glide/load/engine/executor/GlideExecutor$UncaughtThrowableStrategy\00", align 16
+@.TypeMapEntry.16482_from = private unnamed_addr constant [105 x i8] c"Bumptech.Glide.Load.Engine.Executor.GlideExecutor+UncaughtThrowableStrategyConsts, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16483_from = private unnamed_addr constant [73 x i8] c"Bumptech.Glide.Load.Engine.Executor.GlideExecutor, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16484_to = private unnamed_addr constant [54 x i8] c"com/bumptech/glide/load/engine/executor/GlideExecutor\00", align 16
+@.TypeMapEntry.16485_from = private unnamed_addr constant [65 x i8] c"Bumptech.Glide.Load.Engine.GlideException, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16486_to = private unnamed_addr constant [46 x i8] c"com/bumptech/glide/load/engine/GlideException\00", align 16
+@.TypeMapEntry.16487_from = private unnamed_addr constant [65 x i8] c"Bumptech.Glide.Load.Engine.IInitializable, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16488_to = private unnamed_addr constant [45 x i8] c"com/bumptech/glide/load/engine/Initializable\00", align 16
+@.TypeMapEntry.16489_from = private unnamed_addr constant [72 x i8] c"Bumptech.Glide.Load.Engine.IInitializableInvoker, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16490_from = private unnamed_addr constant [60 x i8] c"Bumptech.Glide.Load.Engine.IResource, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16491_to = private unnamed_addr constant [40 x i8] c"com/bumptech/glide/load/engine/Resource\00", align 16
+@.TypeMapEntry.16492_from = private unnamed_addr constant [67 x i8] c"Bumptech.Glide.Load.Engine.IResourceInvoker, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16493_from = private unnamed_addr constant [59 x i8] c"Bumptech.Glide.Load.Engine.LoadPath, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16494_to = private unnamed_addr constant [40 x i8] c"com/bumptech/glide/load/engine/LoadPath\00", align 16
+@.TypeMapEntry.16495_from = private unnamed_addr constant [74 x i8] c"Bumptech.Glide.Load.Engine.Prefill.BitmapPreFiller, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16496_to = private unnamed_addr constant [55 x i8] c"com/bumptech/glide/load/engine/prefill/BitmapPreFiller\00", align 16
+@.TypeMapEntry.16497_from = private unnamed_addr constant [78 x i8] c"Bumptech.Glide.Load.Engine.Prefill.PreFillType+Builder, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16498_to = private unnamed_addr constant [59 x i8] c"com/bumptech/glide/load/engine/prefill/PreFillType$Builder\00", align 16
+@.TypeMapEntry.16499_from = private unnamed_addr constant [70 x i8] c"Bumptech.Glide.Load.Engine.Prefill.PreFillType, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16500_to = private unnamed_addr constant [51 x i8] c"com/bumptech/glide/load/engine/prefill/PreFillType\00", align 16
+@.TypeMapEntry.16501_from = private unnamed_addr constant [57 x i8] c"Bumptech.Glide.Load.HttpException, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16502_to = private unnamed_addr constant [38 x i8] c"com/bumptech/glide/load/HttpException\00", align 16
+@.TypeMapEntry.16503_from = private unnamed_addr constant [52 x i8] c"Bumptech.Glide.Load.IEncoder, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16504_to = private unnamed_addr constant [32 x i8] c"com/bumptech/glide/load/Encoder\00", align 16
+@.TypeMapEntry.16505_from = private unnamed_addr constant [59 x i8] c"Bumptech.Glide.Load.IEncoderInvoker, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16506_from = private unnamed_addr constant [62 x i8] c"Bumptech.Glide.Load.IImageHeaderParser, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16507_to = private unnamed_addr constant [42 x i8] c"com/bumptech/glide/load/ImageHeaderParser\00", align 16
+@.TypeMapEntry.16508_from = private unnamed_addr constant [69 x i8] c"Bumptech.Glide.Load.IImageHeaderParserInvoker, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16509_from = private unnamed_addr constant [48 x i8] c"Bumptech.Glide.Load.IKey, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16510_to = private unnamed_addr constant [28 x i8] c"com/bumptech/glide/load/Key\00", align 16
+@.TypeMapEntry.16511_from = private unnamed_addr constant [55 x i8] c"Bumptech.Glide.Load.IKeyInvoker, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16512_from = private unnamed_addr constant [60 x i8] c"Bumptech.Glide.Load.IResourceDecoder, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16513_to = private unnamed_addr constant [40 x i8] c"com/bumptech/glide/load/ResourceDecoder\00", align 16
+@.TypeMapEntry.16514_from = private unnamed_addr constant [67 x i8] c"Bumptech.Glide.Load.IResourceDecoderInvoker, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16515_from = private unnamed_addr constant [60 x i8] c"Bumptech.Glide.Load.IResourceEncoder, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16516_to = private unnamed_addr constant [40 x i8] c"com/bumptech/glide/load/ResourceEncoder\00", align 16
+@.TypeMapEntry.16517_from = private unnamed_addr constant [67 x i8] c"Bumptech.Glide.Load.IResourceEncoderInvoker, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16518_from = private unnamed_addr constant [59 x i8] c"Bumptech.Glide.Load.ITransformation, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16519_to = private unnamed_addr constant [39 x i8] c"com/bumptech/glide/load/Transformation\00", align 16
+@.TypeMapEntry.16520_from = private unnamed_addr constant [66 x i8] c"Bumptech.Glide.Load.ITransformationInvoker, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16521_from = private unnamed_addr constant [61 x i8] c"Bumptech.Glide.Load.ImageHeaderParser, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16522_to = private unnamed_addr constant [56 x i8] c"mono/internal/com/bumptech/glide/load/ImageHeaderParser\00", align 16
+@.TypeMapEntry.16523_from = private unnamed_addr constant [67 x i8] c"Bumptech.Glide.Load.ImageHeaderParserConsts, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16524_from = private unnamed_addr constant [70 x i8] c"Bumptech.Glide.Load.ImageHeaderParserImageType, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16525_to = private unnamed_addr constant [52 x i8] c"com/bumptech/glide/load/ImageHeaderParser$ImageType\00", align 16
+@.TypeMapEntry.16526_from = private unnamed_addr constant [66 x i8] c"Bumptech.Glide.Load.ImageHeaderParserUtils, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16527_to = private unnamed_addr constant [47 x i8] c"com/bumptech/glide/load/ImageHeaderParserUtils\00", align 16
+@.TypeMapEntry.16528_from = private unnamed_addr constant [47 x i8] c"Bumptech.Glide.Load.Key, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16529_to = private unnamed_addr constant [42 x i8] c"mono/internal/com/bumptech/glide/load/Key\00", align 16
+@.TypeMapEntry.16530_from = private unnamed_addr constant [53 x i8] c"Bumptech.Glide.Load.KeyConsts, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16531_from = private unnamed_addr constant [86 x i8] c"Bumptech.Glide.Load.Model.AssetUriLoader+FileDescriptorFactory, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16532_to = private unnamed_addr constant [67 x i8] c"com/bumptech/glide/load/model/AssetUriLoader$FileDescriptorFactory\00", align 16
+@.TypeMapEntry.16533_from = private unnamed_addr constant [85 x i8] c"Bumptech.Glide.Load.Model.AssetUriLoader+IAssetFetcherFactory, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16534_to = private unnamed_addr constant [65 x i8] c"com/bumptech/glide/load/model/AssetUriLoader$AssetFetcherFactory\00", align 16
+@.TypeMapEntry.16535_from = private unnamed_addr constant [92 x i8] c"Bumptech.Glide.Load.Model.AssetUriLoader+IAssetFetcherFactoryInvoker, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16536_from = private unnamed_addr constant [78 x i8] c"Bumptech.Glide.Load.Model.AssetUriLoader+StreamFactory, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16537_to = private unnamed_addr constant [59 x i8] c"com/bumptech/glide/load/model/AssetUriLoader$StreamFactory\00", align 16
+@.TypeMapEntry.16538_from = private unnamed_addr constant [64 x i8] c"Bumptech.Glide.Load.Model.AssetUriLoader, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16539_to = private unnamed_addr constant [45 x i8] c"com/bumptech/glide/load/model/AssetUriLoader\00", align 16
+@.TypeMapEntry.16540_from = private unnamed_addr constant [83 x i8] c"Bumptech.Glide.Load.Model.ByteArrayLoader+ByteBufferFactory, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16541_to = private unnamed_addr constant [64 x i8] c"com/bumptech/glide/load/model/ByteArrayLoader$ByteBufferFactory\00", align 16
+@.TypeMapEntry.16542_from = private unnamed_addr constant [76 x i8] c"Bumptech.Glide.Load.Model.ByteArrayLoader+IConverter, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16543_to = private unnamed_addr constant [56 x i8] c"com/bumptech/glide/load/model/ByteArrayLoader$Converter\00", align 16
+@.TypeMapEntry.16544_from = private unnamed_addr constant [83 x i8] c"Bumptech.Glide.Load.Model.ByteArrayLoader+IConverterInvoker, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16545_from = private unnamed_addr constant [79 x i8] c"Bumptech.Glide.Load.Model.ByteArrayLoader+StreamFactory, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16546_to = private unnamed_addr constant [60 x i8] c"com/bumptech/glide/load/model/ByteArrayLoader$StreamFactory\00", align 16
+@.TypeMapEntry.16547_from = private unnamed_addr constant [65 x i8] c"Bumptech.Glide.Load.Model.ByteArrayLoader, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16548_to = private unnamed_addr constant [46 x i8] c"com/bumptech/glide/load/model/ByteArrayLoader\00", align 16
+@.TypeMapEntry.16549_from = private unnamed_addr constant [67 x i8] c"Bumptech.Glide.Load.Model.ByteBufferEncoder, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16550_to = private unnamed_addr constant [48 x i8] c"com/bumptech/glide/load/model/ByteBufferEncoder\00", align 16
+@.TypeMapEntry.16551_from = private unnamed_addr constant [78 x i8] c"Bumptech.Glide.Load.Model.ByteBufferFileLoader+Factory, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16552_to = private unnamed_addr constant [59 x i8] c"com/bumptech/glide/load/model/ByteBufferFileLoader$Factory\00", align 16
+@.TypeMapEntry.16553_from = private unnamed_addr constant [70 x i8] c"Bumptech.Glide.Load.Model.ByteBufferFileLoader, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16554_to = private unnamed_addr constant [51 x i8] c"com/bumptech/glide/load/model/ByteBufferFileLoader\00", align 16
+@.TypeMapEntry.16555_from = private unnamed_addr constant [76 x i8] c"Bumptech.Glide.Load.Model.DataUrlLoader+IDataDecoder, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16556_to = private unnamed_addr constant [56 x i8] c"com/bumptech/glide/load/model/DataUrlLoader$DataDecoder\00", align 16
+@.TypeMapEntry.16557_from = private unnamed_addr constant [83 x i8] c"Bumptech.Glide.Load.Model.DataUrlLoader+IDataDecoderInvoker, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16558_from = private unnamed_addr constant [77 x i8] c"Bumptech.Glide.Load.Model.DataUrlLoader+StreamFactory, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16559_to = private unnamed_addr constant [58 x i8] c"com/bumptech/glide/load/model/DataUrlLoader$StreamFactory\00", align 16
+@.TypeMapEntry.16560_from = private unnamed_addr constant [63 x i8] c"Bumptech.Glide.Load.Model.DataUrlLoader, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16561_to = private unnamed_addr constant [44 x i8] c"com/bumptech/glide/load/model/DataUrlLoader\00", align 16
+@.TypeMapEntry.16562_from = private unnamed_addr constant [70 x i8] c"Bumptech.Glide.Load.Model.DirectResourceLoader, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16563_to = private unnamed_addr constant [51 x i8] c"com/bumptech/glide/load/model/DirectResourceLoader\00", align 16
+@.TypeMapEntry.16564_from = private unnamed_addr constant [68 x i8] c"Bumptech.Glide.Load.Model.FileLoader+Factory, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16565_to = private unnamed_addr constant [49 x i8] c"com/bumptech/glide/load/model/FileLoader$Factory\00", align 16
+@.TypeMapEntry.16566_from = private unnamed_addr constant [82 x i8] c"Bumptech.Glide.Load.Model.FileLoader+FileDescriptorFactory, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16567_to = private unnamed_addr constant [63 x i8] c"com/bumptech/glide/load/model/FileLoader$FileDescriptorFactory\00", align 16
+@.TypeMapEntry.16568_from = private unnamed_addr constant [72 x i8] c"Bumptech.Glide.Load.Model.FileLoader+IFileOpener, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16569_to = private unnamed_addr constant [52 x i8] c"com/bumptech/glide/load/model/FileLoader$FileOpener\00", align 16
+@.TypeMapEntry.16570_from = private unnamed_addr constant [79 x i8] c"Bumptech.Glide.Load.Model.FileLoader+IFileOpenerInvoker, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16571_from = private unnamed_addr constant [74 x i8] c"Bumptech.Glide.Load.Model.FileLoader+StreamFactory, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16572_to = private unnamed_addr constant [55 x i8] c"com/bumptech/glide/load/model/FileLoader$StreamFactory\00", align 16
+@.TypeMapEntry.16573_from = private unnamed_addr constant [60 x i8] c"Bumptech.Glide.Load.Model.FileLoader, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16574_to = private unnamed_addr constant [41 x i8] c"com/bumptech/glide/load/model/FileLoader\00", align 16
+@.TypeMapEntry.16575_from = private unnamed_addr constant [58 x i8] c"Bumptech.Glide.Load.Model.GlideUrl, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16576_to = private unnamed_addr constant [39 x i8] c"com/bumptech/glide/load/model/GlideUrl\00", align 16
+@.TypeMapEntry.16577_from = private unnamed_addr constant [57 x i8] c"Bumptech.Glide.Load.Model.Headers, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16578_to = private unnamed_addr constant [52 x i8] c"mono/internal/com/bumptech/glide/load/model/Headers\00", align 16
+@.TypeMapEntry.16579_from = private unnamed_addr constant [63 x i8] c"Bumptech.Glide.Load.Model.HeadersConsts, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16580_from = private unnamed_addr constant [58 x i8] c"Bumptech.Glide.Load.Model.IHeaders, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16581_to = private unnamed_addr constant [38 x i8] c"com/bumptech/glide/load/model/Headers\00", align 16
+@.TypeMapEntry.16582_from = private unnamed_addr constant [65 x i8] c"Bumptech.Glide.Load.Model.IHeadersInvoker, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16583_from = private unnamed_addr constant [68 x i8] c"Bumptech.Glide.Load.Model.ILazyHeaderFactory, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16584_to = private unnamed_addr constant [48 x i8] c"com/bumptech/glide/load/model/LazyHeaderFactory\00", align 16
+@.TypeMapEntry.16585_from = private unnamed_addr constant [75 x i8] c"Bumptech.Glide.Load.Model.ILazyHeaderFactoryInvoker, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16586_from = private unnamed_addr constant [56 x i8] c"Bumptech.Glide.Load.Model.IModel, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16587_to = private unnamed_addr constant [36 x i8] c"com/bumptech/glide/load/model/Model\00", align 16
+@.TypeMapEntry.16588_from = private unnamed_addr constant [63 x i8] c"Bumptech.Glide.Load.Model.IModelInvoker, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16589_from = private unnamed_addr constant [62 x i8] c"Bumptech.Glide.Load.Model.IModelLoader, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16590_to = private unnamed_addr constant [42 x i8] c"com/bumptech/glide/load/model/ModelLoader\00", align 16
+@.TypeMapEntry.16591_from = private unnamed_addr constant [69 x i8] c"Bumptech.Glide.Load.Model.IModelLoaderFactory, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16592_to = private unnamed_addr constant [49 x i8] c"com/bumptech/glide/load/model/ModelLoaderFactory\00", align 16
+@.TypeMapEntry.16593_from = private unnamed_addr constant [76 x i8] c"Bumptech.Glide.Load.Model.IModelLoaderFactoryInvoker, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16594_from = private unnamed_addr constant [69 x i8] c"Bumptech.Glide.Load.Model.IModelLoaderInvoker, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16595_from = private unnamed_addr constant [69 x i8] c"Bumptech.Glide.Load.Model.LazyHeaders+Builder, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16596_to = private unnamed_addr constant [50 x i8] c"com/bumptech/glide/load/model/LazyHeaders$Builder\00", align 16
+@.TypeMapEntry.16597_from = private unnamed_addr constant [61 x i8] c"Bumptech.Glide.Load.Model.LazyHeaders, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16598_to = private unnamed_addr constant [42 x i8] c"com/bumptech/glide/load/model/LazyHeaders\00", align 16
+@.TypeMapEntry.16599_from = private unnamed_addr constant [78 x i8] c"Bumptech.Glide.Load.Model.MediaStoreFileLoader+Factory, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16600_to = private unnamed_addr constant [59 x i8] c"com/bumptech/glide/load/model/MediaStoreFileLoader$Factory\00", align 16
+@.TypeMapEntry.16601_from = private unnamed_addr constant [70 x i8] c"Bumptech.Glide.Load.Model.MediaStoreFileLoader, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16602_to = private unnamed_addr constant [51 x i8] c"com/bumptech/glide/load/model/MediaStoreFileLoader\00", align 16
+@.TypeMapEntry.16603_from = private unnamed_addr constant [60 x i8] c"Bumptech.Glide.Load.Model.ModelCache, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16604_to = private unnamed_addr constant [41 x i8] c"com/bumptech/glide/load/model/ModelCache\00", align 16
+@.TypeMapEntry.16605_from = private unnamed_addr constant [69 x i8] c"Bumptech.Glide.Load.Model.ModelLoaderLoadData, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16606_to = private unnamed_addr constant [51 x i8] c"com/bumptech/glide/load/model/ModelLoader$LoadData\00", align 16
+@.TypeMapEntry.16607_from = private unnamed_addr constant [69 x i8] c"Bumptech.Glide.Load.Model.ModelLoaderRegistry, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16608_to = private unnamed_addr constant [50 x i8] c"com/bumptech/glide/load/model/ModelLoaderRegistry\00", align 16
+@.TypeMapEntry.16609_from = private unnamed_addr constant [73 x i8] c"Bumptech.Glide.Load.Model.MultiModelLoaderFactory, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16610_to = private unnamed_addr constant [54 x i8] c"com/bumptech/glide/load/model/MultiModelLoaderFactory\00", align 16
+@.TypeMapEntry.16611_from = private unnamed_addr constant [91 x i8] c"Bumptech.Glide.Load.Model.ResourceLoader+AssetFileDescriptorFactory, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16612_to = private unnamed_addr constant [72 x i8] c"com/bumptech/glide/load/model/ResourceLoader$AssetFileDescriptorFactory\00", align 16
+@.TypeMapEntry.16613_from = private unnamed_addr constant [86 x i8] c"Bumptech.Glide.Load.Model.ResourceLoader+FileDescriptorFactory, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16614_to = private unnamed_addr constant [67 x i8] c"com/bumptech/glide/load/model/ResourceLoader$FileDescriptorFactory\00", align 16
+@.TypeMapEntry.16615_from = private unnamed_addr constant [78 x i8] c"Bumptech.Glide.Load.Model.ResourceLoader+StreamFactory, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16616_to = private unnamed_addr constant [59 x i8] c"com/bumptech/glide/load/model/ResourceLoader$StreamFactory\00", align 16
+@.TypeMapEntry.16617_from = private unnamed_addr constant [75 x i8] c"Bumptech.Glide.Load.Model.ResourceLoader+UriFactory, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16618_to = private unnamed_addr constant [56 x i8] c"com/bumptech/glide/load/model/ResourceLoader$UriFactory\00", align 16
+@.TypeMapEntry.16619_from = private unnamed_addr constant [64 x i8] c"Bumptech.Glide.Load.Model.ResourceLoader, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16620_to = private unnamed_addr constant [45 x i8] c"com/bumptech/glide/load/model/ResourceLoader\00", align 16
+@.TypeMapEntry.16621_from = private unnamed_addr constant [67 x i8] c"Bumptech.Glide.Load.Model.ResourceUriLoader, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16622_to = private unnamed_addr constant [48 x i8] c"com/bumptech/glide/load/model/ResourceUriLoader\00", align 16
+@.TypeMapEntry.16623_from = private unnamed_addr constant [75 x i8] c"Bumptech.Glide.Load.Model.Stream.BaseGlideUrlLoader, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16624_to = private unnamed_addr constant [56 x i8] c"com/bumptech/glide/load/model/stream/BaseGlideUrlLoader\00", align 16
+@.TypeMapEntry.16625_from = private unnamed_addr constant [82 x i8] c"Bumptech.Glide.Load.Model.Stream.BaseGlideUrlLoaderInvoker, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16626_from = private unnamed_addr constant [83 x i8] c"Bumptech.Glide.Load.Model.Stream.HttpGlideUrlLoader+Factory, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16627_to = private unnamed_addr constant [64 x i8] c"com/bumptech/glide/load/model/stream/HttpGlideUrlLoader$Factory\00", align 16
+@.TypeMapEntry.16628_from = private unnamed_addr constant [75 x i8] c"Bumptech.Glide.Load.Model.Stream.HttpGlideUrlLoader, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16629_to = private unnamed_addr constant [56 x i8] c"com/bumptech/glide/load/model/stream/HttpGlideUrlLoader\00", align 16
+@.TypeMapEntry.16630_from = private unnamed_addr constant [78 x i8] c"Bumptech.Glide.Load.Model.Stream.HttpUriLoader+Factory, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16631_to = private unnamed_addr constant [59 x i8] c"com/bumptech/glide/load/model/stream/HttpUriLoader$Factory\00", align 16
+@.TypeMapEntry.16632_from = private unnamed_addr constant [70 x i8] c"Bumptech.Glide.Load.Model.Stream.HttpUriLoader, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16633_to = private unnamed_addr constant [51 x i8] c"com/bumptech/glide/load/model/stream/HttpUriLoader\00", align 16
+@.TypeMapEntry.16634_from = private unnamed_addr constant [91 x i8] c"Bumptech.Glide.Load.Model.Stream.MediaStoreImageThumbLoader+Factory, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16635_to = private unnamed_addr constant [72 x i8] c"com/bumptech/glide/load/model/stream/MediaStoreImageThumbLoader$Factory\00", align 16
+@.TypeMapEntry.16636_from = private unnamed_addr constant [83 x i8] c"Bumptech.Glide.Load.Model.Stream.MediaStoreImageThumbLoader, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16637_to = private unnamed_addr constant [64 x i8] c"com/bumptech/glide/load/model/stream/MediaStoreImageThumbLoader\00", align 16
+@.TypeMapEntry.16638_from = private unnamed_addr constant [91 x i8] c"Bumptech.Glide.Load.Model.Stream.MediaStoreVideoThumbLoader+Factory, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16639_to = private unnamed_addr constant [72 x i8] c"com/bumptech/glide/load/model/stream/MediaStoreVideoThumbLoader$Factory\00", align 16
+@.TypeMapEntry.16640_from = private unnamed_addr constant [83 x i8] c"Bumptech.Glide.Load.Model.Stream.MediaStoreVideoThumbLoader, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16641_to = private unnamed_addr constant [64 x i8] c"com/bumptech/glide/load/model/stream/MediaStoreVideoThumbLoader\00", align 16
+@.TypeMapEntry.16642_from = private unnamed_addr constant [77 x i8] c"Bumptech.Glide.Load.Model.Stream.QMediaStoreUriLoader, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16643_to = private unnamed_addr constant [58 x i8] c"com/bumptech/glide/load/model/stream/QMediaStoreUriLoader\00", align 16
+@.TypeMapEntry.16644_from = private unnamed_addr constant [80 x i8] c"Bumptech.Glide.Load.Model.Stream.UrlLoader+StreamFactory, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16645_to = private unnamed_addr constant [61 x i8] c"com/bumptech/glide/load/model/stream/UrlLoader$StreamFactory\00", align 16
+@.TypeMapEntry.16646_from = private unnamed_addr constant [66 x i8] c"Bumptech.Glide.Load.Model.Stream.UrlLoader, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16647_to = private unnamed_addr constant [47 x i8] c"com/bumptech/glide/load/model/stream/UrlLoader\00", align 16
+@.TypeMapEntry.16648_from = private unnamed_addr constant [63 x i8] c"Bumptech.Glide.Load.Model.StreamEncoder, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16649_to = private unnamed_addr constant [44 x i8] c"com/bumptech/glide/load/model/StreamEncoder\00", align 16
+@.TypeMapEntry.16650_from = private unnamed_addr constant [89 x i8] c"Bumptech.Glide.Load.Model.StringLoader+AssetFileDescriptorFactory, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16651_to = private unnamed_addr constant [70 x i8] c"com/bumptech/glide/load/model/StringLoader$AssetFileDescriptorFactory\00", align 16
+@.TypeMapEntry.16652_from = private unnamed_addr constant [84 x i8] c"Bumptech.Glide.Load.Model.StringLoader+FileDescriptorFactory, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16653_to = private unnamed_addr constant [65 x i8] c"com/bumptech/glide/load/model/StringLoader$FileDescriptorFactory\00", align 16
+@.TypeMapEntry.16654_from = private unnamed_addr constant [76 x i8] c"Bumptech.Glide.Load.Model.StringLoader+StreamFactory, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16655_to = private unnamed_addr constant [57 x i8] c"com/bumptech/glide/load/model/StringLoader$StreamFactory\00", align 16
+@.TypeMapEntry.16656_from = private unnamed_addr constant [62 x i8] c"Bumptech.Glide.Load.Model.StringLoader, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16657_to = private unnamed_addr constant [43 x i8] c"com/bumptech/glide/load/model/StringLoader\00", align 16
+@.TypeMapEntry.16658_from = private unnamed_addr constant [73 x i8] c"Bumptech.Glide.Load.Model.UnitModelLoader+Factory, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16659_to = private unnamed_addr constant [54 x i8] c"com/bumptech/glide/load/model/UnitModelLoader$Factory\00", align 16
+@.TypeMapEntry.16660_from = private unnamed_addr constant [65 x i8] c"Bumptech.Glide.Load.Model.UnitModelLoader, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16661_to = private unnamed_addr constant [46 x i8] c"com/bumptech/glide/load/model/UnitModelLoader\00", align 16
+@.TypeMapEntry.16662_from = private unnamed_addr constant [86 x i8] c"Bumptech.Glide.Load.Model.UriLoader+AssetFileDescriptorFactory, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16663_to = private unnamed_addr constant [67 x i8] c"com/bumptech/glide/load/model/UriLoader$AssetFileDescriptorFactory\00", align 16
+@.TypeMapEntry.16664_from = private unnamed_addr constant [81 x i8] c"Bumptech.Glide.Load.Model.UriLoader+FileDescriptorFactory, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16665_to = private unnamed_addr constant [62 x i8] c"com/bumptech/glide/load/model/UriLoader$FileDescriptorFactory\00", align 16
+@.TypeMapEntry.16666_from = private unnamed_addr constant [83 x i8] c"Bumptech.Glide.Load.Model.UriLoader+ILocalUriFetcherFactory, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16667_to = private unnamed_addr constant [63 x i8] c"com/bumptech/glide/load/model/UriLoader$LocalUriFetcherFactory\00", align 16
+@.TypeMapEntry.16668_from = private unnamed_addr constant [90 x i8] c"Bumptech.Glide.Load.Model.UriLoader+ILocalUriFetcherFactoryInvoker, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16669_from = private unnamed_addr constant [73 x i8] c"Bumptech.Glide.Load.Model.UriLoader+StreamFactory, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16670_to = private unnamed_addr constant [54 x i8] c"com/bumptech/glide/load/model/UriLoader$StreamFactory\00", align 16
+@.TypeMapEntry.16671_from = private unnamed_addr constant [59 x i8] c"Bumptech.Glide.Load.Model.UriLoader, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16672_to = private unnamed_addr constant [40 x i8] c"com/bumptech/glide/load/model/UriLoader\00", align 16
+@.TypeMapEntry.16673_from = private unnamed_addr constant [76 x i8] c"Bumptech.Glide.Load.Model.UrlUriLoader+StreamFactory, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16674_to = private unnamed_addr constant [57 x i8] c"com/bumptech/glide/load/model/UrlUriLoader$StreamFactory\00", align 16
+@.TypeMapEntry.16675_from = private unnamed_addr constant [62 x i8] c"Bumptech.Glide.Load.Model.UrlUriLoader, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16676_to = private unnamed_addr constant [43 x i8] c"com/bumptech/glide/load/model/UrlUriLoader\00", align 16
+@.TypeMapEntry.16677_from = private unnamed_addr constant [63 x i8] c"Bumptech.Glide.Load.MultiTransformation, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16678_to = private unnamed_addr constant [44 x i8] c"com/bumptech/glide/load/MultiTransformation\00", align 16
+@.TypeMapEntry.16679_from = private unnamed_addr constant [67 x i8] c"Bumptech.Glide.Load.Option+ICacheKeyUpdater, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16680_to = private unnamed_addr constant [47 x i8] c"com/bumptech/glide/load/Option$CacheKeyUpdater\00", align 16
+@.TypeMapEntry.16681_from = private unnamed_addr constant [74 x i8] c"Bumptech.Glide.Load.Option+ICacheKeyUpdaterInvoker, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16682_from = private unnamed_addr constant [50 x i8] c"Bumptech.Glide.Load.Option, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16683_to = private unnamed_addr constant [31 x i8] c"com/bumptech/glide/load/Option\00", align 16
+@.TypeMapEntry.16684_from = private unnamed_addr constant [51 x i8] c"Bumptech.Glide.Load.Options, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16685_to = private unnamed_addr constant [32 x i8] c"com/bumptech/glide/load/Options\00", align 16
+@.TypeMapEntry.16686_from = private unnamed_addr constant [63 x i8] c"Bumptech.Glide.Load.PreferredColorSpace, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16687_to = private unnamed_addr constant [44 x i8] c"com/bumptech/glide/load/PreferredColorSpace\00", align 16
+@.TypeMapEntry.16688_from = private unnamed_addr constant [81 x i8] c"Bumptech.Glide.Load.Resource.Bitmap.BitmapDrawableDecoder, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16689_to = private unnamed_addr constant [62 x i8] c"com/bumptech/glide/load/resource/bitmap/BitmapDrawableDecoder\00", align 16
+@.TypeMapEntry.16690_from = private unnamed_addr constant [81 x i8] c"Bumptech.Glide.Load.Resource.Bitmap.BitmapDrawableEncoder, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16691_to = private unnamed_addr constant [62 x i8] c"com/bumptech/glide/load/resource/bitmap/BitmapDrawableEncoder\00", align 16
+@.TypeMapEntry.16692_from = private unnamed_addr constant [82 x i8] c"Bumptech.Glide.Load.Resource.Bitmap.BitmapDrawableResource, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16693_to = private unnamed_addr constant [63 x i8] c"com/bumptech/glide/load/resource/bitmap/BitmapDrawableResource\00", align 16
+@.TypeMapEntry.16694_from = private unnamed_addr constant [88 x i8] c"Bumptech.Glide.Load.Resource.Bitmap.BitmapDrawableTransformation, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16695_to = private unnamed_addr constant [69 x i8] c"com/bumptech/glide/load/resource/bitmap/BitmapDrawableTransformation\00", align 16
+@.TypeMapEntry.16696_from = private unnamed_addr constant [73 x i8] c"Bumptech.Glide.Load.Resource.Bitmap.BitmapEncoder, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16697_to = private unnamed_addr constant [54 x i8] c"com/bumptech/glide/load/resource/bitmap/BitmapEncoder\00", align 16
+@.TypeMapEntry.16698_from = private unnamed_addr constant [93 x i8] c"Bumptech.Glide.Load.Resource.Bitmap.BitmapImageDecoderResourceDecoder, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16699_to = private unnamed_addr constant [74 x i8] c"com/bumptech/glide/load/resource/bitmap/BitmapImageDecoderResourceDecoder\00", align 16
+@.TypeMapEntry.16700_from = private unnamed_addr constant [74 x i8] c"Bumptech.Glide.Load.Resource.Bitmap.BitmapResource, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16701_to = private unnamed_addr constant [55 x i8] c"com/bumptech/glide/load/resource/bitmap/BitmapResource\00", align 16
+@.TypeMapEntry.16702_from = private unnamed_addr constant [80 x i8] c"Bumptech.Glide.Load.Resource.Bitmap.BitmapTransformation, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16703_to = private unnamed_addr constant [61 x i8] c"com/bumptech/glide/load/resource/bitmap/BitmapTransformation\00", align 16
+@.TypeMapEntry.16704_from = private unnamed_addr constant [87 x i8] c"Bumptech.Glide.Load.Resource.Bitmap.BitmapTransformationInvoker, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16705_from = private unnamed_addr constant [83 x i8] c"Bumptech.Glide.Load.Resource.Bitmap.BitmapTransitionOptions, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16706_to = private unnamed_addr constant [64 x i8] c"com/bumptech/glide/load/resource/bitmap/BitmapTransitionOptions\00", align 16
+@.TypeMapEntry.16707_from = private unnamed_addr constant [83 x i8] c"Bumptech.Glide.Load.Resource.Bitmap.ByteBufferBitmapDecoder, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16708_to = private unnamed_addr constant [64 x i8] c"com/bumptech/glide/load/resource/bitmap/ByteBufferBitmapDecoder\00", align 16
+@.TypeMapEntry.16709_from = private unnamed_addr constant [103 x i8] c"Bumptech.Glide.Load.Resource.Bitmap.ByteBufferBitmapImageDecoderResourceDecoder, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16710_to = private unnamed_addr constant [84 x i8] c"com/bumptech/glide/load/resource/bitmap/ByteBufferBitmapImageDecoderResourceDecoder\00", align 16
+@.TypeMapEntry.16711_from = private unnamed_addr constant [70 x i8] c"Bumptech.Glide.Load.Resource.Bitmap.CenterCrop, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16712_to = private unnamed_addr constant [51 x i8] c"com/bumptech/glide/load/resource/bitmap/CenterCrop\00", align 16
+@.TypeMapEntry.16713_from = private unnamed_addr constant [72 x i8] c"Bumptech.Glide.Load.Resource.Bitmap.CenterInside, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16714_to = private unnamed_addr constant [53 x i8] c"com/bumptech/glide/load/resource/bitmap/CenterInside\00", align 16
+@.TypeMapEntry.16715_from = private unnamed_addr constant [70 x i8] c"Bumptech.Glide.Load.Resource.Bitmap.CircleCrop, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16716_to = private unnamed_addr constant [51 x i8] c"com/bumptech/glide/load/resource/bitmap/CircleCrop\00", align 16
+@.TypeMapEntry.16717_from = private unnamed_addr constant [84 x i8] c"Bumptech.Glide.Load.Resource.Bitmap.DefaultImageHeaderParser, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16718_to = private unnamed_addr constant [65 x i8] c"com/bumptech/glide/load/resource/bitmap/DefaultImageHeaderParser\00", align 16
+@.TypeMapEntry.16719_from = private unnamed_addr constant [97 x i8] c"Bumptech.Glide.Load.Resource.Bitmap.DownsampleStrategy+SampleSizeRounding, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16720_to = private unnamed_addr constant [78 x i8] c"com/bumptech/glide/load/resource/bitmap/DownsampleStrategy$SampleSizeRounding\00", align 16
+@.TypeMapEntry.16721_from = private unnamed_addr constant [78 x i8] c"Bumptech.Glide.Load.Resource.Bitmap.DownsampleStrategy, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16722_to = private unnamed_addr constant [59 x i8] c"com/bumptech/glide/load/resource/bitmap/DownsampleStrategy\00", align 16
+@.TypeMapEntry.16723_from = private unnamed_addr constant [85 x i8] c"Bumptech.Glide.Load.Resource.Bitmap.DownsampleStrategyInvoker, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16724_from = private unnamed_addr constant [88 x i8] c"Bumptech.Glide.Load.Resource.Bitmap.Downsampler+IDecodeCallbacks, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16725_to = private unnamed_addr constant [68 x i8] c"com/bumptech/glide/load/resource/bitmap/Downsampler$DecodeCallbacks\00", align 16
+@.TypeMapEntry.16726_from = private unnamed_addr constant [95 x i8] c"Bumptech.Glide.Load.Resource.Bitmap.Downsampler+IDecodeCallbacksInvoker, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16727_from = private unnamed_addr constant [71 x i8] c"Bumptech.Glide.Load.Resource.Bitmap.Downsampler, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16728_to = private unnamed_addr constant [52 x i8] c"com/bumptech/glide/load/resource/bitmap/Downsampler\00", align 16
+@.TypeMapEntry.16729_from = private unnamed_addr constant [82 x i8] c"Bumptech.Glide.Load.Resource.Bitmap.DrawableTransformation, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16730_to = private unnamed_addr constant [63 x i8] c"com/bumptech/glide/load/resource/bitmap/DrawableTransformation\00", align 16
+@.TypeMapEntry.16731_from = private unnamed_addr constant [90 x i8] c"Bumptech.Glide.Load.Resource.Bitmap.ExifInterfaceImageHeaderParser, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16732_to = private unnamed_addr constant [71 x i8] c"com/bumptech/glide/load/resource/bitmap/ExifInterfaceImageHeaderParser\00", align 16
+@.TypeMapEntry.16733_from = private unnamed_addr constant [69 x i8] c"Bumptech.Glide.Load.Resource.Bitmap.FitCenter, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16734_to = private unnamed_addr constant [50 x i8] c"com/bumptech/glide/load/resource/bitmap/FitCenter\00", align 16
+@.TypeMapEntry.16735_from = private unnamed_addr constant [82 x i8] c"Bumptech.Glide.Load.Resource.Bitmap.GranularRoundedCorners, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16736_to = private unnamed_addr constant [63 x i8] c"com/bumptech/glide/load/resource/bitmap/GranularRoundedCorners\00", align 16
+@.TypeMapEntry.16737_from = private unnamed_addr constant [79 x i8] c"Bumptech.Glide.Load.Resource.Bitmap.HardwareConfigState, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16738_to = private unnamed_addr constant [60 x i8] c"com/bumptech/glide/load/resource/bitmap/HardwareConfigState\00", align 16
+@.TypeMapEntry.16739_from = private unnamed_addr constant [104 x i8] c"Bumptech.Glide.Load.Resource.Bitmap.InputStreamBitmapImageDecoderResourceDecoder, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16740_to = private unnamed_addr constant [85 x i8] c"com/bumptech/glide/load/resource/bitmap/InputStreamBitmapImageDecoderResourceDecoder\00", align 16
+@.TypeMapEntry.16741_from = private unnamed_addr constant [86 x i8] c"Bumptech.Glide.Load.Resource.Bitmap.LazyBitmapDrawableResource, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16742_to = private unnamed_addr constant [67 x i8] c"com/bumptech/glide/load/resource/bitmap/LazyBitmapDrawableResource\00", align 16
+@.TypeMapEntry.16743_from = private unnamed_addr constant [93 x i8] c"Bumptech.Glide.Load.Resource.Bitmap.ParcelFileDescriptorBitmapDecoder, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16744_to = private unnamed_addr constant [74 x i8] c"com/bumptech/glide/load/resource/bitmap/ParcelFileDescriptorBitmapDecoder\00", align 16
+@.TypeMapEntry.16745_from = private unnamed_addr constant [89 x i8] c"Bumptech.Glide.Load.Resource.Bitmap.RecyclableBufferedInputStream, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16746_to = private unnamed_addr constant [70 x i8] c"com/bumptech/glide/load/resource/bitmap/RecyclableBufferedInputStream\00", align 16
+@.TypeMapEntry.16747_from = private unnamed_addr constant [81 x i8] c"Bumptech.Glide.Load.Resource.Bitmap.ResourceBitmapDecoder, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16748_to = private unnamed_addr constant [62 x i8] c"com/bumptech/glide/load/resource/bitmap/ResourceBitmapDecoder\00", align 16
+@.TypeMapEntry.16749_from = private unnamed_addr constant [66 x i8] c"Bumptech.Glide.Load.Resource.Bitmap.Rotate, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16750_to = private unnamed_addr constant [47 x i8] c"com/bumptech/glide/load/resource/bitmap/Rotate\00", align 16
+@.TypeMapEntry.16751_from = private unnamed_addr constant [74 x i8] c"Bumptech.Glide.Load.Resource.Bitmap.RoundedCorners, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16752_to = private unnamed_addr constant [55 x i8] c"com/bumptech/glide/load/resource/bitmap/RoundedCorners\00", align 16
+@.TypeMapEntry.16753_from = private unnamed_addr constant [79 x i8] c"Bumptech.Glide.Load.Resource.Bitmap.StreamBitmapDecoder, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16754_to = private unnamed_addr constant [60 x i8] c"com/bumptech/glide/load/resource/bitmap/StreamBitmapDecoder\00", align 16
+@.TypeMapEntry.16755_from = private unnamed_addr constant [79 x i8] c"Bumptech.Glide.Load.Resource.Bitmap.TransformationUtils, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16756_to = private unnamed_addr constant [60 x i8] c"com/bumptech/glide/load/resource/bitmap/TransformationUtils\00", align 16
+@.TypeMapEntry.16757_from = private unnamed_addr constant [77 x i8] c"Bumptech.Glide.Load.Resource.Bitmap.UnitBitmapDecoder, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16758_to = private unnamed_addr constant [58 x i8] c"com/bumptech/glide/load/resource/bitmap/UnitBitmapDecoder\00", align 16
+@.TypeMapEntry.16759_from = private unnamed_addr constant [78 x i8] c"Bumptech.Glide.Load.Resource.Bitmap.VideoBitmapDecoder, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16760_to = private unnamed_addr constant [59 x i8] c"com/bumptech/glide/load/resource/bitmap/VideoBitmapDecoder\00", align 16
+@.TypeMapEntry.16761_from = private unnamed_addr constant [72 x i8] c"Bumptech.Glide.Load.Resource.Bitmap.VideoDecoder, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16762_to = private unnamed_addr constant [53 x i8] c"com/bumptech/glide/load/resource/bitmap/VideoDecoder\00", align 16
+@.TypeMapEntry.16763_from = private unnamed_addr constant [85 x i8] c"Bumptech.Glide.Load.Resource.Bytes.ByteBufferRewinder+Factory, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16764_to = private unnamed_addr constant [66 x i8] c"com/bumptech/glide/load/resource/bytes/ByteBufferRewinder$Factory\00", align 16
+@.TypeMapEntry.16765_from = private unnamed_addr constant [77 x i8] c"Bumptech.Glide.Load.Resource.Bytes.ByteBufferRewinder, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16766_to = private unnamed_addr constant [58 x i8] c"com/bumptech/glide/load/resource/bytes/ByteBufferRewinder\00", align 16
+@.TypeMapEntry.16767_from = private unnamed_addr constant [72 x i8] c"Bumptech.Glide.Load.Resource.Bytes.BytesResource, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16768_to = private unnamed_addr constant [53 x i8] c"com/bumptech/glide/load/resource/bytes/BytesResource\00", align 16
+@.TypeMapEntry.16769_from = private unnamed_addr constant [83 x i8] c"Bumptech.Glide.Load.Resource.DefaultOnHeaderDecodedListener, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16770_to = private unnamed_addr constant [64 x i8] c"com/bumptech/glide/load/resource/DefaultOnHeaderDecodedListener\00", align 16
+@.TypeMapEntry.16771_from = private unnamed_addr constant [82 x i8] c"Bumptech.Glide.Load.Resource.Drawable.AnimatedImageDecoder, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16772_to = private unnamed_addr constant [63 x i8] c"com/bumptech/glide/load/resource/drawable/AnimatedImageDecoder\00", align 16
+@.TypeMapEntry.16773_from = private unnamed_addr constant [81 x i8] c"Bumptech.Glide.Load.Resource.Drawable.AnimatedWebpDecoder, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16774_to = private unnamed_addr constant [62 x i8] c"com/bumptech/glide/load/resource/drawable/AnimatedWebpDecoder\00", align 16
+@.TypeMapEntry.16775_from = private unnamed_addr constant [83 x i8] c"Bumptech.Glide.Load.Resource.Drawable.DrawableDecoderCompat, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16776_to = private unnamed_addr constant [64 x i8] c"com/bumptech/glide/load/resource/drawable/DrawableDecoderCompat\00", align 16
+@.TypeMapEntry.16777_from = private unnamed_addr constant [78 x i8] c"Bumptech.Glide.Load.Resource.Drawable.DrawableResource, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16778_to = private unnamed_addr constant [59 x i8] c"com/bumptech/glide/load/resource/drawable/DrawableResource\00", align 16
+@.TypeMapEntry.16779_from = private unnamed_addr constant [85 x i8] c"Bumptech.Glide.Load.Resource.Drawable.DrawableResourceInvoker, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16780_from = private unnamed_addr constant [87 x i8] c"Bumptech.Glide.Load.Resource.Drawable.DrawableTransitionOptions, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16781_to = private unnamed_addr constant [68 x i8] c"com/bumptech/glide/load/resource/drawable/DrawableTransitionOptions\00", align 16
+@.TypeMapEntry.16782_from = private unnamed_addr constant [85 x i8] c"Bumptech.Glide.Load.Resource.Drawable.ResourceDrawableDecoder, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16783_to = private unnamed_addr constant [66 x i8] c"com/bumptech/glide/load/resource/drawable/ResourceDrawableDecoder\00", align 16
+@.TypeMapEntry.16784_from = private unnamed_addr constant [81 x i8] c"Bumptech.Glide.Load.Resource.Drawable.UnitDrawableDecoder, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16785_to = private unnamed_addr constant [62 x i8] c"com/bumptech/glide/load/resource/drawable/UnitDrawableDecoder\00", align 16
+@.TypeMapEntry.16786_from = private unnamed_addr constant [69 x i8] c"Bumptech.Glide.Load.Resource.File.FileDecoder, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16787_to = private unnamed_addr constant [50 x i8] c"com/bumptech/glide/load/resource/file/FileDecoder\00", align 16
+@.TypeMapEntry.16788_from = private unnamed_addr constant [70 x i8] c"Bumptech.Glide.Load.Resource.File.FileResource, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16789_to = private unnamed_addr constant [51 x i8] c"com/bumptech/glide/load/resource/file/FileResource\00", align 16
+@.TypeMapEntry.16790_from = private unnamed_addr constant [77 x i8] c"Bumptech.Glide.Load.Resource.Gif.ByteBufferGifDecoder, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16791_to = private unnamed_addr constant [58 x i8] c"com/bumptech/glide/load/resource/gif/ByteBufferGifDecoder\00", align 16
+@.TypeMapEntry.16792_from = private unnamed_addr constant [74 x i8] c"Bumptech.Glide.Load.Resource.Gif.GifBitmapProvider, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16793_to = private unnamed_addr constant [55 x i8] c"com/bumptech/glide/load/resource/gif/GifBitmapProvider\00", align 16
+@.TypeMapEntry.16794_from = private unnamed_addr constant [68 x i8] c"Bumptech.Glide.Load.Resource.Gif.GifDrawable, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16795_to = private unnamed_addr constant [49 x i8] c"com/bumptech/glide/load/resource/gif/GifDrawable\00", align 16
+@.TypeMapEntry.16796_from = private unnamed_addr constant [75 x i8] c"Bumptech.Glide.Load.Resource.Gif.GifDrawableEncoder, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16797_to = private unnamed_addr constant [56 x i8] c"com/bumptech/glide/load/resource/gif/GifDrawableEncoder\00", align 16
+@.TypeMapEntry.16798_from = private unnamed_addr constant [76 x i8] c"Bumptech.Glide.Load.Resource.Gif.GifDrawableResource, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16799_to = private unnamed_addr constant [57 x i8] c"com/bumptech/glide/load/resource/gif/GifDrawableResource\00", align 16
+@.TypeMapEntry.16800_from = private unnamed_addr constant [82 x i8] c"Bumptech.Glide.Load.Resource.Gif.GifDrawableTransformation, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16801_to = private unnamed_addr constant [63 x i8] c"com/bumptech/glide/load/resource/gif/GifDrawableTransformation\00", align 16
+@.TypeMapEntry.16802_from = private unnamed_addr constant [80 x i8] c"Bumptech.Glide.Load.Resource.Gif.GifFrameResourceDecoder, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16803_to = private unnamed_addr constant [61 x i8] c"com/bumptech/glide/load/resource/gif/GifFrameResourceDecoder\00", align 16
+@.TypeMapEntry.16804_from = private unnamed_addr constant [67 x i8] c"Bumptech.Glide.Load.Resource.Gif.GifOptions, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16805_to = private unnamed_addr constant [48 x i8] c"com/bumptech/glide/load/resource/gif/GifOptions\00", align 16
+@.TypeMapEntry.16806_from = private unnamed_addr constant [73 x i8] c"Bumptech.Glide.Load.Resource.Gif.StreamGifDecoder, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16807_to = private unnamed_addr constant [54 x i8] c"com/bumptech/glide/load/resource/gif/StreamGifDecoder\00", align 16
+@.TypeMapEntry.16808_from = private unnamed_addr constant [67 x i8] c"Bumptech.Glide.Load.Resource.SimpleResource, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16809_to = private unnamed_addr constant [48 x i8] c"com/bumptech/glide/load/resource/SimpleResource\00", align 16
+@.TypeMapEntry.16810_from = private unnamed_addr constant [84 x i8] c"Bumptech.Glide.Load.Resource.Transcode.BitmapBytesTranscoder, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16811_to = private unnamed_addr constant [65 x i8] c"com/bumptech/glide/load/resource/transcode/BitmapBytesTranscoder\00", align 16
+@.TypeMapEntry.16812_from = private unnamed_addr constant [87 x i8] c"Bumptech.Glide.Load.Resource.Transcode.BitmapDrawableTranscoder, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16813_to = private unnamed_addr constant [68 x i8] c"com/bumptech/glide/load/resource/transcode/BitmapDrawableTranscoder\00", align 16
+@.TypeMapEntry.16814_from = private unnamed_addr constant [86 x i8] c"Bumptech.Glide.Load.Resource.Transcode.DrawableBytesTranscoder, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16815_to = private unnamed_addr constant [67 x i8] c"com/bumptech/glide/load/resource/transcode/DrawableBytesTranscoder\00", align 16
+@.TypeMapEntry.16816_from = private unnamed_addr constant [89 x i8] c"Bumptech.Glide.Load.Resource.Transcode.GifDrawableBytesTranscoder, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16817_to = private unnamed_addr constant [70 x i8] c"com/bumptech/glide/load/resource/transcode/GifDrawableBytesTranscoder\00", align 16
+@.TypeMapEntry.16818_from = private unnamed_addr constant [82 x i8] c"Bumptech.Glide.Load.Resource.Transcode.IResourceTranscoder, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16819_to = private unnamed_addr constant [62 x i8] c"com/bumptech/glide/load/resource/transcode/ResourceTranscoder\00", align 16
+@.TypeMapEntry.16820_from = private unnamed_addr constant [89 x i8] c"Bumptech.Glide.Load.Resource.Transcode.IResourceTranscoderInvoker, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16821_from = private unnamed_addr constant [81 x i8] c"Bumptech.Glide.Load.Resource.Transcode.TranscoderRegistry, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16822_to = private unnamed_addr constant [62 x i8] c"com/bumptech/glide/load/resource/transcode/TranscoderRegistry\00", align 16
+@.TypeMapEntry.16823_from = private unnamed_addr constant [77 x i8] c"Bumptech.Glide.Load.Resource.Transcode.UnitTranscoder, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16824_to = private unnamed_addr constant [58 x i8] c"com/bumptech/glide/load/resource/transcode/UnitTranscoder\00", align 16
+@.TypeMapEntry.16825_from = private unnamed_addr constant [71 x i8] c"Bumptech.Glide.Load.Resource.UnitTransformation, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16826_to = private unnamed_addr constant [52 x i8] c"com/bumptech/glide/load/resource/UnitTransformation\00", align 16
+@.TypeMapEntry.16827_from = private unnamed_addr constant [80 x i8] c"Bumptech.Glide.Manager.DefaultConnectivityMonitorFactory, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16828_to = private unnamed_addr constant [61 x i8] c"com/bumptech/glide/manager/DefaultConnectivityMonitorFactory\00", align 16
+@.TypeMapEntry.16829_from = private unnamed_addr constant [67 x i8] c"Bumptech.Glide.Manager.IConnectivityMonitor, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16830_to = private unnamed_addr constant [47 x i8] c"com/bumptech/glide/manager/ConnectivityMonitor\00", align 16
+@.TypeMapEntry.16831_from = private unnamed_addr constant [87 x i8] c"Bumptech.Glide.Manager.IConnectivityMonitorConnectivityListener, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16832_to = private unnamed_addr constant [68 x i8] c"com/bumptech/glide/manager/ConnectivityMonitor$ConnectivityListener\00", align 16
+@.TypeMapEntry.16833_from = private unnamed_addr constant [98 x i8] c"Bumptech.Glide.Manager.IConnectivityMonitorConnectivityListenerImplementor, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16834_to = private unnamed_addr constant [84 x i8] c"mono/com/bumptech/glide/manager/ConnectivityMonitor_ConnectivityListenerImplementor\00", align 16
+@.TypeMapEntry.16835_from = private unnamed_addr constant [94 x i8] c"Bumptech.Glide.Manager.IConnectivityMonitorConnectivityListenerInvoker, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16836_from = private unnamed_addr constant [74 x i8] c"Bumptech.Glide.Manager.IConnectivityMonitorFactory, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16837_to = private unnamed_addr constant [54 x i8] c"com/bumptech/glide/manager/ConnectivityMonitorFactory\00", align 16
+@.TypeMapEntry.16838_from = private unnamed_addr constant [81 x i8] c"Bumptech.Glide.Manager.IConnectivityMonitorFactoryInvoker, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16839_from = private unnamed_addr constant [74 x i8] c"Bumptech.Glide.Manager.IConnectivityMonitorInvoker, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16840_from = private unnamed_addr constant [57 x i8] c"Bumptech.Glide.Manager.ILifecycle, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16841_to = private unnamed_addr constant [37 x i8] c"com/bumptech/glide/manager/Lifecycle\00", align 16
+@.TypeMapEntry.16842_from = private unnamed_addr constant [64 x i8] c"Bumptech.Glide.Manager.ILifecycleInvoker, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16843_from = private unnamed_addr constant [65 x i8] c"Bumptech.Glide.Manager.ILifecycleListener, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16844_to = private unnamed_addr constant [45 x i8] c"com/bumptech/glide/manager/LifecycleListener\00", align 16
+@.TypeMapEntry.16845_from = private unnamed_addr constant [76 x i8] c"Bumptech.Glide.Manager.ILifecycleListenerImplementor, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16846_to = private unnamed_addr constant [61 x i8] c"mono/com/bumptech/glide/manager/LifecycleListenerImplementor\00", align 16
+@.TypeMapEntry.16847_from = private unnamed_addr constant [72 x i8] c"Bumptech.Glide.Manager.ILifecycleListenerInvoker, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16848_from = private unnamed_addr constant [70 x i8] c"Bumptech.Glide.Manager.IRequestManagerTreeNode, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16849_to = private unnamed_addr constant [50 x i8] c"com/bumptech/glide/manager/RequestManagerTreeNode\00", align 16
+@.TypeMapEntry.16850_from = private unnamed_addr constant [77 x i8] c"Bumptech.Glide.Manager.IRequestManagerTreeNodeInvoker, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16851_from = private unnamed_addr constant [69 x i8] c"Bumptech.Glide.Manager.RequestManagerFragment, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16852_to = private unnamed_addr constant [50 x i8] c"com/bumptech/glide/manager/RequestManagerFragment\00", align 16
+@.TypeMapEntry.16853_from = private unnamed_addr constant [93 x i8] c"Bumptech.Glide.Manager.RequestManagerRetriever+IRequestManagerFactory, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16854_to = private unnamed_addr constant [73 x i8] c"com/bumptech/glide/manager/RequestManagerRetriever$RequestManagerFactory\00", align 16
+@.TypeMapEntry.16855_from = private unnamed_addr constant [100 x i8] c"Bumptech.Glide.Manager.RequestManagerRetriever+IRequestManagerFactoryInvoker, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16856_from = private unnamed_addr constant [70 x i8] c"Bumptech.Glide.Manager.RequestManagerRetriever, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16857_to = private unnamed_addr constant [51 x i8] c"com/bumptech/glide/manager/RequestManagerRetriever\00", align 16
+@.TypeMapEntry.16858_from = private unnamed_addr constant [61 x i8] c"Bumptech.Glide.Manager.RequestTracker, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16859_to = private unnamed_addr constant [42 x i8] c"com/bumptech/glide/manager/RequestTracker\00", align 16
+@.TypeMapEntry.16860_from = private unnamed_addr constant [76 x i8] c"Bumptech.Glide.Manager.SupportRequestManagerFragment, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16861_to = private unnamed_addr constant [57 x i8] c"com/bumptech/glide/manager/SupportRequestManagerFragment\00", align 16
+@.TypeMapEntry.16862_from = private unnamed_addr constant [60 x i8] c"Bumptech.Glide.Manager.TargetTracker, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16863_to = private unnamed_addr constant [41 x i8] c"com/bumptech/glide/manager/TargetTracker\00", align 16
+@.TypeMapEntry.16864_from = private unnamed_addr constant [53 x i8] c"Bumptech.Glide.MemoryCategory, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16865_to = private unnamed_addr constant [34 x i8] c"com/bumptech/glide/MemoryCategory\00", align 16
+@.TypeMapEntry.16866_from = private unnamed_addr constant [60 x i8] c"Bumptech.Glide.Module.AppGlideModule, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16867_to = private unnamed_addr constant [41 x i8] c"com/bumptech/glide/module/AppGlideModule\00", align 16
+@.TypeMapEntry.16868_from = private unnamed_addr constant [67 x i8] c"Bumptech.Glide.Module.AppGlideModuleInvoker, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16869_from = private unnamed_addr constant [61 x i8] c"Bumptech.Glide.Module.IAppliesOptions, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16870_to = private unnamed_addr constant [41 x i8] c"com/bumptech/glide/module/AppliesOptions\00", align 16
+@.TypeMapEntry.16871_from = private unnamed_addr constant [68 x i8] c"Bumptech.Glide.Module.IAppliesOptionsInvoker, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16872_from = private unnamed_addr constant [58 x i8] c"Bumptech.Glide.Module.IGlideModule, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16873_to = private unnamed_addr constant [38 x i8] c"com/bumptech/glide/module/GlideModule\00", align 16
+@.TypeMapEntry.16874_from = private unnamed_addr constant [65 x i8] c"Bumptech.Glide.Module.IGlideModuleInvoker, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16875_from = private unnamed_addr constant [66 x i8] c"Bumptech.Glide.Module.IRegistersComponents, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16876_to = private unnamed_addr constant [46 x i8] c"com/bumptech/glide/module/RegistersComponents\00", align 16
+@.TypeMapEntry.16877_from = private unnamed_addr constant [73 x i8] c"Bumptech.Glide.Module.IRegistersComponentsInvoker, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16878_from = private unnamed_addr constant [64 x i8] c"Bumptech.Glide.Module.LibraryGlideModule, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16879_to = private unnamed_addr constant [45 x i8] c"com/bumptech/glide/module/LibraryGlideModule\00", align 16
+@.TypeMapEntry.16880_from = private unnamed_addr constant [71 x i8] c"Bumptech.Glide.Module.LibraryGlideModuleInvoker, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16881_from = private unnamed_addr constant [60 x i8] c"Bumptech.Glide.Module.ManifestParser, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16882_to = private unnamed_addr constant [41 x i8] c"com/bumptech/glide/module/ManifestParser\00", align 16
+@.TypeMapEntry.16883_from = private unnamed_addr constant [47 x i8] c"Bumptech.Glide.Priority, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16884_to = private unnamed_addr constant [28 x i8] c"com/bumptech/glide/Priority\00", align 16
+@.TypeMapEntry.16885_from = private unnamed_addr constant [63 x i8] c"Bumptech.Glide.Provider.EncoderRegistry, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16886_to = private unnamed_addr constant [44 x i8] c"com/bumptech/glide/provider/EncoderRegistry\00", align 16
+@.TypeMapEntry.16887_from = private unnamed_addr constant [73 x i8] c"Bumptech.Glide.Provider.ImageHeaderParserRegistry, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16888_to = private unnamed_addr constant [54 x i8] c"com/bumptech/glide/provider/ImageHeaderParserRegistry\00", align 16
+@.TypeMapEntry.16889_from = private unnamed_addr constant [61 x i8] c"Bumptech.Glide.Provider.LoadPathCache, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16890_to = private unnamed_addr constant [42 x i8] c"com/bumptech/glide/provider/LoadPathCache\00", align 16
+@.TypeMapEntry.16891_from = private unnamed_addr constant [73 x i8] c"Bumptech.Glide.Provider.ModelToResourceClassCache, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16892_to = private unnamed_addr constant [54 x i8] c"com/bumptech/glide/provider/ModelToResourceClassCache\00", align 16
+@.TypeMapEntry.16893_from = private unnamed_addr constant [71 x i8] c"Bumptech.Glide.Provider.ResourceDecoderRegistry, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16894_to = private unnamed_addr constant [52 x i8] c"com/bumptech/glide/provider/ResourceDecoderRegistry\00", align 16
+@.TypeMapEntry.16895_from = private unnamed_addr constant [71 x i8] c"Bumptech.Glide.Provider.ResourceEncoderRegistry, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16896_to = private unnamed_addr constant [52 x i8] c"com/bumptech/glide/provider/ResourceEncoderRegistry\00", align 16
+@.TypeMapEntry.16897_from = private unnamed_addr constant [73 x i8] c"Bumptech.Glide.Registry+MissingComponentException, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16898_to = private unnamed_addr constant [54 x i8] c"com/bumptech/glide/Registry$MissingComponentException\00", align 16
+@.TypeMapEntry.16899_from = private unnamed_addr constant [76 x i8] c"Bumptech.Glide.Registry+NoImageHeaderParserException, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16900_to = private unnamed_addr constant [57 x i8] c"com/bumptech/glide/Registry$NoImageHeaderParserException\00", align 16
+@.TypeMapEntry.16901_from = private unnamed_addr constant [79 x i8] c"Bumptech.Glide.Registry+NoModelLoaderAvailableException, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16902_to = private unnamed_addr constant [60 x i8] c"com/bumptech/glide/Registry$NoModelLoaderAvailableException\00", align 16
+@.TypeMapEntry.16903_from = private unnamed_addr constant [81 x i8] c"Bumptech.Glide.Registry+NoResultEncoderAvailableException, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16904_to = private unnamed_addr constant [62 x i8] c"com/bumptech/glide/Registry$NoResultEncoderAvailableException\00", align 16
+@.TypeMapEntry.16905_from = private unnamed_addr constant [81 x i8] c"Bumptech.Glide.Registry+NoSourceEncoderAvailableException, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16906_to = private unnamed_addr constant [62 x i8] c"com/bumptech/glide/Registry$NoSourceEncoderAvailableException\00", align 16
+@.TypeMapEntry.16907_from = private unnamed_addr constant [47 x i8] c"Bumptech.Glide.Registry, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16908_to = private unnamed_addr constant [28 x i8] c"com/bumptech/glide/Registry\00", align 16
+@.TypeMapEntry.16909_from = private unnamed_addr constant [65 x i8] c"Bumptech.Glide.Request.BaseRequestOptions, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16910_to = private unnamed_addr constant [46 x i8] c"com/bumptech/glide/request/BaseRequestOptions\00", align 16
+@.TypeMapEntry.16911_from = private unnamed_addr constant [72 x i8] c"Bumptech.Glide.Request.BaseRequestOptionsInvoker, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16912_from = private unnamed_addr constant [70 x i8] c"Bumptech.Glide.Request.ErrorRequestCoordinator, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16913_to = private unnamed_addr constant [51 x i8] c"com/bumptech/glide/request/ErrorRequestCoordinator\00", align 16
+@.TypeMapEntry.16914_from = private unnamed_addr constant [60 x i8] c"Bumptech.Glide.Request.IFutureTarget, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16915_to = private unnamed_addr constant [40 x i8] c"com/bumptech/glide/request/FutureTarget\00", align 16
+@.TypeMapEntry.16916_from = private unnamed_addr constant [67 x i8] c"Bumptech.Glide.Request.IFutureTargetInvoker, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16917_from = private unnamed_addr constant [55 x i8] c"Bumptech.Glide.Request.IRequest, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16918_to = private unnamed_addr constant [35 x i8] c"com/bumptech/glide/request/Request\00", align 16
+@.TypeMapEntry.16919_from = private unnamed_addr constant [66 x i8] c"Bumptech.Glide.Request.IRequestCoordinator, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16920_to = private unnamed_addr constant [46 x i8] c"com/bumptech/glide/request/RequestCoordinator\00", align 16
+@.TypeMapEntry.16921_from = private unnamed_addr constant [73 x i8] c"Bumptech.Glide.Request.IRequestCoordinatorInvoker, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16922_from = private unnamed_addr constant [62 x i8] c"Bumptech.Glide.Request.IRequestInvoker, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16923_from = private unnamed_addr constant [63 x i8] c"Bumptech.Glide.Request.IRequestListener, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16924_to = private unnamed_addr constant [43 x i8] c"com/bumptech/glide/request/RequestListener\00", align 16
+@.TypeMapEntry.16925_from = private unnamed_addr constant [74 x i8] c"Bumptech.Glide.Request.IRequestListenerImplementor, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16926_to = private unnamed_addr constant [59 x i8] c"mono/com/bumptech/glide/request/RequestListenerImplementor\00", align 16
+@.TypeMapEntry.16927_from = private unnamed_addr constant [70 x i8] c"Bumptech.Glide.Request.IRequestListenerInvoker, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16928_from = private unnamed_addr constant [64 x i8] c"Bumptech.Glide.Request.IResourceCallback, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16929_to = private unnamed_addr constant [44 x i8] c"com/bumptech/glide/request/ResourceCallback\00", align 16
+@.TypeMapEntry.16930_from = private unnamed_addr constant [71 x i8] c"Bumptech.Glide.Request.IResourceCallbackInvoker, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16931_from = private unnamed_addr constant [77 x i8] c"Bumptech.Glide.Request.RequestCoordinatorRequestState, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16932_to = private unnamed_addr constant [59 x i8] c"com/bumptech/glide/request/RequestCoordinator$RequestState\00", align 16
+@.TypeMapEntry.16933_from = private unnamed_addr constant [66 x i8] c"Bumptech.Glide.Request.RequestFutureTarget, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16934_to = private unnamed_addr constant [47 x i8] c"com/bumptech/glide/request/RequestFutureTarget\00", align 16
+@.TypeMapEntry.16935_from = private unnamed_addr constant [61 x i8] c"Bumptech.Glide.Request.RequestOptions, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16936_to = private unnamed_addr constant [42 x i8] c"com/bumptech/glide/request/RequestOptions\00", align 16
+@.TypeMapEntry.16937_from = private unnamed_addr constant [60 x i8] c"Bumptech.Glide.Request.SingleRequest, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16938_to = private unnamed_addr constant [41 x i8] c"com/bumptech/glide/request/SingleRequest\00", align 16
+@.TypeMapEntry.16939_from = private unnamed_addr constant [69 x i8] c"Bumptech.Glide.Request.Target.AppWidgetTarget, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16940_to = private unnamed_addr constant [50 x i8] c"com/bumptech/glide/request/target/AppWidgetTarget\00", align 16
+@.TypeMapEntry.16941_from = private unnamed_addr constant [64 x i8] c"Bumptech.Glide.Request.Target.BaseTarget, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16942_to = private unnamed_addr constant [45 x i8] c"com/bumptech/glide/request/target/BaseTarget\00", align 16
+@.TypeMapEntry.16943_from = private unnamed_addr constant [71 x i8] c"Bumptech.Glide.Request.Target.BaseTargetInvoker, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16944_from = private unnamed_addr constant [75 x i8] c"Bumptech.Glide.Request.Target.BitmapImageViewTarget, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16945_to = private unnamed_addr constant [56 x i8] c"com/bumptech/glide/request/target/BitmapImageViewTarget\00", align 16
+@.TypeMapEntry.16946_from = private unnamed_addr constant [84 x i8] c"Bumptech.Glide.Request.Target.BitmapThumbnailImageViewTarget, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16947_to = private unnamed_addr constant [65 x i8] c"com/bumptech/glide/request/target/BitmapThumbnailImageViewTarget\00", align 16
+@.TypeMapEntry.16948_from = private unnamed_addr constant [66 x i8] c"Bumptech.Glide.Request.Target.CustomTarget, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16949_to = private unnamed_addr constant [47 x i8] c"com/bumptech/glide/request/target/CustomTarget\00", align 16
+@.TypeMapEntry.16950_from = private unnamed_addr constant [73 x i8] c"Bumptech.Glide.Request.Target.CustomTargetInvoker, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16951_from = private unnamed_addr constant [70 x i8] c"Bumptech.Glide.Request.Target.CustomViewTarget, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16952_to = private unnamed_addr constant [51 x i8] c"com/bumptech/glide/request/target/CustomViewTarget\00", align 16
+@.TypeMapEntry.16953_from = private unnamed_addr constant [77 x i8] c"Bumptech.Glide.Request.Target.CustomViewTargetInvoker, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16954_from = private unnamed_addr constant [77 x i8] c"Bumptech.Glide.Request.Target.DrawableImageViewTarget, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16955_to = private unnamed_addr constant [58 x i8] c"com/bumptech/glide/request/target/DrawableImageViewTarget\00", align 16
+@.TypeMapEntry.16956_from = private unnamed_addr constant [86 x i8] c"Bumptech.Glide.Request.Target.DrawableThumbnailImageViewTarget, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16957_to = private unnamed_addr constant [67 x i8] c"com/bumptech/glide/request/target/DrawableThumbnailImageViewTarget\00", align 16
+@.TypeMapEntry.16958_from = private unnamed_addr constant [71 x i8] c"Bumptech.Glide.Request.Target.FixedSizeDrawable, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16959_to = private unnamed_addr constant [52 x i8] c"com/bumptech/glide/request/target/FixedSizeDrawable\00", align 16
+@.TypeMapEntry.16960_from = private unnamed_addr constant [72 x i8] c"Bumptech.Glide.Request.Target.ISizeReadyCallback, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16961_to = private unnamed_addr constant [52 x i8] c"com/bumptech/glide/request/target/SizeReadyCallback\00", align 16
+@.TypeMapEntry.16962_from = private unnamed_addr constant [79 x i8] c"Bumptech.Glide.Request.Target.ISizeReadyCallbackInvoker, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16963_from = private unnamed_addr constant [61 x i8] c"Bumptech.Glide.Request.Target.ITarget, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16964_to = private unnamed_addr constant [41 x i8] c"com/bumptech/glide/request/target/Target\00", align 16
+@.TypeMapEntry.16965_from = private unnamed_addr constant [68 x i8] c"Bumptech.Glide.Request.Target.ITargetInvoker, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16966_from = private unnamed_addr constant [69 x i8] c"Bumptech.Glide.Request.Target.ImageViewTarget, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16967_to = private unnamed_addr constant [50 x i8] c"com/bumptech/glide/request/target/ImageViewTarget\00", align 16
+@.TypeMapEntry.16968_from = private unnamed_addr constant [76 x i8] c"Bumptech.Glide.Request.Target.ImageViewTargetFactory, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16969_to = private unnamed_addr constant [57 x i8] c"com/bumptech/glide/request/target/ImageViewTargetFactory\00", align 16
+@.TypeMapEntry.16970_from = private unnamed_addr constant [76 x i8] c"Bumptech.Glide.Request.Target.ImageViewTargetInvoker, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16971_from = private unnamed_addr constant [72 x i8] c"Bumptech.Glide.Request.Target.NotificationTarget, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16972_to = private unnamed_addr constant [53 x i8] c"com/bumptech/glide/request/target/NotificationTarget\00", align 16
+@.TypeMapEntry.16973_from = private unnamed_addr constant [67 x i8] c"Bumptech.Glide.Request.Target.PreloadTarget, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16974_to = private unnamed_addr constant [48 x i8] c"com/bumptech/glide/request/target/PreloadTarget\00", align 16
+@.TypeMapEntry.16975_from = private unnamed_addr constant [66 x i8] c"Bumptech.Glide.Request.Target.SimpleTarget, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16976_to = private unnamed_addr constant [47 x i8] c"com/bumptech/glide/request/target/SimpleTarget\00", align 16
+@.TypeMapEntry.16977_from = private unnamed_addr constant [73 x i8] c"Bumptech.Glide.Request.Target.SimpleTargetInvoker, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16978_from = private unnamed_addr constant [60 x i8] c"Bumptech.Glide.Request.Target.Target, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16979_to = private unnamed_addr constant [55 x i8] c"mono/internal/com/bumptech/glide/request/target/Target\00", align 16
+@.TypeMapEntry.16980_from = private unnamed_addr constant [66 x i8] c"Bumptech.Glide.Request.Target.TargetConsts, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16981_from = private unnamed_addr constant [78 x i8] c"Bumptech.Glide.Request.Target.ThumbnailImageViewTarget, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16982_to = private unnamed_addr constant [59 x i8] c"com/bumptech/glide/request/target/ThumbnailImageViewTarget\00", align 16
+@.TypeMapEntry.16983_from = private unnamed_addr constant [85 x i8] c"Bumptech.Glide.Request.Target.ThumbnailImageViewTargetInvoker, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16984_from = private unnamed_addr constant [64 x i8] c"Bumptech.Glide.Request.Target.ViewTarget, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16985_to = private unnamed_addr constant [45 x i8] c"com/bumptech/glide/request/target/ViewTarget\00", align 16
+@.TypeMapEntry.16986_from = private unnamed_addr constant [71 x i8] c"Bumptech.Glide.Request.Target.ViewTargetInvoker, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16987_from = private unnamed_addr constant [74 x i8] c"Bumptech.Glide.Request.ThumbnailRequestCoordinator, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16988_to = private unnamed_addr constant [55 x i8] c"com/bumptech/glide/request/ThumbnailRequestCoordinator\00", align 16
+@.TypeMapEntry.16989_from = private unnamed_addr constant [90 x i8] c"Bumptech.Glide.Request.Transition.BitmapContainerTransitionFactory, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16990_to = private unnamed_addr constant [71 x i8] c"com/bumptech/glide/request/transition/BitmapContainerTransitionFactory\00", align 16
+@.TypeMapEntry.16991_from = private unnamed_addr constant [97 x i8] c"Bumptech.Glide.Request.Transition.BitmapContainerTransitionFactoryInvoker, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16992_from = private unnamed_addr constant [81 x i8] c"Bumptech.Glide.Request.Transition.BitmapTransitionFactory, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16993_to = private unnamed_addr constant [62 x i8] c"com/bumptech/glide/request/transition/BitmapTransitionFactory\00", align 16
+@.TypeMapEntry.16994_from = private unnamed_addr constant [90 x i8] c"Bumptech.Glide.Request.Transition.DrawableCrossFadeFactory+Builder, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16995_to = private unnamed_addr constant [71 x i8] c"com/bumptech/glide/request/transition/DrawableCrossFadeFactory$Builder\00", align 16
+@.TypeMapEntry.16996_from = private unnamed_addr constant [82 x i8] c"Bumptech.Glide.Request.Transition.DrawableCrossFadeFactory, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16997_to = private unnamed_addr constant [63 x i8] c"com/bumptech/glide/request/transition/DrawableCrossFadeFactory\00", align 16
+@.TypeMapEntry.16998_from = private unnamed_addr constant [85 x i8] c"Bumptech.Glide.Request.Transition.DrawableCrossFadeTransition, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.16999_to = private unnamed_addr constant [66 x i8] c"com/bumptech/glide/request/transition/DrawableCrossFadeTransition\00", align 16
+@.TypeMapEntry.17000_from = private unnamed_addr constant [69 x i8] c"Bumptech.Glide.Request.Transition.ITransition, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.17001_to = private unnamed_addr constant [49 x i8] c"com/bumptech/glide/request/transition/Transition\00", align 16
+@.TypeMapEntry.17002_from = private unnamed_addr constant [76 x i8] c"Bumptech.Glide.Request.Transition.ITransitionFactory, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.17003_to = private unnamed_addr constant [56 x i8] c"com/bumptech/glide/request/transition/TransitionFactory\00", align 16
+@.TypeMapEntry.17004_from = private unnamed_addr constant [83 x i8] c"Bumptech.Glide.Request.Transition.ITransitionFactoryInvoker, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.17005_from = private unnamed_addr constant [76 x i8] c"Bumptech.Glide.Request.Transition.ITransitionInvoker, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.17006_from = private unnamed_addr constant [80 x i8] c"Bumptech.Glide.Request.Transition.ITransitionViewAdapter, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.17007_to = private unnamed_addr constant [61 x i8] c"com/bumptech/glide/request/transition/Transition$ViewAdapter\00", align 16
+@.TypeMapEntry.17008_from = private unnamed_addr constant [87 x i8] c"Bumptech.Glide.Request.Transition.ITransitionViewAdapterInvoker, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.17009_from = private unnamed_addr constant [89 x i8] c"Bumptech.Glide.Request.Transition.NoTransition+NoAnimationFactory, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.17010_to = private unnamed_addr constant [70 x i8] c"com/bumptech/glide/request/transition/NoTransition$NoAnimationFactory\00", align 16
+@.TypeMapEntry.17011_from = private unnamed_addr constant [70 x i8] c"Bumptech.Glide.Request.Transition.NoTransition, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.17012_to = private unnamed_addr constant [51 x i8] c"com/bumptech/glide/request/transition/NoTransition\00", align 16
+@.TypeMapEntry.17013_from = private unnamed_addr constant [78 x i8] c"Bumptech.Glide.Request.Transition.ViewAnimationFactory, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.17014_to = private unnamed_addr constant [59 x i8] c"com/bumptech/glide/request/transition/ViewAnimationFactory\00", align 16
+@.TypeMapEntry.17015_from = private unnamed_addr constant [86 x i8] c"Bumptech.Glide.Request.Transition.ViewPropertyAnimationFactory, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.17016_to = private unnamed_addr constant [67 x i8] c"com/bumptech/glide/request/transition/ViewPropertyAnimationFactory\00", align 16
+@.TypeMapEntry.17017_from = private unnamed_addr constant [90 x i8] c"Bumptech.Glide.Request.Transition.ViewPropertyTransition+IAnimator, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.17018_to = private unnamed_addr constant [70 x i8] c"com/bumptech/glide/request/transition/ViewPropertyTransition$Animator\00", align 16
+@.TypeMapEntry.17019_from = private unnamed_addr constant [97 x i8] c"Bumptech.Glide.Request.Transition.ViewPropertyTransition+IAnimatorInvoker, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.17020_from = private unnamed_addr constant [80 x i8] c"Bumptech.Glide.Request.Transition.ViewPropertyTransition, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.17021_to = private unnamed_addr constant [61 x i8] c"com/bumptech/glide/request/transition/ViewPropertyTransition\00", align 16
+@.TypeMapEntry.17022_from = private unnamed_addr constant [72 x i8] c"Bumptech.Glide.Request.Transition.ViewTransition, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.17023_to = private unnamed_addr constant [53 x i8] c"com/bumptech/glide/request/transition/ViewTransition\00", align 16
+@.TypeMapEntry.17024_from = private unnamed_addr constant [53 x i8] c"Bumptech.Glide.RequestBuilder, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.17025_to = private unnamed_addr constant [34 x i8] c"com/bumptech/glide/RequestBuilder\00", align 16
+@.TypeMapEntry.17026_from = private unnamed_addr constant [53 x i8] c"Bumptech.Glide.RequestManager, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.17027_to = private unnamed_addr constant [34 x i8] c"com/bumptech/glide/RequestManager\00", align 16
+@.TypeMapEntry.17028_from = private unnamed_addr constant [73 x i8] c"Bumptech.Glide.Signature.AndroidResourceSignature, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.17029_to = private unnamed_addr constant [54 x i8] c"com/bumptech/glide/signature/AndroidResourceSignature\00", align 16
+@.TypeMapEntry.17030_from = private unnamed_addr constant [76 x i8] c"Bumptech.Glide.Signature.ApplicationVersionSignature, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.17031_to = private unnamed_addr constant [57 x i8] c"com/bumptech/glide/signature/ApplicationVersionSignature\00", align 16
+@.TypeMapEntry.17032_from = private unnamed_addr constant [63 x i8] c"Bumptech.Glide.Signature.EmptySignature, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.17033_to = private unnamed_addr constant [44 x i8] c"com/bumptech/glide/signature/EmptySignature\00", align 16
+@.TypeMapEntry.17034_from = private unnamed_addr constant [68 x i8] c"Bumptech.Glide.Signature.MediaStoreSignature, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.17035_to = private unnamed_addr constant [49 x i8] c"com/bumptech/glide/signature/MediaStoreSignature\00", align 16
+@.TypeMapEntry.17036_from = private unnamed_addr constant [58 x i8] c"Bumptech.Glide.Signature.ObjectKey, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.17037_to = private unnamed_addr constant [39 x i8] c"com/bumptech/glide/signature/ObjectKey\00", align 16
+@.TypeMapEntry.17038_from = private unnamed_addr constant [56 x i8] c"Bumptech.Glide.TransitionOptions, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.17039_to = private unnamed_addr constant [37 x i8] c"com/bumptech/glide/TransitionOptions\00", align 16
+@.TypeMapEntry.17040_from = private unnamed_addr constant [63 x i8] c"Bumptech.Glide.TransitionOptionsInvoker, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.17041_from = private unnamed_addr constant [58 x i8] c"Bumptech.Glide.Util.ByteBufferUtil, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.17042_to = private unnamed_addr constant [39 x i8] c"com/bumptech/glide/util/ByteBufferUtil\00", align 16
+@.TypeMapEntry.17043_from = private unnamed_addr constant [66 x i8] c"Bumptech.Glide.Util.CachedHashCodeArrayMap, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.17044_to = private unnamed_addr constant [47 x i8] c"com/bumptech/glide/util/CachedHashCodeArrayMap\00", align 16
+@.TypeMapEntry.17045_from = private unnamed_addr constant [68 x i8] c"Bumptech.Glide.Util.ContentLengthInputStream, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.17046_to = private unnamed_addr constant [49 x i8] c"com/bumptech/glide/util/ContentLengthInputStream\00", align 16
+@.TypeMapEntry.17047_from = private unnamed_addr constant [72 x i8] c"Bumptech.Glide.Util.ExceptionCatchingInputStream, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.17048_to = private unnamed_addr constant [53 x i8] c"com/bumptech/glide/util/ExceptionCatchingInputStream\00", align 16
+@.TypeMapEntry.17049_from = private unnamed_addr constant [75 x i8] c"Bumptech.Glide.Util.ExceptionPassthroughInputStream, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.17050_to = private unnamed_addr constant [56 x i8] c"com/bumptech/glide/util/ExceptionPassthroughInputStream\00", align 16
+@.TypeMapEntry.17051_from = private unnamed_addr constant [53 x i8] c"Bumptech.Glide.Util.Executors, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.17052_to = private unnamed_addr constant [34 x i8] c"com/bumptech/glide/util/Executors\00", align 16
+@.TypeMapEntry.17053_from = private unnamed_addr constant [68 x i8] c"Bumptech.Glide.Util.FixedPreloadSizeProvider, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.17054_to = private unnamed_addr constant [49 x i8] c"com/bumptech/glide/util/FixedPreloadSizeProvider\00", align 16
+@.TypeMapEntry.17055_from = private unnamed_addr constant [73 x i8] c"Bumptech.Glide.Util.GlideSuppliers+IGlideSupplier, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.17056_to = private unnamed_addr constant [53 x i8] c"com/bumptech/glide/util/GlideSuppliers$GlideSupplier\00", align 16
+@.TypeMapEntry.17057_from = private unnamed_addr constant [80 x i8] c"Bumptech.Glide.Util.GlideSuppliers+IGlideSupplierInvoker, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.17058_from = private unnamed_addr constant [58 x i8] c"Bumptech.Glide.Util.GlideSuppliers, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.17059_to = private unnamed_addr constant [39 x i8] c"com/bumptech/glide/util/GlideSuppliers\00", align 16
+@.TypeMapEntry.17060_from = private unnamed_addr constant [54 x i8] c"Bumptech.Glide.Util.ISynthetic, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.17061_to = private unnamed_addr constant [34 x i8] c"com/bumptech/glide/util/Synthetic\00", align 16
+@.TypeMapEntry.17062_from = private unnamed_addr constant [61 x i8] c"Bumptech.Glide.Util.ISyntheticInvoker, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.17063_from = private unnamed_addr constant [51 x i8] c"Bumptech.Glide.Util.LogTime, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.17064_to = private unnamed_addr constant [32 x i8] c"com/bumptech/glide/util/LogTime\00", align 16
+@.TypeMapEntry.17065_from = private unnamed_addr constant [52 x i8] c"Bumptech.Glide.Util.LruCache, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.17066_to = private unnamed_addr constant [33 x i8] c"com/bumptech/glide/util/LruCache\00", align 16
+@.TypeMapEntry.17067_from = private unnamed_addr constant [68 x i8] c"Bumptech.Glide.Util.MarkEnforcingInputStream, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.17068_to = private unnamed_addr constant [49 x i8] c"com/bumptech/glide/util/MarkEnforcingInputStream\00", align 16
+@.TypeMapEntry.17069_from = private unnamed_addr constant [57 x i8] c"Bumptech.Glide.Util.MultiClassKey, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.17070_to = private unnamed_addr constant [38 x i8] c"com/bumptech/glide/util/MultiClassKey\00", align 16
+@.TypeMapEntry.17071_from = private unnamed_addr constant [70 x i8] c"Bumptech.Glide.Util.Pool.FactoryPools+IFactory, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.17072_to = private unnamed_addr constant [50 x i8] c"com/bumptech/glide/util/pool/FactoryPools$Factory\00", align 16
+@.TypeMapEntry.17073_from = private unnamed_addr constant [77 x i8] c"Bumptech.Glide.Util.Pool.FactoryPools+IFactoryInvoker, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.17074_from = private unnamed_addr constant [71 x i8] c"Bumptech.Glide.Util.Pool.FactoryPools+IPoolable, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.17075_to = private unnamed_addr constant [51 x i8] c"com/bumptech/glide/util/pool/FactoryPools$Poolable\00", align 16
+@.TypeMapEntry.17076_from = private unnamed_addr constant [78 x i8] c"Bumptech.Glide.Util.Pool.FactoryPools+IPoolableInvoker, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.17077_from = private unnamed_addr constant [71 x i8] c"Bumptech.Glide.Util.Pool.FactoryPools+IResetter, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.17078_to = private unnamed_addr constant [51 x i8] c"com/bumptech/glide/util/pool/FactoryPools$Resetter\00", align 16
+@.TypeMapEntry.17079_from = private unnamed_addr constant [78 x i8] c"Bumptech.Glide.Util.Pool.FactoryPools+IResetterInvoker, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.17080_from = private unnamed_addr constant [61 x i8] c"Bumptech.Glide.Util.Pool.FactoryPools, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.17081_to = private unnamed_addr constant [42 x i8] c"com/bumptech/glide/util/pool/FactoryPools\00", align 16
+@.TypeMapEntry.17082_from = private unnamed_addr constant [59 x i8] c"Bumptech.Glide.Util.Pool.GlideTrace, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.17083_to = private unnamed_addr constant [40 x i8] c"com/bumptech/glide/util/pool/GlideTrace\00", align 16
+@.TypeMapEntry.17084_from = private unnamed_addr constant [62 x i8] c"Bumptech.Glide.Util.Pool.StateVerifier, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.17085_to = private unnamed_addr constant [43 x i8] c"com/bumptech/glide/util/pool/StateVerifier\00", align 16
+@.TypeMapEntry.17086_from = private unnamed_addr constant [69 x i8] c"Bumptech.Glide.Util.Pool.StateVerifierInvoker, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.17087_from = private unnamed_addr constant [57 x i8] c"Bumptech.Glide.Util.Preconditions, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.17088_to = private unnamed_addr constant [38 x i8] c"com/bumptech/glide/util/Preconditions\00", align 16
+@.TypeMapEntry.17089_from = private unnamed_addr constant [48 x i8] c"Bumptech.Glide.Util.Util, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.17090_to = private unnamed_addr constant [29 x i8] c"com/bumptech/glide/util/Util\00", align 16
+@.TypeMapEntry.17091_from = private unnamed_addr constant [67 x i8] c"Bumptech.Glide.Util.ViewPreloadSizeProvider, Xamarin.Android.Glide\00", align 16
+@.TypeMapEntry.17092_to = private unnamed_addr constant [48 x i8] c"com/bumptech/glide/util/ViewPreloadSizeProvider\00", align 16
 @.TypeMapEntry.17093_from = private unnamed_addr constant [44 x i8] c"Dalvik.Annotation.ITestTarget, Mono.Android\00", align 16
 @.TypeMapEntry.17094_to = private unnamed_addr constant [29 x i8] c"dalvik/annotation/TestTarget\00", align 16
 @.TypeMapEntry.17095_from = private unnamed_addr constant [49 x i8] c"Dalvik.Annotation.ITestTargetClass, Mono.Android\00", align 16

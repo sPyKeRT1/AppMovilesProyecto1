@@ -1,7 +1,7 @@
 ﻿using Android.App;
 using Android.Runtime;
 
-namespace ColorApp;
+namespace BillsApp;
 
 [Application]
 public class MainApplication : MauiApplication

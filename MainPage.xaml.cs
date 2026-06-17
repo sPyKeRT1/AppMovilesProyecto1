@@ -1,9 +1,20 @@
-namespace ColorApp;
+using BillsApp.ViewModels;
+
+namespace BillsApp;
 
 public partial class MainPage : ContentPage
 {
-    public MainPage()
+    private readonly MainViewModel _viewModel;
+
+    public MainPage(MainViewModel viewModel)
     {
         InitializeComponent();
+        BindingContext = _viewModel = viewModel;
+    }
+
+    protected override void OnAppearing()
+    {
+        base.OnAppearing();
+        _viewModel.LoadCommand.Execute(null);
     }
 }

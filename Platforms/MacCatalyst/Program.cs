@@ -1,7 +1,7 @@
 ﻿using ObjCRuntime;
 using UIKit;
 
-namespace ColorApp;
+namespace BillsApp;
 
 public class Program
 {

@@ -1,199 +1,284 @@
 <?xml version="1.0" encoding="utf-8" ?>
 <ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
              xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
-             xmlns:vm="clr-namespace:ColorApp"
-             x:Class="ColorApp.MainPage"
+             xmlns:vm="clr-namespace:BillsApp.ViewModels"
+             xmlns:models="clr-namespace:BillsApp.Models"
+             x:Class="BillsApp.MainPage"
+             x:Name="Page"
+             x:DataType="vm:MainViewModel"
              Shell.NavBarIsVisible="False"
              BackgroundColor="#F0F4F8">
-    <ContentPage.BindingContext>
-        <vm:MainViewModel />
-    </ContentPage.BindingContext>
 
-    <ScrollView>
-        <VerticalStackLayout Padding="20,48,20,28" Spacing="14">
+    <Grid>
+        <Grid RowDefinitions="Auto,*">
+            <Grid Grid.Row="0">
+                <Border BackgroundColor="#1565C0"
+                        StrokeThickness="0"
+                        Padding="24,48,24,72">
+                    <VerticalStackLayout Spacing="2">
+                        <Label Text="Mis finanzas"
+                               FontSize="14"
+                               TextColor="#BBDEFB" />
+                        <Label Text="BillsApp"
+                               FontSize="28"
+                               FontAttributes="Bold"
+                               TextColor="White" />
+                    </VerticalStackLayout>
+                </Border>
+
+                <Border BackgroundColor="White"
+                        Stroke="#D0DCF0"
+                        StrokeThickness="1"
+                        StrokeShape="RoundRectangle 18"
+                        Margin="20,110,20,0"
+                        Padding="22,18"
+                        VerticalOptions="Start">
+                    <VerticalStackLayout Spacing="6">
+                        <Label Text="Balance total"
+                               FontSize="13"
+                               TextColor="#546E7A" />
+                        <Label Text="{Binding BalanceDisplay}"
+                               FontSize="34"
+                               FontAttributes="Bold"
+                               TextColor="#0D47A1" />
+
+                        <BoxView HeightRequest="1"
+                                 Color="#ECF1F7"
+                                 Margin="0,8" />
+
+                        <Grid ColumnDefinitions="*,*">
+                            <VerticalStackLayout Grid.Column="0" Spacing="2">
+                                <Label Text="Ingresos"
+                                       FontSize="13"
+                                       TextColor="#546E7A" />
+                                <Label Text="{Binding TotalIncomeDisplay}"
+                                       FontSize="18"
+                                       FontAttributes="Bold"
+                                       TextColor="#2E7D32" />
+                            </VerticalStackLayout>
+                            <VerticalStackLayout Grid.Column="1" Spacing="2">
+                                <Label Text="Gastos"
+                                       FontSize="13"
+                                       TextColor="#546E7A" />
+                                <Label Text="{Binding TotalExpenseDisplay}"
+                                       FontSize="18"
+                                       FontAttributes="Bold"
+                                       TextColor="#C62828" />
+                            </VerticalStackLayout>
+                        </Grid>
+                    </VerticalStackLayout>
+                </Border>
+            </Grid>
+
+            <Grid Grid.Row="1" RowDefinitions="Auto,*" Padding="20,18,20,0">
+                <Label Grid.Row="0"
+                       Text="Transacciones"
+                       FontSize="16"
+                       FontAttributes="Bold"
+                       TextColor="#37474F"
+                       Margin="4,0,0,8" />
+
+                <CollectionView Grid.Row="1"
+                                ItemsSource="{Binding Transactions}">
+                    <CollectionView.EmptyView>
+                        <Label Text="Sin datos. Toca el botón + para agregar una nueva transacción."
+                               FontSize="15"
+                               TextColor="#90A4AE"
+                               HorizontalTextAlignment="Center"
+                               Margin="24,40" />
+                    </CollectionView.EmptyView>
+
+                    <CollectionView.ItemTemplate>
+                        <DataTemplate x:DataType="models:Transaction">
+                            <Border BackgroundColor="White"
+                                    Stroke="#E3EAF4"
+                                    StrokeThickness="1"
+                                    StrokeShape="RoundRectangle 12"
+                                    Padding="16,12"
+                                    Margin="0,0,0,10">
+                                <Border.GestureRecognizers>
+                                    <TapGestureRecognizer
+                                        Command="{Binding Source={x:Reference Page}, Path=BindingContext.SelectTransactionCommand}"
+                                        CommandParameter="{Binding .}" />
+                                </Border.GestureRecognizers>
+                                <Grid ColumnDefinitions="*,Auto" ColumnSpacing="12">
+                                    <VerticalStackLayout Grid.Column="0" Spacing="2">
+                                        <Label Text="{Binding Glosa}"
+                                               FontSize="16"
+                                               FontAttributes="Bold"
+                                               TextColor="#263238" />
+                                        <Label Text="{Binding DateDisplay}"
+                                               FontSize="13"
+                                               TextColor="#90A4AE" />
+                                    </VerticalStackLayout>
+                                    <Label Grid.Column="1"
+                                           Text="{Binding AmountDisplay}"
+                                           TextColor="{Binding AmountColor}"
+                                           FontSize="16"
+                                           FontAttributes="Bold"
+                                           VerticalOptions="Center" />
+                                </Grid>
+                            </Border>
+                        </DataTemplate>
+                    </CollectionView.ItemTemplate>
+                </CollectionView>
+            </Grid>
+        </Grid>
+
+        <Button Text="+"
+                Command="{Binding ShowFormCommand}"
+                BackgroundColor="#1565C0"
+                TextColor="White"
+                FontSize="30"
+                FontAttributes="Bold"
+                CornerRadius="30"
+                HeightRequest="60"
+                WidthRequest="60"
+                Padding="0"
+                HorizontalOptions="End"
+                VerticalOptions="End"
+                Margin="0,0,24,28" />
+
+        <Grid IsVisible="{Binding IsFormVisible}"
+              BackgroundColor="#99102027">
+            <Grid.GestureRecognizers>
+                <TapGestureRecognizer Command="{Binding CancelCommand}" />
+            </Grid.GestureRecognizers>
+
             <Border BackgroundColor="White"
                     Stroke="#D0DCF0"
                     StrokeThickness="1"
-                    StrokeShape="RoundRectangle 16"
-                    Padding="20,18">
-                <VerticalStackLayout Spacing="0">
-                    <Label Text="TOTAL P/PERSONA"
-                           FontSize="13"
+                    StrokeShape="RoundRectangle 18"
+                    Margin="24"
+                    Padding="22,20"
+                    HorizontalOptions="Fill"
+                    VerticalOptions="Center">
+                <Border.GestureRecognizers>
+                    <TapGestureRecognizer />
+                </Border.GestureRecognizers>
+
+                <VerticalStackLayout Spacing="16">
+                    <Label Text="Nueva transacción"
+                           FontSize="20"
                            FontAttributes="Bold"
-                           TextColor="#1565C0"
-                           HorizontalOptions="Center"
-                           Margin="0,0,0,14"/>
-                    <Grid ColumnDefinitions="*,Auto">
-                        <Label Grid.Column="0"
-                               Text="{Binding TotalPerPerson, StringFormat='{0:F0}'}"
-                               FontSize="52"
-                               FontAttributes="Bold"
-                               TextColor="#0D47A1"
-                               VerticalOptions="Center"/>
-                        <VerticalStackLayout Grid.Column="1"
-                                             VerticalOptions="Center"
-                                             Spacing="2"
-                                             Margin="12,0,0,0">
-                            <Label Text="SUBTOTAL"
-                                   FontSize="10"
-                                   TextColor="#90A4AE"
-                                   FontAttributes="Bold"
-                                   />
-                            <Label Text="{Binding SubtotalPerPerson, StringFormat='{0:F0}'}"
-                                   FontSize="18"
-                                   FontAttributes="Bold"
-                                   TextColor="#37474F"/>
-                            <Label Text="PROPINA"
-                                   FontSize="10"
-                                   TextColor="#90A4AE"
-                                   FontAttributes="Bold"
-                                   Margin="0,8,0,0"/>
-                            <Label Text="{Binding TipPerPerson, StringFormat='{0:F0}'}"
-                                   FontSize="18"
-                                   FontAttributes="Bold"
-                                   TextColor="#37474F"/>
-                        </VerticalStackLayout>
+                           TextColor="#0D47A1" />
+
+                    <VerticalStackLayout Spacing="6">
+                        <Label Text="Glosa" FontSize="14" TextColor="#546E7A" />
+                        <Entry Text="{Binding Glosa}"
+                               Placeholder="Ej. supermercado, sueldo..."
+                               PlaceholderColor="#B0BEC5"
+                               TextColor="#263238" />
+                    </VerticalStackLayout>
+
+                    <VerticalStackLayout Spacing="6">
+                        <Label Text="Cantidad" FontSize="14" TextColor="#546E7A" />
+                        <Entry Text="{Binding AmountText}"
+                               Keyboard="Numeric"
+                               Placeholder="0"
+                               PlaceholderColor="#B0BEC5"
+                               TextColor="#263238" />
+                    </VerticalStackLayout>
+
+                    <VerticalStackLayout Spacing="6">
+                        <Label Text="Fecha" FontSize="14" TextColor="#546E7A" />
+                        <DatePicker Date="{Binding Date}"
+                                    Format="dd-MM-yyyy"
+                                    TextColor="#263238" />
+                    </VerticalStackLayout>
+
+                    <HorizontalStackLayout Spacing="10" Margin="0,4,0,0">
+                        <CheckBox IsChecked="{Binding IsIncome}"
+                                  Color="#2E7D32"
+                                  VerticalOptions="Center" />
+                        <Label Text="¿Es ingreso?"
+                               FontSize="15"
+                               TextColor="#37474F"
+                               VerticalOptions="Center" />
+                    </HorizontalStackLayout>
+
+                    <Label Text="Marcado = ingreso (verde) · Sin marcar = gasto (rojo)"
+                           FontSize="12"
+                           TextColor="#90A4AE" />
+
+                    <Grid ColumnDefinitions="*,*" ColumnSpacing="12" Margin="0,8,0,0">
+                        <Button Grid.Column="0"
+                                Text="Guardar"
+                                Command="{Binding SaveCommand}"
+                                BackgroundColor="#1565C0"
+                                TextColor="White"
+                                FontAttributes="Bold"
+                                CornerRadius="10"
+                                HeightRequest="48" />
+                        <Button Grid.Column="1"
+                                Text="Cancelar"
+                                Command="{Binding CancelCommand}"
+                                BackgroundColor="#C62828"
+                                TextColor="White"
+                                FontAttributes="Bold"
+                                CornerRadius="10"
+                                HeightRequest="48" />
                     </Grid>
                 </VerticalStackLayout>
             </Border>
+        </Grid>
+
+        <Grid IsVisible="{Binding IsDeleteVisible}"
+              BackgroundColor="#99102027">
+            <Grid.GestureRecognizers>
+                <TapGestureRecognizer Command="{Binding CancelDeleteCommand}" />
+            </Grid.GestureRecognizers>
 
             <Border BackgroundColor="White"
                     Stroke="#D0DCF0"
                     StrokeThickness="1"
-                    StrokeShape="RoundRectangle 12"
-                    Padding="18,14">
-                <Grid ColumnDefinitions="Auto,*" ColumnSpacing="14">
-                    <VerticalStackLayout Grid.Column="0" VerticalOptions="Center">
-                        <Label Text="Valor Boleta"
-                               FontSize="12"
-                               TextColor="#546E7A"/>
-                        <Label Text="$"
-                               FontSize="20"
-                               FontAttributes="Bold"
-                               TextColor="#1565C0"/>
-                    </VerticalStackLayout>
-                    <Entry Grid.Column="1"
-                           Text="{Binding BillAmountText, Mode=TwoWay}"
-                           Keyboard="Numeric"
-                           Placeholder="0"
-                           PlaceholderColor="#B0BEC5"
-                           FontSize="24"
+                    StrokeShape="RoundRectangle 18"
+                    Margin="24"
+                    Padding="22,20"
+                    HorizontalOptions="Fill"
+                    VerticalOptions="Center">
+                <Border.GestureRecognizers>
+                    <TapGestureRecognizer />
+                </Border.GestureRecognizers>
+
+                <VerticalStackLayout Spacing="16">
+                    <Label Text="Eliminar transacción"
+                           FontSize="20"
                            FontAttributes="Bold"
-                           TextColor="#0D47A1"
-                           HorizontalTextAlignment="End"
-                           VerticalOptions="Center"/>
-                </Grid>
-            </Border>
+                           TextColor="#0D47A1" />
 
-            <Border BackgroundColor="White"
-                    Stroke="#D0DCF0"
-                    StrokeThickness="1"
-                    StrokeShape="RoundRectangle 12"
-                    Padding="18,14">
-                <Grid ColumnDefinitions="Auto,*" ColumnSpacing="14">
-                    <Label Grid.Column="0"
-                           Text="Elige&#10;Propina"
-                           FontSize="13"
-                           TextColor="#546E7A"
-                           VerticalOptions="Center"/>
-                    <HorizontalStackLayout Grid.Column="1"
-                                           Spacing="10"
-                                           HorizontalOptions="Center">
-                        <Button Text="10%"
-                                Command="{Binding SetTip10Command}"
-                                BackgroundColor="#1565C0"
-                                TextColor="White"
-                                CornerRadius="10"
-                                FontAttributes="Bold"
-                                FontSize="15"
-                                HeightRequest="50"
-                                WidthRequest="76"/>
-                        <Button Text="15%"
-                                Command="{Binding SetTip15Command}"
-                                BackgroundColor="#1565C0"
-                                TextColor="White"
-                                CornerRadius="10"
-                                FontAttributes="Bold"
-                                FontSize="15"
-                                HeightRequest="50"
-                                WidthRequest="76"/>
-                        <Button Text="20%"
-                                Command="{Binding SetTip20Command}"
-                                BackgroundColor="#1565C0"
-                                TextColor="White"
-                                CornerRadius="10"
-                                FontAttributes="Bold"
-                                FontSize="15"
-                                HeightRequest="50"
-                                WidthRequest="76"/>
-                    </HorizontalStackLayout>
-                </Grid>
-            </Border>
+                    <Label FontSize="15" TextColor="#37474F">
+                        <Label.FormattedText>
+                            <FormattedString>
+                                <Span Text="¿Seguro que deseas eliminar " />
+                                <Span Text="{Binding SelectedTransaction.Glosa}"
+                                      FontAttributes="Bold" />
+                                <Span Text="? Esta acción no se puede deshacer." />
+                            </FormattedString>
+                        </Label.FormattedText>
+                    </Label>
 
-            <Border BackgroundColor="White"
-                    Stroke="#D0DCF0"
-                    StrokeThickness="1"
-                    StrokeShape="RoundRectangle 12"
-                    Padding="18,14">
-                <VerticalStackLayout Spacing="6">
-                    <Label Text="{Binding TipLabel}"
-                           FontSize="13"
-                           FontAttributes="Bold"
-                           TextColor="#546E7A"/>
-                    <Slider Minimum="0"
-                            Maximum="50"
-                            Value="{Binding TipSliderValue, Mode=TwoWay}"
-                            ThumbColor="#1565C0"
-                            MinimumTrackColor="#1565C0"
-                            MaximumTrackColor="#B0BEC5"/>
+                    <Grid ColumnDefinitions="*,*" ColumnSpacing="12" Margin="0,8,0,0">
+                        <Button Grid.Column="0"
+                                Text="Eliminar"
+                                Command="{Binding DeleteCommand}"
+                                BackgroundColor="#C62828"
+                                TextColor="White"
+                                FontAttributes="Bold"
+                                CornerRadius="10"
+                                HeightRequest="48" />
+                        <Button Grid.Column="1"
+                                Text="Cancelar"
+                                Command="{Binding CancelDeleteCommand}"
+                                BackgroundColor="#607D8B"
+                                TextColor="White"
+                                FontAttributes="Bold"
+                                CornerRadius="10"
+                                HeightRequest="48" />
+                    </Grid>
                 </VerticalStackLayout>
             </Border>
-
-            <Border BackgroundColor="White"
-                    Stroke="#D0DCF0"
-                    StrokeThickness="1"
-                    StrokeShape="RoundRectangle 12"
-                    Padding="18,14">
-                <Grid ColumnDefinitions="Auto,*" ColumnSpacing="14">
-                    <Label Grid.Column="0"
-                           Text="Dividir el&#10;Total"
-                           FontSize="13"
-                           TextColor="#546E7A"
-                           VerticalOptions="Center"/>
-                    <HorizontalStackLayout Grid.Column="1"
-                                           Spacing="12"
-                                           HorizontalOptions="Center"
-                                           VerticalOptions="Center">
-                        <Button Text="-"
-                                Command="{Binding DecreasePeopleCommand}"
-                                BackgroundColor="#1565C0"
-                                TextColor="White"
-                                CornerRadius="10"
-                                FontAttributes="Bold"
-                                FontSize="22"
-                                HeightRequest="50"
-                                WidthRequest="50"/>
-                        <Label Text="{Binding NumberOfPeople}"
-                               FontSize="24"
-                               FontAttributes="Bold"
-                               TextColor="#0D47A1"
-                               VerticalOptions="Center"
-                               HorizontalTextAlignment="Center"
-                               WidthRequest="48"/>
-                        <Button Text="+"
-                                Command="{Binding IncreasePeopleCommand}"
-                                BackgroundColor="#1565C0"
-                                TextColor="White"
-                                CornerRadius="10"
-                                FontAttributes="Bold"
-                                FontSize="22"
-                                HeightRequest="50"
-                                WidthRequest="50"/>
-                    </HorizontalStackLayout>
-                </Grid>
-            </Border>
-
-        </VerticalStackLayout>
-    </ScrollView>
+        </Grid>
+    </Grid>
 
 </ContentPage>

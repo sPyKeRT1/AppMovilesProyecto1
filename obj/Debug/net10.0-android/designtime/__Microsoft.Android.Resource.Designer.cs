@@ -6,7 +6,7 @@
 using System;
 using System.CodeDom.Compiler;
 
-namespace ColorApp {
+namespace BillsApp {
 	#pragma warning disable IDE0002
 	/// <summary>
 	/// Android Resource Designer class.

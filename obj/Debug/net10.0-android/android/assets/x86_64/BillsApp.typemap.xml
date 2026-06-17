@@ -1,0 +1,10 @@
+<api type="debug" assembly-name="BillsApp" mvid="92100103ef1f450884fe1e8113230e56">
+  <java-to-managed>
+    <entry java-name="crc6469c57b31f9d341cd/MainActivity" managed-name="BillsApp.MainActivity, BillsApp" managed-type-token-id="33554444" />
+    <entry java-name="crc6469c57b31f9d341cd/MainApplication" managed-name="BillsApp.MainApplication, BillsApp" managed-type-token-id="33554445" />
+  </java-to-managed>
+  <managed-to-java>
+    <entry java-name="crc6469c57b31f9d341cd/MainActivity" managed-name="BillsApp.MainActivity, BillsApp" managed-type-token-id="33554444" />
+    <entry java-name="crc6469c57b31f9d341cd/MainApplication" managed-name="BillsApp.MainApplication, BillsApp" managed-type-token-id="33554445" />
+  </managed-to-java>
+</api>

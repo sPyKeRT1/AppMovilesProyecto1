@@ -1,0 +1,15 @@
+<api>
+  <jcw-types>
+    <type name="MainActivity" package="crc6469c57b31f9d341cd" application_java_class="android.app.Application" mono_runtime_initialization="mono.MonoPackageManager.LoadApplication (context);" extends_type="crc6488302ad6e9e4df1a.MauiAppCompatActivity" partial_assembly_qualified_name="BillsApp.MainActivity, BillsApp">
+      <constructors>
+        <constructor name="MainActivity" method="n_.ctor:()V:" jni_signature="()V" managed_parameters="" retval="void" is_dynamically_registered="True" />
+        <constructor name="MainActivity" method="n_.ctor:(I)V:" jni_signature="(I)V" managed_parameters="System.Int32, System.Private.CoreLib" params="int p0" retval="void" is_dynamically_registered="True" super_call="p0" activate_call="p0" />
+      </constructors>
+    </type>
+    <type name="MainApplication" package="crc6469c57b31f9d341cd" application_java_class="android.app.Application" mono_runtime_initialization="mono.MonoPackageManager.LoadApplication (context);" extends_type="crc6488302ad6e9e4df1a.MauiApplication" is_application="True" partial_assembly_qualified_name="BillsApp.MainApplication, BillsApp" application_constructor="MainApplication" />
+  </jcw-types>
+  <acw-types partial-assembly-name="BillsApp" module-name="BillsApp.dll">
+    <type assembly-qualified-name="BillsApp.MainActivity, BillsApp, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null" compat-jni-name="billsapp.MainActivity" java-key="crc6469c57b31f9d341cd.MainActivity" managed-key="BillsApp.MainActivity" partial-assembly-qualified-name="BillsApp.MainActivity, BillsApp" />
+    <type assembly-qualified-name="BillsApp.MainApplication, BillsApp, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null" compat-jni-name="billsapp.MainApplication" java-key="crc6469c57b31f9d341cd.MainApplication" managed-key="BillsApp.MainApplication" partial-assembly-qualified-name="BillsApp.MainApplication, BillsApp" />
+  </acw-types>
+</api>

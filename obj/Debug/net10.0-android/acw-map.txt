@@ -1549,6 +1549,12 @@ androidx.window.layout.WindowMetricsCalculator;androidx.window.layout.WindowMetr
 AndroidX.Window.Layout.IWindowMetricsCalculatorDecorator, Xamarin.AndroidX.Window;androidx.window.layout.WindowMetricsCalculatorDecorator
 AndroidX.Window.Layout.IWindowMetricsCalculatorDecorator;androidx.window.layout.WindowMetricsCalculatorDecorator
 androidx.window.layout.WindowMetricsCalculatorDecorator;androidx.window.layout.WindowMetricsCalculatorDecorator
+BillsApp.MainActivity, BillsApp;crc6469c57b31f9d341cd.MainActivity
+BillsApp.MainActivity;crc6469c57b31f9d341cd.MainActivity
+billsapp.MainActivity;crc6469c57b31f9d341cd.MainActivity
+BillsApp.MainApplication, BillsApp;crc6469c57b31f9d341cd.MainApplication
+BillsApp.MainApplication;crc6469c57b31f9d341cd.MainApplication
+billsapp.MainApplication;crc6469c57b31f9d341cd.MainApplication
 Bumptech.Glide.GifDecoder.IGifDecoder, Xamarin.Android.Glide.GifDecoder;com.bumptech.glide.gifdecoder.GifDecoder
 Bumptech.Glide.GifDecoder.IGifDecoder;com.bumptech.glide.gifdecoder.GifDecoder
 com.bumptech.glide.gifdecoder.GifDecoder;com.bumptech.glide.gifdecoder.GifDecoder
@@ -1768,12 +1774,6 @@ com.bumptech.glide.util.pool.FactoryPools$Poolable;com.bumptech.glide.util.pool.
 Bumptech.Glide.Util.Pool.FactoryPools+IResetter, Xamarin.Android.Glide;com.bumptech.glide.util.pool.FactoryPools$Resetter
 Bumptech.Glide.Util.Pool.FactoryPools.IResetter;com.bumptech.glide.util.pool.FactoryPools$Resetter
 com.bumptech.glide.util.pool.FactoryPools$Resetter;com.bumptech.glide.util.pool.FactoryPools$Resetter
-ColorApp.MainActivity, ColorApp;crc64adef2489d83fdd2b.MainActivity
-ColorApp.MainActivity;crc64adef2489d83fdd2b.MainActivity
-colorapp.MainActivity;crc64adef2489d83fdd2b.MainActivity
-ColorApp.MainApplication, ColorApp;crc64adef2489d83fdd2b.MainApplication
-ColorApp.MainApplication;crc64adef2489d83fdd2b.MainApplication
-colorapp.MainApplication;crc64adef2489d83fdd2b.MainApplication
 Google.Android.Material.Animation.IAnimatableView, Xamarin.Google.Android.Material;com.google.android.material.animation.AnimatableView
 Google.Android.Material.Animation.IAnimatableView;com.google.android.material.animation.AnimatableView
 com.google.android.material.animation.AnimatableView;com.google.android.material.animation.AnimatableView

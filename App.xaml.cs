@@ -1,6 +1,6 @@
 ﻿using Microsoft.Extensions.DependencyInjection;
 
-namespace ColorApp;
+namespace BillsApp;
 
 public partial class App : Application
 {

@@ -1,94 +1,147 @@
-using System.ComponentModel;
-using System.Runtime.CompilerServices;
-using System.Windows.Input;
+using System.Collections.ObjectModel;
+using BillsApp.Models;
+using BillsApp.Services;
+using CommunityToolkit.Mvvm.ComponentModel;
+using CommunityToolkit.Mvvm.Input;
 
-namespace ColorApp;
+namespace BillsApp.ViewModels;
 
-public class MainViewModel : INotifyPropertyChanged
+public partial class MainViewModel : ObservableObject
 {
-    private string _billAmountText = "";
-    private double _billAmount;
-    private int _numberOfPeople = 1;
-    private double _tipSliderValue = 10;
+    private readonly DatabaseService _database;
+    public ObservableCollection<Transaction> Transactions { get; } = new();
 
-    public string BillAmountText
+    [ObservableProperty]
+    [NotifyPropertyChangedFor(nameof(BalanceDisplay))]
+    private double balance;
+
+    [ObservableProperty]
+    [NotifyPropertyChangedFor(nameof(TotalIncomeDisplay))]
+    private double totalIncome;
+
+    [ObservableProperty]
+    [NotifyPropertyChangedFor(nameof(TotalExpenseDisplay))]
+    private double totalExpense;
+
+    [ObservableProperty]
+    private bool hasTransactions;
+
+    public string BalanceDisplay => Money.Format(Balance);
+    public string TotalIncomeDisplay => Money.Format(TotalIncome);
+    public string TotalExpenseDisplay => Money.Format(TotalExpense);
+
+    [ObservableProperty]
+    private bool isFormVisible;
+
+    [ObservableProperty]
+    private bool isDeleteVisible;
+
+    [ObservableProperty]
+    private Transaction? selectedTransaction;
+
+    [ObservableProperty]
+    private string glosa = string.Empty;
+
+    [ObservableProperty]
+    private string amountText = string.Empty;
+
+    [ObservableProperty]
+    private DateTime date = DateTime.Now;
+
+    [ObservableProperty]
+    private bool isIncome;
+
+    public MainViewModel(DatabaseService database)
     {
-        get => _billAmountText;
-        set
+        _database = database;
+    }
+
+    [RelayCommand]
+    private async Task LoadAsync()
+    {
+        var items = await _database.GetTransactionsAsync();
+
+        Transactions.Clear();
+        foreach (var item in items)
+            Transactions.Add(item);
+
+        Recalculate();
+    }
+
+    [RelayCommand]
+    private void ShowForm()
+    {
+        Glosa = string.Empty;
+        AmountText = string.Empty;
+        Date = DateTime.Now;
+        IsIncome = false;
+        IsFormVisible = true;
+    }
+
+    [RelayCommand]
+    private void Cancel()
+    {
+        IsFormVisible = false;
+    }
+
+    [RelayCommand]
+    private void SelectTransaction(Transaction transaction)
+    {
+        SelectedTransaction = transaction;
+        IsDeleteVisible = true;
+    }
+
+    [RelayCommand]
+    private void CancelDelete()
+    {
+        IsDeleteVisible = false;
+        SelectedTransaction = null;
+    }
+
+    [RelayCommand]
+    private async Task DeleteAsync()
+    {
+        if (SelectedTransaction is null)
+            return;
+
+        await _database.DeleteAsync(SelectedTransaction);
+
+        IsDeleteVisible = false;
+        SelectedTransaction = null;
+        await LoadAsync();
+    }
+
+    [RelayCommand]
+    private async Task SaveAsync()
+    {
+        var amount = double.TryParse(AmountText, out var parsed) ? parsed : 0;
+
+        if (string.IsNullOrWhiteSpace(Glosa) || amount <= 0)
         {
-            _billAmountText = value;
-            OnPropertyChanged();
-            _billAmount = double.TryParse(value, out double v) ? Math.Max(0, v) : 0;
-            RecalcAll();
+            await Shell.Current.DisplayAlertAsync(
+                "Datos incompletos",
+                "Ingrese una glosa y una cantidad mayor a 0.",
+                "OK");
+            return;
         }
-    }
 
-    public int NumberOfPeople
-    {
-        get => _numberOfPeople;
-        set { _numberOfPeople = value < 1 ? 1 : value; OnPropertyChanged(); RecalcAll(); }
-    }
-
-    public double TipSliderValue
-    {
-        get => _tipSliderValue;
-        set
+        await _database.AddAsync(new Transaction
         {
-            _tipSliderValue = value;
-            OnPropertyChanged();
-            OnPropertyChanged(nameof(TipLabel));
-            RecalcAll();
-        }
+            Glosa = Glosa.Trim(),
+            Amount = amount,
+            Date = Date,
+            IsIncome = IsIncome
+        });
+
+        IsFormVisible = false;
+        await LoadAsync();
     }
 
-    public string TipLabel => $"Propina: {(int)Math.Round(_tipSliderValue)}%";
-
-    private double _subtotalPerPerson;
-    public double SubtotalPerPerson
+    private void Recalculate()
     {
-        get => _subtotalPerPerson;
-        private set { _subtotalPerPerson = value; OnPropertyChanged(); }
+        TotalIncome = Transactions.Where(t => t.IsIncome).Sum(t => t.Amount);
+        TotalExpense = Transactions.Where(t => !t.IsIncome).Sum(t => t.Amount);
+        Balance = TotalIncome - TotalExpense;
+        HasTransactions = Transactions.Count > 0;
     }
-
-    private double _tipPerPerson;
-    public double TipPerPerson
-    {
-        get => _tipPerPerson;
-        private set { _tipPerPerson = value; OnPropertyChanged(); }
-    }
-
-    private double _totalPerPerson;
-    public double TotalPerPerson
-    {
-        get => _totalPerPerson;
-        private set { _totalPerPerson = value; OnPropertyChanged(); }
-    }
-
-    public ICommand SetTip10Command { get; }
-    public ICommand SetTip15Command { get; }
-    public ICommand SetTip20Command { get; }
-    public ICommand IncreasePeopleCommand { get; }
-    public ICommand DecreasePeopleCommand { get; }
-
-    public MainViewModel()
-    {
-        SetTip10Command = new Command(() => TipSliderValue = 10);
-        SetTip15Command = new Command(() => TipSliderValue = 15);
-        SetTip20Command = new Command(() => TipSliderValue = 20);
-        IncreasePeopleCommand = new Command(() => NumberOfPeople++);
-        DecreasePeopleCommand = new Command(() => { if (NumberOfPeople > 1) NumberOfPeople--; });
-        RecalcAll();
-    }
-
-    private void RecalcAll()
-    {
-        double sub = _numberOfPeople > 0 ? _billAmount / _numberOfPeople : 0;
-        SubtotalPerPerson = sub;
-        TipPerPerson = sub * _tipSliderValue / 100.0;
-        TotalPerPerson = sub + TipPerPerson;
-    }
-
-    public event PropertyChangedEventHandler? PropertyChanged;
-    private void OnPropertyChanged([CallerMemberName] string? name = null)
-        => PropertyChanged?.Invoke(this, new PropertyChangedEventArgs(name));
 }
